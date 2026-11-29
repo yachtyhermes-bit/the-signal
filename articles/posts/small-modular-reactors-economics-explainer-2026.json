@@ -1,0 +1,135 @@
+{
+  "slug": "small-modular-reactors-economics-explainer-2026",
+  "title": "Small Modular Reactors Can't Fix What Makes Nuclear Expensive",
+  "subtitle": "Every SMR that got further along got more expensive per kilowatt \u2014 and the AI-nuclear money that has already landed went to reactors built decades ago.",
+  "summary": "Small modular reactors are sold as the fast, factory-built fix for AI's electricity problem, but the record shows costs per kilowatt rising the closer a project gets to construction. The reason is that \"modular\" solves a manufacturing problem, while nuclear's real constraints are capital, schedule, licensing and financing.",
+  "format": "explainer",
+  "ticker": "CEG",
+  "tickers": [
+    "CEG",
+    "VST",
+    "META"
+  ],
+  "sector": "ai-power",
+  "sentiment": "neutral",
+  "date": "2026-11-29T22:00:00Z",
+  "image": {
+    "src": "/img/articles/small-modular-reactors-economics-explainer-2026.jpg",
+    "caption": "A factory-built reactor module on its transport cradle \u2014 the manufacturing step small modular reactors promise, and the licensing, financing and site steps they do not change."
+  },
+  "keyTerms": [
+    {
+      "term": "Small modular reactor (SMR)",
+      "definition": "A nuclear reactor small enough \u2014 roughly 50 to 300 megawatts \u2014 to be built as modules in a factory and assembled on site, instead of a 1,000-plus megawatt plant poured over a decade."
+    },
+    {
+      "term": "Capex per kilowatt",
+      "definition": "What a plant costs to build for each kilowatt of capacity. It is the number the nuclear argument lives or dies on: new US nuclear runs roughly $12,300 to $17,570 per kilowatt, against $1,450 to $2,100 for a combined-cycle gas plant."
+    },
+    {
+      "term": "Levelized cost of energy (LCOE)",
+      "definition": "The flat price per megawatt-hour that repays the construction bill and earns a return over the plant's life. For nuclear, 80 to 90 percent of that number is the capital charge \u2014 fuel and operating costs are small."
+    },
+    {
+      "term": "Capacity factor",
+      "definition": "How much electricity a plant actually produces as a share of what it could produce running flat out all year. The US nuclear fleet sits above 90 percent; that reliability is why the existing fleet is valuable."
+    },
+    {
+      "term": "Capacity auction",
+      "definition": "The market that pays generators to be available when demand peaks, separate from the energy they sell. PJM's clearing price went from about $29 to $333.44 per megawatt-day, which is where a lot of existing nuclear's extra cash came from."
+    },
+    {
+      "term": "HALEU",
+      "definition": "High-assay low-enriched uranium, enriched to between 5 and 19.75 percent instead of the 3 to 5 percent in today's reactor fuel. Nine of ten advanced designs funded by the Department of Energy depend on it, and Western supply is barely a pilot line."
+    }
+  ],
+  "bottomLine": "Small modular reactors are a real engineering idea wrapped in an accounting promise it has not kept. The only SMR that got close to being built ended up costing more per kilowatt than the Vogtle project everyone calls a disaster, and no US commercial SMR has produced a single megawatt-hour. The AI-nuclear money that has actually been signed went to reactors that were already standing \u2014 restarts, licence extensions and uprates on licensed, interconnected sites. The moat in this trade is an operating licence and a grid connection, not a factory line. That is why the operators of existing fleets got repriced first, and why the designers of unbuilt modules are the ones whose valuations depend on an order book that does not exist yet.",
+  "bodyHtml": "<p>An SMR is a nuclear reactor built small on purpose: roughly 50 to 300 megawatts, welded in a factory and shipped as a module. It is not a 1,000-plus megawatt plant poured over a decade.</p><p>The designs differ more than the acronym admits. NuScale's US460 is 77 megawatts a module, six to a plant. GE Vernova Hitachi's BWRX-300 is about 300 megawatts on natural circulation and passive safety. TerraPower's Natrium is 345 megawatts, with molten-salt storage that can push output to 500. The buyers are utilities \u2014 and, increasingly, hyperscalers who need firm power at three in the morning.</p><p>The pitch is cheap and fast. The record says otherwise: the further an SMR actually got, the more it cost per kilowatt.</p><p>Start with what new nuclear really costs, because the SMR case is built on escaping it. Plant Vogtle's units 3 and 4 were budgeted near $14 billion for completion by 2017. They landed at $36.8 billion, about seven years late \u2014 roughly $16,500 per kilowatt counting financing, more than double the cost and more than twice the time. Georgia regulators let $11.1 billion of it land on ratepayers, and residential bills rose more than 20%.</p><p>Capex per kilowatt is the build price for one unit of capacity, and it's the number nuclear lives or dies on. Lazard puts new US nuclear at $12,300 to $17,570 per kilowatt and $175 to $255 per megawatt-hour. Combined-cycle gas runs $1,450 to $2,100 per kilowatt and $51 to $129 per megawatt-hour, built in 24 months against nuclear's 84.</p><p>LCOE is the flat price per megawatt-hour that repays the build and earns a return. For nuclear, 80 to 90% of it is the capital charge; fuel and operations are small. Capex and schedule are the economics.</p><p>Which is why NuScale's Carbon Free Power Project is the case that matters. Its target price was $58 per megawatt-hour. A 2023 review put it at $89, up 53%. Project cost rose from $5.3 billion to $9.3 billion for 462 megawatts \u2014 roughly $20,000 per kilowatt. That is worse than Vogtle, the project everyone calls a disaster.</p><p>Steel plate was up 54%, carbon steel piping 106%, rates 200 basis points higher. The estimate got worse as it got more real. UAMPS terminated it in November 2023 with about a quarter of the output subscribed against an 80% target.</p><p>Financing does the rest. A nuclear plant is a 60-to-80-year mortgage. Move the rate on a $12,000-per-kilowatt asset from 5% to 9% and you add roughly $56 per megawatt-hour of lifetime cost, more than the entire LCOE of a new gas plant.</p><p>The bull answer is the learning curve: first units are dear, later ones get cheap because they're small and factory-made. Ontario Power Generation's Darlington BWRX-300 is budgeted at C$6.1 billion for about 300 megawatts, near C$20,300 per kilowatt; all four at C$20.9 billion works out near C$17,400. That's a 14% curve on paper, delivered nowhere in the West.</p><p>Modular doesn't fix licensing either. The NRC licenses at a site, so a factory-built module still needs a construction permit, an operating licence, an interconnect and a local fight. Design certification is the easy half: NuScale's US460 got standard design approval in 22 months, against about six years for the earlier design. The Part 53 rule, effective April 2026, allows manufacturing licences and factory fuel loading \u2014 a real unlock, with nothing filed under it yet.</p><p>The scoreboard is blunt. No US commercial SMR has poured first nuclear concrete for a power unit, loaded fuel, reached criticality or generated a commercial megawatt-hour. Four microreactors hit criticality in a DOE pilot, all zero-power demonstrations. A criticality is not a kilowatt-hour.</p><p>Fuel is the other dependency. Most advanced designs need HALEU, enriched to 5\u201319.75% instead of today's 3\u20135%, and nine of ten DOE-funded designs depend on it. Russia historically held about 44% of global enrichment capacity. Centrus holds a $900 million task order for a cascade starting at 12 metric tons a year, with first new capacity by 2029 \u2014 twelve tons feeds a handful of modules.</p><p>Now separate the things the press conflates. Microsoft is backing Three Mile Island Unit 1's restart as the Crane Clean Energy Center, 835 megawatts. Amazon contracted up to 1.9 gigawatts from Talen's Susquehanna through 2042. Meta signed 20-year deals for 1,121 megawatts at Constellation's Clinton and about 2.6 gigawatts with Vistra, built from existing output plus 433 megawatts of uprates. Every one of those is the fleet that already exists.</p><p>Uprates are the cheapest megawatts on earth. Constellation is spending about $800 million to add 158 megawatts at Braidwood and Byron. That is roughly $5,000 per incremental kilowatt, on licensed, interconnected sites that run more than 90% of the time \u2014 about double a gas plant's utilization and triple a wind farm's.</p><p>Genuinely new builds are the third bucket: TerraPower's Natrium, the BWRX-300 at TVA's Clinch River, Kairos's Hermes, X-energy with Amazon, Oklo's Aurora. None produces power. Carnegie Endowment counts up to about 13 gigawatts of announced hyperscaler nuclear agreements. Roughly 6.9 gigawatts of that arrives through PPAs by the early 2030s \u2014 about 102 terawatt-hours a year. That is under a fifth of projected data-center demand growth through 2035.</p><p>What got repriced is the fleet already running, through a mechanism hiding on your household bill. Part of that monthly number is a reliability payment set by PJM's capacity auction, which moved from about $29 per megawatt-day to $270, then $329, then $333.44 at the FERC-approved cap. The latest round left the region about 6,600 megawatts short of its reliability requirement, a first, and PJM's own market monitor calls the result not competitive. A merchant nuclear operator collected roughly ten times more for the same megawatt.</p><p>A new entrant can't copy that. It spends $12,000 to $18,000 per kilowatt and 7 to 12 years to reach the same market, by which point the auction may have normalized. The moat is a licence, an interconnect, a fuelled reactor \u2014 incumbency, not innovation. The AI trade in nuclear is a title deed wearing a lab coat.</p><p>The bear case isn't subtle. Nuclear is elite on fuel and reliability, terrible on capital and calendar, and gas builds at roughly an eighth of the capex in a third of the time.</p><p>The record is a graveyard of estimates. Olkiluoto 3 went from about \u20ac3.2 billion to near \u20ac11 billion, and from four years to eighteen. Flamanville 3 ran from \u20ac3.3 billion toward \u20ac20 billion. Hinkley Point C went from \u00a318 billion to a range above \u00a330 billion. Vogtle doubled. Only continuous builders hit schedule \u2014 same design, same workforce \u2014 which is exactly what the West stopped doing.</p><p>And the thing that made nuclear investable, a capacity market pinned at the cap, is a political construct an election or a data-center backlash can move. What proves the bears right: a vendor's published capex estimate rising at final investment decision, the way NuScale's did. Or PJM normalizing while gas and batteries close the gap. Or a hyperscaler trimming nuclear from committed to exploratory.</p><p>Two equities hide under one theme. <a href=\"/stocks/CEG/\">Constellation</a> and <a href=\"/stocks/VST/\">Vistra</a> own licences, interconnects and fuelled reactors; their lever is capacity prices, hyperscaler PPAs and uprate returns on capital already sunk. Their risk is multiple compression, not physics \u2014 the market has taken roughly a third off their highs while cash kept coming. The SMR pure-plays sell a promise priced on order books that don't exist, and they're down about four-fifths from their highs, which is the market repricing a brochure. Operators re-rate if capacity prices hold and restarts convert on schedule at disclosed costs. Developers need a signed, fixed-price EPC contract with a real offtaker behind it, not another partnership.</p><p>So watch the boring things. TVA's board actually voting to build Clinch River, with an EPC contract and a cost estimate attached. A BWRX-300 design certification application actually filed \u2014 there's no US certification yet, only topical reports.</p><p>Then first nuclear concrete at a commercial power SMR. HALEU delivered and loaded into a specific reactor, not produced on a slide. Darlington's cost-to-complete updates, the leading indicator for every BWRX-300 here. And the PJM auction staying at the cap, because that, not the reactor design, pays the dividend.</p><p>The reactors get the headlines. The auction gets the money.</p><p class=\"disclosure\">Disclosure: The Signal holds no public position in CEG, VST or META. Positions may change. This is analysis, not financial advice.</p>",
+  "tags": [
+    "SMR",
+    "small modular reactors",
+    "nuclear",
+    "AI power",
+    "PJM capacity auction",
+    "HALEU",
+    "Vogtle",
+    "NuScale",
+    "Constellation",
+    "Vistra",
+    "data center power"
+  ],
+  "links": [
+    {
+      "label": "NRC \u2014 Part 53 advanced reactor rulemaking",
+      "url": "https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/part-53"
+    },
+    {
+      "label": "NRC \u2014 NuScale US460 standard design approval",
+      "url": "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/nuscale-us460"
+    },
+    {
+      "label": "NRC \u2014 GE Vernova Hitachi BWRX-300 pre-application review",
+      "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/gvh-bwrx-300"
+    },
+    {
+      "label": "PJM \u2014 2027/2028 Base Residual Auction report",
+      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf"
+    },
+    {
+      "label": "Lazard \u2014 Levelized Cost of Energy+ version 19",
+      "url": "https://lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
+    },
+    {
+      "label": "EIA \u2014 US nuclear industry",
+      "url": "https://www.eia.gov/energyexplained/nuclear/us-nuclear-industry.php"
+    },
+    {
+      "label": "Carnegie Endowment \u2014 Beyond the Hype: hyperscaler nuclear commitments",
+      "url": "https://carnegieendowment.org/research/2026/06/beyond-the-hype-assessing-hyperscaler-nuclear-commitments-against-us-energy-realities"
+    },
+    {
+      "label": "Science \u2014 NuScale/UAMPS Carbon Free Power Project cancelled",
+      "url": "https://www.science.org/content/article/deal-build-pint-size-nuclear-reactors-canceled"
+    },
+    {
+      "label": "Centrus \u2014 $900 million DOE HALEU task order",
+      "url": "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/"
+    },
+    {
+      "label": "OPG \u2014 Darlington New Nuclear costs",
+      "url": "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2025-first-quarter-financial-results/"
+    }
+  ],
+  "meta": {
+    "author": "The Signal",
+    "estimatedReadTime": "6 min read",
+    "seoKeywords": [
+      "small modular reactors",
+      "SMR economics",
+      "SMR cost per kW",
+      "AI nuclear power",
+      "PJM capacity auction",
+      "HALEU supply",
+      "Vogtle cost overrun",
+      "NuScale CFPP",
+      "CEG VST nuclear"
+    ],
+    "relatedTickers": [
+      "CEG",
+      "VST",
+      "META"
+    ],
+    "sourceLinks": [
+      "https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/part-53",
+      "https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/applicant-projects/nuscale-us460",
+      "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/gvh-bwrx-300",
+      "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf",
+      "https://lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf",
+      "https://www.eia.gov/energyexplained/nuclear/us-nuclear-industry.php",
+      "https://carnegieendowment.org/research/2026/06/beyond-the-hype-assessing-hyperscaler-nuclear-commitments-against-us-energy-realities",
+      "https://www.science.org/content/article/deal-build-pint-size-nuclear-reactors-canceled",
+      "https://www.centrusenergy.com/news/centrus-signs-contract-with-department-of-energy-for-900-million-award-intends-to-transition-haleu-production-cascade-to-commercial-operation/",
+      "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2025-first-quarter-financial-results/"
+    ]
+  }
+}
