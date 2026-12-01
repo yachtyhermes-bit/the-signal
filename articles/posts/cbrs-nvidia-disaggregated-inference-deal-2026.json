@@ -1,0 +1,110 @@
+{
+  "slug": "cbrs-nvidia-disaggregated-inference-deal-2026",
+  "title": "Cerebras Splits AI Inference Between Nvidia Chips and Its Own",
+  "subtitle": "The wafer-scale challenger now pairs Nvidia's GB300 racks with its own machines — and disclosed not one dollar of it",
+  "summary": "Cerebras announced a multiyear collaboration with Nvidia that pairs Nvidia GB300 racks with its CS-3 systems to split AI inference into two stages. No financial terms were disclosed, but the deal reframes Cerebras as a component inside Nvidia's architecture rather than a replacement for it.",
+  "ticker": "CBRS",
+  "tickerName": "Cerebras Systems",
+  "company": "Cerebras Systems Inc.",
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-01T15:30:00Z",
+  "price": 99.56,
+  "featured": true,
+  "premium": false,
+  "tags": [
+    "CBRS",
+    "Cerebras Systems",
+    "NVIDIA",
+    "disaggregated inference",
+    "wafer-scale",
+    "Dynamo",
+    "NVLink Fusion",
+    "AI inference",
+    "gross margin",
+    "OpenAI",
+    "Culper Research",
+    "GB300 NVL72"
+  ],
+  "links": [
+    {
+      "label": "Cerebras and NVIDIA: multiyear strategic collaboration on disaggregated inference — GB300 NVL72 on prefill, CS-3 on decode, no financial terms disclosed (Dec. 1, 2026)",
+      "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference"
+    },
+    {
+      "label": "NVIDIA newsroom: Cerebras and NVIDIA collaborate to accelerate agentic inference (Dec. 1, 2026)",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    },
+    {
+      "label": "Cerebras: third quarter 2026 results — record revenue of $210.8 million, cloud at 67% of revenue, $26.1 billion of remaining performance obligations, 700 MW contracted (Nov. 12, 2026)",
+      "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-delivers-record-revenue-third-quarter-2026"
+    },
+    {
+      "label": "Cerebras third quarter 2026 earnings call transcript — capacity constraints on the initial OpenAI tranches, hardware-versus-cloud optionality (Nov. 12, 2026)",
+      "url": "https://stockanalysis.com/stocks/cbrs/transcripts/731670-q3-2026/"
+    },
+    {
+      "label": "Reuters: Cerebras shares jump on Nvidia tie-up to speed up AI agents (Dec. 1, 2026)",
+      "url": "https://www.reuters.com/business/cerebras-shares-jump-nvidia-tie-up-speed-up-ai-agents-2026-12-01"
+    },
+    {
+      "label": "Investing.com: Cerebras soars on multiyear AI inference deal with Nvidia (Dec. 1, 2026)",
+      "url": "https://www.investing.com/news/stock-market-news/cerebras-soars-22-on-multiyear-ai-inference-deal-with-nvidia-5058106"
+    },
+    {
+      "label": "CS-3 datasheet — WSE-3 on a single 46,225 square millimetre wafer: 4 trillion transistors, 900,000 cores, 44 GB of on-chip SRAM, 21 PB/s of on-chip bandwidth",
+      "url": "https://cdn.sanity.io/files/e4qjo92p/production/864133620041e5af418074842e42a669c137fa23.pdf"
+    },
+    {
+      "label": "24/7 Wall St.: a rival wafer-scale chipmaker is now a customer, and the 2027 roadmap extends Nvidia's hold on the inference stack (Dec. 1, 2026)",
+      "url": "https://247wallst.com/cards/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference-nvda-press-release-01m8rhefwxgkyd2866b5dk2245"
+    },
+    {
+      "label": "Wall Street Journal: Cerebras lifts outlook as cloud revenue surges, even as direct chip sales fell (Nov. 12, 2026)",
+      "url": "https://www.wsj.com/business/earnings/cerebras-lifts-outlook-as-cloud-revenue-surges-in-third-quarter-87d7cba2"
+    }
+  ],
+  "bodyHtml": "<p>For years, Cerebras Systems ran one message: you don't need Nvidia GPUs to serve AI. On Dec. 1, at Nvidia's own conference in Washington, it paired a rack of those GPUs with its own machine and called it a collaboration.</p><p>The arrangement is a multiyear \"strategic collaboration\" on disaggregated inference. Nvidia's GB300 NVL72 racks handle the prompt; Cerebras' CS-3 systems write the answer; Nvidia's open-source Dynamo software decides which job goes where. Cerebras' KVPortal, hosted on Nvidia GPUs, shuttles the model's working memory between the two halves over a fast remote-direct-memory link. Operators can pull the Nvidia boxes back for other workloads when demand shifts. The release discloses no dollar figure, no volume commitment, no exclusivity, and no benchmarks. It calls the thing a reference design, not an order book.</p><p>So what is Cerebras? It builds the Wafer Scale Engine, a chip the size of a dinner plate instead of a postage stamp. Rather than slicing a wafer into hundreds of chips, it uses the whole thing as one processor. That keeps the model's weights sitting in memory on the chip instead of jogging back and forth to external memory. It's like cooking with every ingredient on the counter instead of walking to the pantry for each one. You can buy a fridge-sized CS-3 for your own building, or rent time on Cerebras hardware over the web.</p><div class=\"stats-card\"><div class=\"stats-card-title\">The Numbers That Matter</div><table class=\"stats-table\"><tr><td class=\"stat-label\">Price <span class=\"stats-live-badge\">LIVE</span></td><td class=\"stat-value\" data-live-ticker=\"CBRS\" data-live-field=\"price\">$99.56</td></tr><tr><td class=\"stat-label\">Market Cap</td><td class=\"stat-value\">$30.5B</td></tr><tr><td class=\"stat-label\">Forward P/E</td><td class=\"stat-value\">67.7x</td></tr><tr><td class=\"stat-label\">Total Revenue (TTM)</td><td class=\"stat-value\">$755.7M</td></tr><tr><td class=\"stat-label\">52-Week Low</td><td class=\"stat-value\">$77.84</td></tr><tr><td class=\"stat-label\">52-Week High</td><td class=\"stat-value\">$386.34</td></tr><tr><td class=\"stat-label\">Analyst Consensus</td><td class=\"stat-value\">Strong Buy (11 analysts)</td></tr><tr><td class=\"stat-label\">Analyst Target Mean</td><td class=\"stat-value\">$210.18</td></tr></table><div class=\"stats-card-note\">Price refreshes live &middot; All other figures as of December 1, 2026</div></div><p>Now the mechanism, because this deal only makes sense once you see it. Answering a prompt happens in two stages. Prefill is the model reading your entire prompt at once — a throughput problem, and it loves wide parallel hardware. Decode is the model writing the reply one token at a time, and at every step it re-reads its own weights, which makes it a memory-bandwidth problem rather than a raw-compute one.</p><p>Your group chat already works this way. The person who reads the whole thread and the person who types the clever reply are rarely the same person. Nvidia wins prefill. Wafer-scale wins decode. Splitting them means each stage runs on the silicon that's actually good at it, which is how you get more tokens per megawatt of power somebody has to pay for.</p><p>Here's the part that got lost in the headline: Cerebras was already doing this. In November it reported that AMD Instinct GPUs on prefill plus CS-3 on decode delivered five times the tokens per megawatt of a CS-3-only setup. Token speed did not drop. Its AWS arrangement is built the same way, with Trainium on prefill. The architecture predates Nvidia. What's new is that the prefill partner is now the market leader, and that Dynamo and the NVLink Fusion roadmap pull Cerebras deeper into Nvidia's software and rack standards.</p><p>Co-founder and CTO Sean Lie put it plainly: \"The whole ecosystem benefits when developers can put both architectures to work in the same system.\" Nvidia's Ian Buck framed the demand side. \"Agents are driving up demand for faster—and new—inference workloads,\" he said.</p><p>Why it matters to AI: decode is the stage that gets more expensive as agents take more steps and haul more context around. That's the workload everyone is suddenly building for, and it's the one wafer-scale is structurally good at.</p><p>Why it matters to the stock is not \"Cerebras sells more boxes.\" It's that Cerebras stops being an exotic alternative. If disaggregated inference becomes the default layout of an AI data center, the company becomes a component every operator has to buy.</p><p>The backlog already sits at $26.1B, with 700 megawatts under contract for delivery by end-2027. The market is paying a multiple that assumes the promised tripling of revenue lands. The stock jumped roughly a quarter on a deal with no disclosed revenue in it at all. It is pricing the architecture argument, not the contract. Even after that move it's still down about two-thirds from its debut high.</p><p>The bears aren't hard to find. Nvidia kept the control plane. Dynamo schedules the work, KVPortal runs on Nvidia GPUs, and Cerebras effectively rents most of the system from the company it competes with. Every unit shipped drags Nvidia silicon along with it. The 2027 roadmap trades independence for convenience, since Vera Rubin and MGX are Nvidia's interfaces.</p><p>The growth engine is also the low-margin one. Cloud is 67% of revenue at 24.3% gross margin, and total GAAP gross margin has halved to 20.0%. Trailing free cash flow is negative about $1.39B on capex running near $500M a quarter. Tripling revenue on those margins means tripling the capital.</p><p>The backlog leans on one counterparty. Cerebras is already running late on the first tranches of that OpenAI agreement after struggling to contract data-center capacity. Short seller Culper Research has argued wafer-scale engines last only 1.5 to 2.5 years in service. Management contests it, no third party has verified it, and it's an allegation, not a fact. What would prove the bears right: core gross margin missing the 47-49% guided for Q4, or the 2027 tripling slipping, or cloud mix climbing while margins stay in the twenties.</p><p>Watch the Q4 print for one number — core gross margin — and whether hardware revenue stops falling.</p><p>The rivalry didn't end. It got a shared rack.</p><p class=\"disclosure\">Disclosure: The Signal holds no position in CBRS. Positions may change. This is not financial advice.</p>",
+  "meta": {
+    "author": "The Signal Editorial",
+    "estimatedReadTime": "6 min",
+    "editorialTags": [
+      "cbrs",
+      "cerebras",
+      "nvidia",
+      "disaggregated-inference",
+      "wafer-scale",
+      "prefill-decode",
+      "dynamo",
+      "nvlink-fusion",
+      "gross-margin",
+      "inference-economics"
+    ],
+    "seoKeywords": [
+      "Cerebras stock",
+      "CBRS stock",
+      "Cerebras Nvidia deal",
+      "Cerebras NVIDIA collaboration",
+      "disaggregated inference",
+      "Cerebras CS-3",
+      "Nvidia GB300 NVL72",
+      "Cerebras wafer scale engine"
+    ],
+    "keyMetrics": {
+      "Price": 99.56,
+      "Market Cap": "$30.5B",
+      "Forward P/E": "67.7x",
+      "Total Revenue (TTM)": "$755.7M",
+      "52-Week Low": 77.84,
+      "52-Week High": 386.34,
+      "Analyst Consensus": "Strong Buy (11 analysts)",
+      "Analyst Target Mean": 210.18
+    }
+  },
+  "image": {
+    "src": "/img/articles/cbrs-nvidia-disaggregated-inference-deal-2026.jpg",
+    "fit": "cover",
+    "caption": "A process engineer inspects a 300mm silicon wafer in a cleanroom. Cerebras uses the whole wafer as a single processor instead of cutting it into individual chips. Photo: The Signal / AI-generated.",
+    "alt": "Photo-realistic editorial photograph of a process engineer in a white cleanroom coverall, face mask and gloves holding a full 300mm mirror-polished silicon wafer up to the light at a stainless steel inspection bench, a probe station softly out of focus behind."
+  }
+}
