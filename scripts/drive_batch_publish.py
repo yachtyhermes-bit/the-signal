@@ -30,21 +30,39 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from drive_publish import parse  # noqa: E402
 
 
+_TOKEN = {'value': None, 'tried': False}
+
+
+def api_token():
+    """Cached Drive read-only token, or None when the API is not usable."""
+    if _TOKEN['tried']:
+        return _TOKEN['value']
+    _TOKEN['tried'] = True
+    try:
+        from google.auth.transport.requests import Request
+        from google.oauth2 import service_account
+        if not SA_FILE.exists():
+            return None
+        creds = service_account.Credentials.from_service_account_file(
+            str(SA_FILE), scopes=['https://www.googleapis.com/auth/drive.readonly'])
+        creds.refresh(Request())
+        _TOKEN['value'] = creds.token
+    except Exception:
+        _TOKEN['value'] = None
+    return _TOKEN['value']
+
+
 def api_list():
     """Drive API v3 listing. Returns None when the API or sharing is not set up."""
     try:
         import requests
-        from google.auth.transport.requests import Request
-        from google.oauth2 import service_account
     except ImportError:
         return None
-    if not SA_FILE.exists():
+    token = api_token()
+    if not token:
         return None
     try:
-        creds = service_account.Credentials.from_service_account_file(
-            str(SA_FILE), scopes=['https://www.googleapis.com/auth/drive.readonly'])
-        creds.refresh(Request())
-        out, token = [], None
+        out, page = [], None
         while True:
             params = {
                 'q': f"'{FOLDER_ID}' in parents and trashed=false",
@@ -52,16 +70,16 @@ def api_list():
                 'pageSize': 200,
                 'orderBy': 'modifiedTime desc',
             }
-            if token:
-                params['pageToken'] = token
+            if page:
+                params['pageToken'] = page
             r = requests.get('https://www.googleapis.com/drive/v3/files', params=params,
-                             headers={'Authorization': f'Bearer {creds.token}'}, timeout=30)
+                             headers={'Authorization': f'Bearer {token}'}, timeout=30)
             if r.status_code != 200:
                 return None
             data = r.json()
             out += data.get('files', [])
-            token = data.get('nextPageToken')
-            if not token:
+            page = data.get('nextPageToken')
+            if not page:
                 return out
     except Exception:
         return None
@@ -95,6 +113,19 @@ def listing():
 
 
 def download(fid, name, dest):
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    token = api_token()
+    if token:
+        try:
+            import requests
+            r = requests.get(f'https://www.googleapis.com/drive/v3/files/{fid}',
+                             params={'alt': 'media'},
+                             headers={'Authorization': f'Bearer {token}'}, timeout=180)
+            if r.status_code == 200 and r.content:
+                dest.write_bytes(r.content)
+                return len(r.content)
+        except Exception:
+            pass
     url = f'https://drive.google.com/uc?export=download&id={fid}'
     req = urllib.request.Request(url, headers=DL_UA)
     with urllib.request.urlopen(req, timeout=120) as r:
