@@ -1,0 +1,101 @@
+{
+  "slug": "orcl-openai-backlog-credit-test-2026",
+  "title": "Oracle Sold $300 Billion of Capacity to a Customer That Isn't Growing",
+  "subtitle": "The cloud giant built a $664 billion backlog on future AI demand, but its anchor tenant is falling behind schedule.",
+  "summary": "Oracle shares dropped sharply in early trading after reports showed anchor tenant OpenAI missed its fourth-quarter revenue target and saw annualized growth flatten. The slowdown tests whether Oracle can service more than $125 billion in debt before its massive compute backlog converts into actual cash.",
+  "ticker": "ORCL",
+  "tickers": [
+    "ORCL"
+  ],
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-04T16:25:00Z",
+  "price": 107.69,
+  "changePercent": -7.3,
+  "featured": false,
+  "premium": false,
+  "bodyHtml": "<p>Think of your monthly phone bill or your Netflix subscription. When your paycheck stops growing, you rethink the penthouse lease. Oracle is the landlord holding that lease, and its star tenant's rent check just got complicated.</p><p>For forty years, Oracle sold the enterprise database software that quietly runs governments and banks—a reliable, cash-printing engine. Over the past three years, it took those billions and reinvented itself as the ultimate AI landlord. The playbook is straightforward. Build warehouse-scale data centers, pack them with hundreds of thousands of Nvidia chips, and rent raw computing power by the gigawatt to generative AI startups and corporate labs.</p><div class=\"stats-card\"><div class=\"stats-card-title\">The Numbers That Matter</div><table class=\"stats-table\"><tr><td class=\"stat-label\">Price <span class=\"stats-live-badge\">LIVE</span></td><td class=\"stats-value\" data-live-ticker=\"ORCL\" data-live-field=\"price\">$107.69</td></tr><tr><td class=\"stat-label\">Market Cap</td><td class=\"stats-value\">~$311B</td></tr><tr><td class=\"stat-label\">Forward P/E</td><td class=\"stats-value\">9.0</td></tr><tr><td class=\"stat-label\">Total Revenue (TTM)</td><td class=\"stats-value\">$71.8B</td></tr><tr><td class=\"stat-label\">52-Week Low</td><td class=\"stats-value\">$98.89</td></tr><tr><td class=\"stat-label\">52-Week High</td><td class=\"stats-value\">$250.25</td></tr><tr><td class=\"stat-label\">Analyst Consensus</td><td class=\"stats-value\">Strong Buy (40 analysts)</td></tr><tr><td class=\"stat-label\">Analyst Target Mean</td><td class=\"stats-value\">$236</td></tr></table><div class=\"stats-card-note\">Price refreshes live &middot; All other figures as of December 4, 2026</div></div><p>Its biggest bet landed in September 2025: a historic, five-year agreement to provide OpenAI with more than $300 billion in computing capacity, underpinned by 4.5 gigawatts of dedicated Stargate infrastructure. If chipmakers sell the engines, Oracle is the contractor laying down the highway. But that entire model hinges on one clean assumption: that the tenant's revenue compounds fast enough to pay for capacity built years ahead of schedule.</p><p>That assumption wobbled Thursday night. Reports revealed that OpenAI closed November with roughly $50 billion in annualized revenue. That is flat from two months earlier, nearly 20% behind its internal fourth-quarter target, and cooling after a muted debut for its GPT-6.2 model. The startup also trimmed its fundraising ambitions to up to $20 billion, down from an earlier $30 billion target. For Oracle, the listed company most levered to that balance sheet, the news sent shares tumbling about 7% in early trading to a fresh 52-week low. The drop leaves the equity roughly 60% below its June peak, erasing about half its value this year.</p><p>The slide immediately dragged down the rest of the neighborhood. Neocloud rivals like CoreWeave and Nebius fell 7% or more because every AI landlord operates under the exact same blueprint. Oracle has simply become the sector's canary in the server room. When Oracle trades well, the entire infrastructure buildout looks validated. When it cracks, it caps the entire complex.</p><p>The mechanics of Oracle's backlog explain why Wall Street flinched. The company finished August with an eye-popping $664 billion in remaining performance obligations, booking over $30 billion in fresh AI contracts during that quarter alone. Yet regulatory filings reveal that only about 13% of that backlog converts into recognized revenue over the next twelve months, with another 37% scheduled across years two and three. In plain terms, the backlog is not a liquid cash stream you can count on today; it is a five-year promise. A dollar promised in year four does nothing to pay the electric bill next week if your customer's growth curve suddenly flattens.</p><p>Here is the short case, and it is brutally straightforward. Oracle pre-built bespoke industrial capacity for a single tenant that cannot fund its commitments out of operating cash flow. OpenAI carries roughly $750 billion in total compute commitments against a $50 billion revenue run rate that just paused. To service that demand, Oracle poured $75.7 billion into capital expenditures over the trailing twelve months against $46.9 billion in operating cash flow, leaving free cash flow negative by $28.7 billion.</p><p>It now carries $125.3 billion in notes payable and $34.6 billion in operating leases, a debt load that pushed S&P Global Ratings to downgrade Oracle to BBB-—just one notch above junk status. The campuses at Abilene and Shackelford went up on one tenant's timetable, and gigawatt halls do not re-let overnight. The equity is already trading below the price of its recent $10 billion stock sale, making Oracle look less like a software blue-chip and more like a levered credit proxy.</p><p>The number that proves the bears right is management pushing positive free cash flow guidance past the second half of fiscal 2028.</p><p>For the equity to re-rate from its compressed forward multiple of nine times earnings, three dominoes must fall. First, the upcoming fiscal second-quarter print needs to show that backlog converting, keeping cloud infrastructure revenue growth near the 121% pace it posted last quarter. Second, the counterparty risk needs external validation—either OpenAI's revenue reaccelerates, or Oracle demonstrates its backlog is diversifying beyond a single lab. Third, the path to free cash flow turning positive in fiscal 2028 must hold firm without another dilutive capital raise. At nine times forward earnings, the market is not ignoring growth; it is demanding hazard pay for counterparty risk. That discount compresses the day contractual promises turn into deposited checks, and not an hour before.</p><p>What we are watching is Oracle's second-quarter print, which the company still has not dated and aggregators place between Dec. 10 and Dec. 14, with consensus near $21.3 billion of revenue. Any revision to the capital spending plan settles the debate. The buildout is set in concrete, but the checks still have to clear.</p><p class=\"disclosure\">Disclosure: The Signal holds no position in ORCL. Positions may change. This is not financial advice.</p>",
+  "tags": [
+    "ORCL",
+    "Oracle",
+    "OpenAI",
+    "AI infrastructure",
+    "neocloud",
+    "free cash flow",
+    "Stargate",
+    "AI capex",
+    "credit risk",
+    "backlog"
+  ],
+  "links": [
+    {
+      "label": "Oracle Q1 FY2027 results release (revenue, cloud growth, $664B RPO, capex, FY27 guidance)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+    },
+    {
+      "label": "Oracle Q1 FY2027 Form 10-Q (backlog conversion schedule, notes payable, operating leases)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+    },
+    {
+      "label": "Oracle Investor Day 2026 (FY2030 targets, free cash flow timeline)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm"
+    },
+    {
+      "label": "CNBC: OpenAI trails fourth-quarter revenue target by nearly 20%, WSJ reports",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "label": "OpenAI: Stargate advances with partnership with Oracle ($300B, 4.5GW)",
+      "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle"
+    },
+    {
+      "label": "TIKR: Oracle insists it is fully funded for OpenAI, and what its credit default swaps say",
+      "url": "https://www.tikr.com/blog/oracle-insists-its-fully-funded-for-openai-its-credit-default-swaps-disagree"
+    },
+    {
+      "label": "Quartz: OpenAI's revenue target and the GPT-6.2 debut",
+      "url": "https://qz.com/openai-year-end-revenue-target-gpt-6-2-120426"
+    },
+    {
+      "label": "FinanceFeeds: Oracle slides on the OpenAI report, results date still unannounced",
+      "url": "https://financefeeds.com/oracle-orcl-stock-108-friday-openai-revenue-report-results-date-unannounced-bull-114-bear-99"
+    }
+  ],
+  "meta": {
+    "author": "Charles Osi",
+    "estimatedReadTime": "5 min",
+    "keyMetrics": {
+      "Price": 107.69,
+      "Market Cap": "~$311B",
+      "Forward P/E": "9.0",
+      "Total Revenue (TTM)": "$71.8B",
+      "52-Week Low": 98.89,
+      "52-Week High": 250.25,
+      "Analyst Consensus": "Strong Buy (40 analysts)",
+      "Analyst Target Mean": 236.0
+    },
+    "relatedTickers": [
+      "CRWV",
+      "NBIS",
+      "MSFT"
+    ],
+    "seoKeywords": [
+      "Oracle stock",
+      "ORCL stock",
+      "Oracle OpenAI contract",
+      "Oracle $664 billion backlog",
+      "OpenAI revenue miss",
+      "Oracle free cash flow",
+      "Oracle credit rating",
+      "AI infrastructure spending",
+      "Stargate data centers",
+      "Oracle Q2 FY27 earnings"
+    ]
+  },
+  "image": {
+    "src": "/img/articles/orcl-openai-backlog-credit-test-2026.jpg",
+    "fit": "cover",
+    "caption": "A hyperscale shell under construction at dawn: capacity built years before the customer's revenue arrives. Photo: The Signal / AI-generated.",
+    "alt": "A half-built hyperscale data center at dawn, with an exposed steel frame, a tower crane, pallets of cooling units on a muddy access road and a single engineer in a hi-vis vest walking past a row of transformers."
+  }
+}
