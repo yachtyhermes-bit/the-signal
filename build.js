@@ -138,7 +138,7 @@ if (!fs.existsSync(SRC)) {
   console.error('ERROR: _backup_dist/ not found!');
   process.exit(1);
 }
-fs.rmSync(DST, { recursive: true, force: true });
+fs.rmSync(DST, { recursive: true, force: true, maxRetries: 6, retryDelay: 120 });
 fs.cpSync(SRC, DST, { recursive: true });
 
 // GUARD: Abort if homepage is suspiciously small (< 35KB = stripped design)
@@ -476,6 +476,7 @@ if (!template) {
         .replace(/{{SECTOR}}/g, sector)
         .replace(/{{SECTOR_UC}}/g, sectorName)
         .replace(/{{SUBTITLE_HTML}}/g, subtitle)
+        .replace(/{{BYLINE}}/g, (article.meta && article.meta.author) || 'Charles Osi')
         .replace(/{{DATE}}/g, article.date || '')
         .replace(/{{DATEMODIFIED}}/g, dateModified)
         .replace(/{{DATE_FORMATTED}}/g, formatDate(date))

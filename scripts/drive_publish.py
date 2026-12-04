@@ -97,8 +97,10 @@ def parse(md_path):
         if 'not investment advice' in ln.lower() or 'not financial advice' in ln.lower():
             disclosure = ln.strip().lstrip('> ').strip()
             break
-    if disclosure:
-        body += f'<p class="disclosure">{disclosure}</p>'
+    if not disclosure:
+        # house standard: every article carries the disclosure line
+        disclosure = 'This article is for information only and is not investment advice.'
+    body += f'<p class="disclosure">{disclosure}</p>'
 
     fields.update(
         bodyHtml=body,
@@ -125,6 +127,13 @@ def main():
     a = ap.parse_args()
 
     f = parse(a.md)
+    missing = [k for k in ('ticker', 'sector', 'slug', 'title') if not f.get(k)]
+    if missing:
+        sys.exit(f'DRAFT FORMAT ERROR: {a.md} is missing {", ".join(missing)}. '
+                 f'Expected Ticker/Sector/Slug/Title lines, a body under "Article:", '
+                 f'plus Bottom line / Key terms / Sources.')
+    if not f.get('bodyHtml'):
+        sys.exit(f'DRAFT FORMAT ERROR: no article body found in {a.md} (needs an "Article:" section).')
     slug = f['slug']
     ticker = f['ticker'].upper()
     out_json = os.path.join(POSTS, f'{slug}.json')
