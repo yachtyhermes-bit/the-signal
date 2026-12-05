@@ -456,7 +456,10 @@ if (!template) {
             `<p>${bottomLine}</p></div>`;
         }
         const relatedTickers = (article.tickers || (article.ticker ? [article.ticker] : []))
-          .filter(t => /^[A-Z.]+$/.test(String(t)));
+          .filter(t => /^[A-Z.]+$/.test(String(t)))
+          // Only tickers that actually have a generated /stocks/<T>/ page — a chip
+          // pointing at a missing report 404s (same guard as body ticker links).
+          .filter(t => fs.existsSync(path.join(DST, 'stocks', String(t), 'index.html')));
         if (relatedTickers.length > 0) {
           const chipHtml = relatedTickers.map(t =>
             `<a class="expl-ticker-chip" href="https://readthesignal.net/stocks/${escapeAttr(String(t))}/">${escapeHtml(String(t))}</a>`).join('');
