@@ -958,7 +958,10 @@ function formatDate(d) {
 const dataDir = path.join(ROOT, 'data');
 const distDataDir = path.join(DST, 'data');
 if (fs.existsSync(dataDir)) {
-  fs.cpSync(dataDir, distDataDir, { recursive: true });
+  fs.cpSync(dataDir, distDataDir, {
+    recursive: true,
+    filter: (src) => !/\.bak(-|$)/i.test(path.basename(src)),
+  });
   const dataCount = countFiles(distDataDir);
   console.log(`  ✅ ${dataCount} data files → dist/data/`);
 }
