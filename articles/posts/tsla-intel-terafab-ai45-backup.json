@@ -1,0 +1,92 @@
+{
+  "slug": "tsla-intel-terafab-ai45-backup",
+  "title": "Tesla Killed Its Own Chip. Now Intel Is the Backup Plan.",
+  "subtitle": "",
+  "summary": "Tesla scrapped its AI4.5 car chip over a memory bottleneck and is now talking to Intel about making its AI chips if its Terafab factory slips further — a backup plan that would hand the foundry business Intel desperately needs to the customer whose own chip empire is running late.",
+  "format": "explainer",
+  "ticker": "TSLA",
+  "tickers": [
+    "TSLA"
+  ],
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-07T16:15:47Z",
+  "featured": false,
+  "premium": false,
+  "bodyHtml": "<p>Elon Musk spent years telling investors that Tesla would design its own AI chips and, eventually, make them too. In the space of ten days, both halves of that promise took a hit. Tesla scrapped its next car chip, AI4.5, after it could not move data fast enough — and it is now talking to Intel about making Tesla's AI chips in Intel's factories if its own chip venture, Terafab, falls further behind.</p><p>The Information reported the AI4.5 cancellation on December 2, citing people familiar with the matter; Reuters carried the report, noting Tesla could not immediately be reached for comment; the company has not publicly confirmed the decision. But the sequence around it is on the public record, and it reads like a design that died in plain sight. On November 22, Musk posted on X that Tesla had cut AI4.5's memory from 32GB to 24GB because \"RAM is super expensive.\" He described the chip as \"a relatively small performance improvement that is mostly due to needing to upgrade RAM to LPDDR5X.\" Ten days later, the chip was gone. The problem, according to the reporting, was the memory swap itself: moving from the GDDR graphics memory in today's AI4 computer to LPDDR5X — the low-power memory used in phones — left the chip unable to shuttle data between memory and processor fast enough. Musk judged the program not worth saving.</p><p>That is a small chip with a big message. The bottleneck in AI hardware is no longer raw compute. It is feeding the compute — memory bandwidth, memory supply, and memory price. Musk said in November that the current AI4 computer now costs twice as much as it did, because of memory and storage prices. Data-center demand is soaking up advanced memory, and the squeeze is now reaching the car. Tesla's cars will keep running on AI4 while the company figures out what comes next, and it is rolling out its FSD v15 software on that existing hardware in the meantime. But the hardware roadmap has a hole in it, and the hole is exactly where the industry's scarcest resource sits.</p><p>The backup plan for the cars is to reach for bigger chips. Tesla is weighing adapting AI5 and AI6 — designs aimed mainly at the Optimus robot and data centers — for use in vehicles, according to The Information. The catch is power: those chips were built to draw far more electricity than a car computer, and a hungrier chip trims driving range. Tesla is reportedly considering simpler, lower-power versions, and has not settled on a final approach. The decision that was supposed to be an incremental step up has become a choice between a chip that is too weak and chips that are too thirsty.</p><p>Behind that sits the larger gamble. Terafab, the chipmaking venture Musk is building with SpaceX (and its xAI unit) in Austin, is supposed to end Tesla's dependence on outside foundries. The plan, as Musk laid it out in April, is to use Intel's next-generation 14A process to make chips at two Texas factories — one for vehicles and Optimus, one for AI data centers — eventually producing one terawatt of computing capacity a year. Bernstein has estimated that building that much capacity would cost between $5 trillion and $13 trillion in capital expenditure. The initial investment is about $16.8 billion, according to BeInCrypto.</p><p>Terafab is already slipping. Delivery of a key ASML lithography machine, expected by the end of 2026, has been rescheduled to early 2027 because the project's test production line will not be ready to receive it. Musk said on SpaceX's October earnings call that the venture is aiming for a first working test chip in May or June 2027 and volume production in the third quarter of 2028. Chip factories do not catch up quickly once timelines slip — and the venture reportedly told ASML this summer that it could need up to 100 lithography systems between 2027 and 2030.</p><p>That is the context for the Intel talks. According to The Information, Tesla has held talks with Intel about making its AI chips at Intel's own foundries if Terafab falls behind schedule. Intel joined Terafab in April, licensing its 14A process to the venture, and its engineers are already collaborating with Tesla's team on the technology. Under the reported backup plan, Intel would go from licensor to manufacturer. Tesla also reportedly explored licensing manufacturing know-how from TSMC, but those talks are unlikely to produce a deal, since TSMC does not want to give up control of its manufacturing technology. Nothing has been signed with Intel, and the talks are described as preliminary.</p><p>For Intel, this is the customer its foundry business has been waiting for — and the market's first reaction was not applause. Intel shares slipped about 3% in the Wednesday session the news circulated, giving back an early pop. The foundry posted a $1.9 billion operating loss in the third quarter. A named, high-volume commitment from Tesla would be the clearest proof yet that Intel's 14A process can win outside work. But a preliminary talk is not a commitment, and Intel's foundry has spent years promising that the next process node would be the one that turns it around.</p><p>For Tesla, the irony is sharp. The company that set out to own its chip stack now depends on three outside manufacturers — TSMC, which makes its AI5 chip today, Samsung, under a $16.5 billion deal signed in July 2025, and now potentially Intel — while its own factory is still waiting on its first lithography tool. Vertical integration is a fine strategy until the factory is late, the memory is expensive, and the chip in between gets cancelled.</p><p>The bull case is that this is exactly what a backup plan is for. Tesla's chip needs are real and growing: cars, robots, and data centers all draw from the same silicon pool, and Musk has said demand from his companies would eventually exceed total global chip output. If Terafab hits its May-June 2027 test-chip target, the Intel talks never have to become a deal. And if it does not, having the world's most storied chipmaker already inside the tent — licensing the process, evaluating the equipment, talking volumes — is a better position than starting from scratch. For Intel, even the conversation is validation: the customer with the most to lose from a bad foundry is treating 14A as a serious option.</p><p>The bear case answers that the pattern is the problem. AI4.5 is the second Tesla chip program to wobble in public, the ASML delay is the kind of slip that compounds, and the fallback chips for cars are unproven in vehicles. Memory prices are the constraint Musk himself keeps naming — he has said memory bandwidth is a constraint on AI5 as well — and no foundry deal fixes a memory market where data centers outbid everyone. Intel's foundry losses mean any Tesla volume would arrive at a business still learning to manufacture for others at scale. And the timeline is unforgiving: volume production in the third quarter of 2028 is the plan, but the test chip is still six months away and the factory is not yet ready to receive its first tool.</p><p>So watch three things. First, whether the Intel talks harden into anything with a number attached — a volume commitment, a process node, a date — before the middle of 2027, when Terafab is supposed to produce its test chip. Second, what Tesla actually puts in its next cars: a detuned AI5, a detuned AI6, or a longer stay on AI4. Third, memory prices, which are quietly setting the pace for the whole industry — if they keep rising, the next chip to get cut may not be Tesla's. Musk set out to build a chip empire. For now, he is renting one, and the landlord he is negotiating with is the company the last decade left for dead.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+  "bottomLine": "Tesla scrapped its AI4.5 car chip over a memory bottleneck and is now talking to Intel about making its AI chips if its Terafab factory slips further — a backup plan that would hand the foundry business Intel desperately needs to the customer whose own chip empire is running late.",
+  "keyTerms": [
+    {
+      "term": "Memory bandwidth",
+      "definition": "How fast data moves between a chip's memory and its processor; the bottleneck that reportedly killed AI4.5 after its switch to LPDDR5X memory."
+    },
+    {
+      "term": "LPDDR5X",
+      "definition": "Low-power memory used in phones; Tesla moved AI4.5 to it from GDDR graphics memory, and the chip then could not move data fast enough."
+    },
+    {
+      "term": "Terafab",
+      "definition": "The chipmaking venture Musk is building with Tesla, SpaceX, and xAI in Texas, aiming to eventually produce one terawatt of computing capacity a year."
+    },
+    {
+      "term": "14A",
+      "definition": "Intel's next-generation chipmaking process, licensed to Terafab and the technology at the center of the reported backup plan."
+    },
+    {
+      "term": "Foundry",
+      "definition": "A factory that manufactures chips designed by other companies; Intel's foundry business would make Tesla's chips under the reported plan."
+    },
+    {
+      "term": "EUV lithography",
+      "definition": "Extreme ultraviolet lithography, the machine technology used to print the finest features on advanced chips; Terafab's ASML tool delivery slipped to early 2027."
+    },
+    {
+      "term": "HBM",
+      "definition": "High-bandwidth memory, the advanced memory stacked beside AI accelerators; data-center demand for it is tightening memory supply and prices across the industry."
+    }
+  ],
+  "links": [
+    {
+      "label": "Reuters, December 2, 2026 — Tesla scrapped AI4.5 after memory-bandwidth problems, The Information reported, citing people familiar with the matter; Tesla did not immediately respond; Tesla considering adapting AI5 and AI6 for vehicles",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+    },
+    {
+      "label": "TheStreet, December 7, 2026 — Tesla held talks with Intel about making its custom AI chips as a fallback if Terafab runs late, per The Information; Terafab targets 1 terawatt of annual compute with a $16.8 billion initial investment; ASML machine now due early 2027; test chip May-June 2027, mass production Q3 2028",
+      "url": "https://www.thestreet.com/technology/elon-musk-quietly-lines-up-intel-as-teslas-chip-backup-plan"
+    },
+    {
+      "label": "Electronics Weekly, December 3, 2026 — EUV tool delay at Terafab's Austin prototype line prompted the Intel contingency talks; Intel's 14A process; Samsung's $16.5 billion deal for Tesla's A15 chip",
+      "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/"
+    },
+    {
+      "label": "TrendForce, December 3, 2026 — AI4.5 abandoned over memory bandwidth, per Reuters citing The Information; Tesla weighing AI5/AI6 in vehicles; Intel talks as Terafab backup; Terafab told ASML it could need up to 100 lithography systems in 2027-2030",
+      "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/"
+    },
+    {
+      "label": "Reuters, April 23, 2026 — Musk lays out Terafab: two Texas factories, Intel's 14A process, one terawatt of annual compute; Bernstein estimates $5-13 trillion capex for that capacity",
+      "url": "https://www.reuters.com/business/autos-transportation/elon-musk-lays-out-terafab-ai-chip-project-plan-2026-04-23/"
+    },
+    {
+      "label": "TIKR — Tesla weighs Intel to make its AI chips as Terafab slips; TSMC talks unlikely; Intel foundry posted a $1.9 billion Q3 operating loss",
+      "url": "https://www.tikr.com/blog/plot-twist-tesla-weighs-intel-to-make-its-ai-chips-as-musks-terafab-slips"
+    },
+    {
+      "label": "Chip Dispatch — AI4.5 cancelled December 2, ten days after Musk cut its memory to 24GB; cars stay on AI4; AI5/AI6 power draw could cut driving range",
+      "url": "https://chipdispatch.com/articles/tesla-scraps-ai4-5-car-chip-10-days-after-cutting-it-to-24gb"
+    }
+  ],
+  "tags": [
+    "tsla",
+    "tsla-intel-terafab-ai45-backup"
+  ],
+  "meta": {
+    "author": "The Signal Editorial Team",
+    "estimatedReadTime": "6 min"
+  },
+  "image": {
+    "src": "/img/articles/tsla-intel-terafab-ai45-backup.jpg",
+    "fit": "cover",
+    "caption": "Photo: The Signal / AI-generated.",
+    "alt": "Editorial image for 'Tesla Killed Its Own Chip. Now Intel Is the Backup Plan.'."
+  }
+}
