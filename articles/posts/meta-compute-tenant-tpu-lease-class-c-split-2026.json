@@ -1,0 +1,90 @@
+{
+  "slug": "meta-compute-tenant-tpu-lease-class-c-split-2026",
+  "ticker": "META",
+  "tickerName": "Meta Platforms",
+  "company": "Meta Platforms, Inc.",
+  "sector": "mega-cap",
+  "date": "2026-12-07T23:00:00Z",
+  "price": 650.6,
+  "premium": false,
+  "featured": false,
+  "sentiment": "neutral",
+  "title": "Meta Weighs Renting Google's AI Chips as Capital Spending Outruns Cash Flow",
+  "subtitle": "A reported deal to rent TPU servers reshapes operating costs before the 2027 split",
+  "summary": "Meta is reportedly negotiating tens of billions in server leases from rival Google while funding historic hardware buildouts. The transition from building proprietary data centers to renting third-party cloud capacity marks a major strategic shift for the stock.",
+  "tags": [
+    "META",
+    "Meta Platforms",
+    "Google TPU",
+    "Crux AI",
+    "AI capex",
+    "free cash flow",
+    "share buybacks",
+    "Class C stock split",
+    "Muse",
+    "AI infrastructure"
+  ],
+  "image": {
+    "src": "/img/articles/meta-compute-tenant-tpu-lease-class-c-split-2026.jpg",
+    "fit": "cover",
+    "caption": "A leased compute hall, where rented racks run hot and a company's own silicon waits on the dock. Image: The Signal / AI-generated.",
+    "alt": "Ink and watercolour cutaway illustration of a vast leased compute hall with rows of liquid-cooled racks, a brass tenant latch on each door, and wrapped pallets of idle in-house chips on the loading dock."
+  },
+  "links": [
+    {
+      "label": "Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    },
+    {
+      "label": "Meta Reports Fourth Quarter and Full Year 2025 Results",
+      "url": "https://www.prnewswire.com/news-releases/meta-reports-fourth-quarter-and-full-year-2025-results-302673127.html"
+    },
+    {
+      "label": "Tech Times: Meta nears lease of 75% of Blackstone-backed Crux AI capacity",
+      "url": "https://www.techtimes.com/articles/332116/20261203/google-tpu-lease-meta-nears-deal-75-blackstone-backed-crux-ai-capacity-not-yet-online.htm"
+    },
+    {
+      "label": "Reported terms: 375 megawatts of Google TPUs from Crux AI on a five-year lease",
+      "url": "https://valueaddvc.com/pulse/meta-google-tpu-lease-crux-ai-375mw-2026"
+    },
+    {
+      "label": "Meta: Meet Muse, your personal AI agent, now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu"
+    },
+    {
+      "label": "Meta: One-year update on compliance with Australia's social media ban",
+      "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban"
+    }
+  ],
+  "meta": {
+    "author": "Charles Osi",
+    "estimatedReadTime": "4 min",
+    "keyMetrics": {
+      "Price": 650.6,
+      "Market Cap": "~$1.66T",
+      "Forward P/E": "18.2",
+      "Total Revenue (TTM)": "$241.6B",
+      "52-Week Low": 520.26,
+      "52-Week High": 779.82,
+      "Analyst Consensus": "Strong Buy (58 analysts)",
+      "Analyst Target Mean": 844.26
+    },
+    "relatedTickers": [
+      "GOOGL",
+      "NVDA"
+    ],
+    "seoKeywords": [
+      "Meta stock",
+      "META stock",
+      "Meta Google TPU lease",
+      "Crux AI Meta",
+      "Meta capex 2026",
+      "Meta free cash flow negative",
+      "Meta buyback pause",
+      "Meta Class C stock split",
+      "Meta Muse AI agent",
+      "Meta AI infrastructure spending"
+    ]
+  },
+  "bodyHtml": "<p>Every time you open Instagram or check a WhatsApp message, a recommendation engine quietly puts a price on your attention. Meta runs Facebook, Instagram, WhatsApp and Threads for 3.64 billion people a day. It sells access to that audience, and advertising brings in roughly 98% of revenue.</p><p>Think of the company as an auction house running millions of bidding wars every second. Better artificial intelligence means sharper targeting, and sharper targeting means Meta can charge more for the same ad slot.</p><p>For years Mark Zuckerberg sold Meta as the most self-sufficient builder in artificial intelligence. The company designed its own MTIA chips and poured billions into private data centers.</p><p>Now it is reportedly in talks to rent roughly 375 megawatts of Google TPUs through Crux AI, a venture backed by Alphabet and Blackstone. A separate Google Cloud capacity deal of similar size is also under discussion. Meta is preparing to become a paying tenant inside its fiercest advertising rival's computer.</p><div class=\"stats-card\"><div class=\"stats-card-title\">The Numbers That Matter</div><table class=\"stats-table\"><tr><td class=\"stat-label\">Price <span class=\"stats-live-badge\">LIVE</span></td><td class=\"stats-value\" data-live-ticker=\"META\" data-live-field=\"price\">$650.60</td></tr><tr><td class=\"stat-label\">Market Cap</td><td class=\"stats-value\">~$1.66T</td></tr><tr><td class=\"stat-label\">Forward P/E</td><td class=\"stats-value\">18.2</td></tr><tr><td class=\"stat-label\">Total Revenue (TTM)</td><td class=\"stats-value\">$241.6B</td></tr><tr><td class=\"stat-label\">52-Week Low</td><td class=\"stats-value\">$520.26</td></tr><tr><td class=\"stat-label\">52-Week High</td><td class=\"stats-value\">$779.82</td></tr><tr><td class=\"stat-label\">Analyst Consensus</td><td class=\"stats-value\">Strong Buy (58 analysts)</td></tr><tr><td class=\"stat-label\">Analyst Target Mean</td><td class=\"stats-value\">$844.26</td></tr></table><div class=\"stats-card-note\">Price refreshes live &middot; All other figures as of December 7, 2026</div></div><p>Those lease talks matter far beyond Meta. If the most vertically integrated giant on the planet is negotiating to rent silicon from Google, the assumption that every tech titan will own its own computing empire starts to crack.</p><p>Compute is starting to look less like a private fortress and more like municipal electricity. You buy power wherever the grid has juice.</p><p>There is a catch in the fine print, though. Crux executives have reportedly accepted 50% odds of hitting their delivery dates, so Meta would be betting on hardware that does not exist yet.</p><p>The shift lands as the balance sheet absorbs real stress. Meta narrowed 2026 capital spending guidance to $135 billion to $145 billion, nearly double the $72.22 billion it spent in 2025.</p><p>Third-quarter operating cash flow was $32.79 billion. Capital spending was $34.91 billion. That gap turned free cash flow negative by $2.12 billion, the first cash drain of this buildout.</p><p>To cover it, Meta borrowed $24.91 billion in net long-term debt. It also stopped buying back stock altogether: zero repurchases in the first nine months of 2026, against $26.25 billion a year earlier. Total debt has climbed to $114.84 billion from $51.06 billion.</p><p>Renting racks instead of pouring concrete quietly reshapes the income statement. Build a data center and the cost sits on the balance sheet, bleeding into profits through years of depreciation. Sign a lease and the checks land straight in operating expenses, hitting margin immediately.</p><p>Meta's operating margin already fell to 20% in the third quarter from 40% a year earlier, dented by a $9.89 billion legal settlement. Strip that charge out and it was 35%.</p><p>The bear case does not need AI to be fake. It needs ad pricing to slow. Meta's entire return on this spending arrives through price, not volume.</p><p>Ad impressions grew 10% in the third quarter, down from 14% a year earlier, so momentum rests on average price per ad, which rose 14%. If pricing gains slip to high single digits while depreciation on $104 billion of trailing capital spending rolls onto the income statement, operating profit compresses again.</p><p>Interest expense is already running at $977 million a quarter, more than four times the year-ago level. Eighteen times forward earnings looks cheap right up until free cash flow runs red a second time.</p><p>And renting Google's silicon cuts both ways. It may be capital-efficient, but it also concedes that Meta's own chips cannot carry the load, and it turns a capital cost into permanent overhead.</p><p>For the stock to re-rate, three things have to happen. Ad pricing needs to keep compounding at double digits, because that is the only place the AI spending shows up as revenue.</p><p>Muse, the personal agent that more than 10 million people in the U.S. and Canada have set up, needs to become a paid product rather than a download trophy. Zuckerberg also has to convince the Street that capital spending peaks before interest costs eat the earnings.</p><p>Wall Street has not given up. Fifty-eight analysts carry a strong-buy consensus and a mean target well above today's price. The stock is roughly flat for the year after sitting down about a fifth in late November.</p><p>The market has already voted once that this capex is survivable. What we're watching is January's fourth-quarter call, where management has deferred its first real 2027 capacity budget. That single number will tell you whether Meta can afford to own its own infrastructure, or whether the rent checks are here to stay.</p><p class=\"disclosure\">Disclosure: The Signal holds no position in META. Positions may change. This is not financial advice.</p>"
+}
