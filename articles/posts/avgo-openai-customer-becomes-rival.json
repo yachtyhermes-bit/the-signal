@@ -1,0 +1,96 @@
+{
+ "slug": "avgo-openai-customer-becomes-rival",
+ "title": "The Customer Is Now the Competitor: OpenAI Will Sell the Chip It Built With Broadcom",
+ "subtitle": "",
+ "summary": "OpenAI told Wall Street its custom chip program is its top 2027 investment priority and that it plans to sell its Broadcom-built Jalapeño chips to other companies — turning Nvidia's biggest customer into a rival in inference, and giving Broadcom a new sales channel just as it reports tonight with $21.7 billion of AI revenue on the line and a $115 billion fiscal 2027 target to defend.",
+ "format": "explainer",
+ "ticker": "AVGO",
+ "tickers": [
+  "AVGO"
+ ],
+ "sector": "ai",
+ "sentiment": "neutral",
+ "date": "2026-12-09T16:16:18Z",
+ "featured": false,
+ "premium": false,
+ "bodyHtml": "<p>Nvidia's biggest customer has decided it would rather be Nvidia's competitor.</p><p>At Wells Fargo's TMT conference on Monday, OpenAI CFO Sarah Friar reportedly said the company's custom-chip program will be its \"#1 investment priority\" in 2027 — and that OpenAI plans to sell those chips to the wider industry. The chip is Jalapeño, OpenAI's first custom AI inference chip, co-developed with Broadcom. Until now, the story was that OpenAI built its own silicon to stop paying Nvidia's prices. The new story is that OpenAI wants to charge other people for the privilege of doing the same thing.</p><p>That is a different kind of threat, and it lands on the same day Broadcom reports earnings. Broadcom reports fiscal fourth-quarter results after the close on Wednesday, December 9, with a conference call at 5 p.m. ET. The quarter is already guided: about $34.8 billion of revenue, $21.7 billion of it from AI semiconductors, up 236 percent from a year earlier, at roughly a 66 percent non-GAAP operating margin. Wall Street expects $34.88 billion in revenue and adjusted earnings of $3.83 a share, up about 94 and 96 percent. The numbers that matter most, though, are the ones about next year — and Friar just changed what next year means.</p><p>Start with what Jalapeño is supposed to do. OpenAI designed it to cut hardware costs and improve its margins, with a leap in tokens per watt — the amount of AI output squeezed from each unit of power. Early tests reportedly showed Jalapeño delivering about 1.9 times the tokens per watt of Nvidia's GB200 on certain workloads, which at equivalent throughput could theoretically translate into a 33 to 47 percent reduction in power consumption. Those are vendor-adjacent benchmarks, not independent results, and they cover specific workloads — but if they hold up in the real world, they strike directly at the thing that makes inference expensive: electricity.</p><p>And inference is where the money is moving. Training a model is a one-time splurge; running it for a billion users is the permanent bill. Nvidia's gross margin has topped 70 percent for three straight fiscal years, and that margin is exactly what OpenAI is trying to capture for itself. Selling Jalapeño to others turns a customer that wants to pay Nvidia less into a seller offering other buyers the same savings. Nvidia would feel it first in inference, where cost and power — not raw training speed — drive the purchase decision.</p><p>Broadcom sits in the middle of all of it, and that is the complicated part. Broadcom co-designs and supplies Jalapeño, so every chip OpenAI sells to a third party is, in principle, Broadcom volume. The catch is that nothing reported so far says how Broadcom would share in chips OpenAI resells. What is clear is the scale of the program underneath it: in October 2025, Broadcom and OpenAI agreed to develop and deploy 10 gigawatts of OpenAI-designed accelerators and networking gear, starting in the second half of 2026 and running through the end of 2029. CEO Hock Tan has said OpenAI would deploy 1.3 gigawatts in fiscal 2027 and more than 5 gigawatts in fiscal 2028, making it Broadcom's second-largest custom-chip customer. TIKR's math puts OpenAI's 2028 orders at $100 billion or more of Broadcom's $230 billion AI revenue outlook for fiscal 2028.</p><p>That is also where the story gets fragile, because Jalapeño does not ship in large quantities until late 2027, according to The Information. The first deployment now in talks is small: about 300 megawatts of Jalapeño chips at an SB Energy data-center site in Texas, where lenders are reportedly discussing a rate in the high teens. Three hundred megawatts is 3 percent of the 10 gigawatts signed. Nothing Friar said should move Broadcom's estimates yet — the selling plan is a 2028 story, not a Wednesday story. What it does change is the shape of the demand: every Jalapeño sold to a buyer with its own cash is Broadcom volume that leans less on one lab's finances.</p><p>And one lab's finances are the weak link. The Wall Street Journal reported that OpenAI ended November with about $50 billion of annualized revenue, flat with two months earlier and nearly 20 percent below its internal target. Friar pushed back at the same conference, reportedly saying third-quarter revenue reached about $10 billion, up 140 to 150 percent year over year, with similar growth expected in the fourth quarter. Both things can be true at once — a fast-growing quarter that still missed an ambitious internal target — but the gap matters because OpenAI has signed about $750 billion of computing commitments through 2030 against more than $130 billion of cash, per the Journal. One estimate puts its cumulative free cash flow loss at $278 billion from 2026 to 2030. A company in that position does not fund a chip program, a data-center buildout, and a sales operation out of spare change. Selling chips is, in part, how you get someone else to help pay for capacity you cannot consume yourself.</p><p>Cerebras knows the feeling. The AI chip startup is also an OpenAI supplier, and OpenAI is about 34 percent of its third-quarter revenue. Its 750-megawatt deal, valued at more than $20 billion, is most of the $26.1 billion of remaining performance obligations it reported at the end of September, and management expects to triple revenue in 2027. That forecast now assumes OpenAI keeps buying Cerebras capacity while building a chip to sell against it. Cerebras makes the same pitch as Jalapeño — more fast tokens per megawatt — and now its biggest customer is its newest competitor, too.</p><p>None of this is happening in a vacuum. The PHLX Semiconductor Index fell 15 percent in October and 12 percent in November, its worst two-month stretch since 2008. Broadcom fell 7.82 percent on December 4, the session after the Journal's OpenAI revenue report, and remains roughly 35 percent below its June record close. The Federal Reserve decides on rates at 2 p.m. ET today, with markets pricing a 25-basis-point hike at about 98 percent, and the 10-year Treasury yield above 5 percent. The AI trade is being repriced as a credit story at the same time its biggest customer is becoming a chip vendor. That is a lot of plot for one Wednesday.</p><p>The bull case is straightforward: Broadcom gets paid whichever lab wins. Its AI semiconductor revenue reached $16.7 billion in the third quarter, up 221 percent year over year, and Tan expects about $115 billion in fiscal 2027 and $230 billion in fiscal 2028, with analysts expecting normalized earnings per share to more than quadruple from $6.82 in fiscal 2025 to $30.15 in fiscal 2028. If Jalapeño works, Broadcom's custom-chip franchise gains a second engine — OpenAI's own sales — on top of its existing customers, including Anthropic, which Broadcom expects to become its largest custom-chip customer in 2027. The June launch materials already pitched Jalapeño at models \"across the industry.\" Friar turned a pitch into a plan.</p><p>The bear case answers that the plan has to survive OpenAI's balance sheet first. Mass shipments are a year away, the first site is 300 megawatts with high-teens financing, and the $115 billion fiscal 2027 target depends on customers whose spending is increasingly funded by debt. There is also a concentration warning flashing from the other direction: analyst Ming-Chi Kuo's industry surveys reportedly indicate Google is cutting planned 2027 shipments of the Broadcom-designed TPU 8i, which would make Anthropic and OpenAI even more important to Broadcom's outlook — two customers with enormous financing needs of their own. And if Jalapeño's efficiency claims do not survive mass production, OpenAI will have spent its top investment priority on a chip that only it uses, in data centers it is still figuring out how to pay for.</p><p>So watch three things tonight. First, whether fourth-quarter AI revenue lands at or above the $21.7 billion guide — Broadcom has matched or beaten its own AI revenue guidance in each of the last six quarters, so a miss would be the story. Second, whether Tan repeats the roughly $115 billion fiscal 2027 AI target and guides first-quarter AI revenue near $24 billion, the level that keeps the target on an even growth path. Third, whether he says anything at all about Jalapeño's path to outside customers — and about Google's TPU orders. The options market has priced roughly an 11 percent move in Broadcom's stock, about $159 billion of market value, on the answers. The AI chip war used to be Nvidia versus everyone else. As of Monday, it is Nvidia versus everyone else, including its own best customer.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+ "bottomLine": "OpenAI told Wall Street its custom chip program is its top 2027 investment priority and that it plans to sell its Broadcom-built Jalapeño chips to other companies — turning Nvidia's biggest customer into a rival in inference, and giving Broadcom a new sales channel just as it reports tonight with $21.7 billion of AI revenue on the line and a $115 billion fiscal 2027 target to defend.",
+ "keyTerms": [
+  {
+   "term": "Jalapeño",
+   "definition": "OpenAI's first custom AI inference chip, co-developed with Broadcom; early tests reportedly showed about 1.9 times the tokens per watt of Nvidia's GB200 on certain workloads."
+  },
+  {
+   "term": "Tokens per watt",
+   "definition": "A measure of AI efficiency: how much model output a chip produces for each unit of electricity; the metric OpenAI says Jalapeño is designed to improve."
+  },
+  {
+   "term": "Inference",
+   "definition": "Running a trained AI model to answer questions and generate output, as opposed to training it; the recurring, power-hungry workload where chip cost matters most."
+  },
+  {
+   "term": "XPU",
+   "definition": "Broadcom's term for custom AI accelerators built for a specific customer, as opposed to general-purpose GPUs sold off the shelf."
+  },
+  {
+   "term": "AI semiconductor revenue",
+   "definition": "Broadcom's sales of AI chips and networking gear; guided at $21.7 billion for the fourth quarter, about 62 percent of total revenue."
+  },
+  {
+   "term": "Remaining performance obligations (RPO)",
+   "definition": "The value of signed contracts not yet delivered as revenue; Cerebras reported $26.1 billion at the end of September, mostly tied to OpenAI."
+  },
+  {
+   "term": "Gigawatt",
+   "definition": "A unit of power capacity; data-center deals are measured in gigawatts, and Broadcom and OpenAI agreed to deploy 10 gigawatts of Jalapeño systems through 2029."
+  },
+  {
+   "term": "Non-GAAP operating margin",
+   "definition": "Operating profit as a share of revenue, excluding certain accounting items; Broadcom guided to about 66 percent for the fourth quarter."
+  }
+ ],
+ "links": [
+  {
+   "label": "TIKR, December 9, 2026 — OpenAI CFO Sarah Friar reportedly said at Wells Fargo's TMT conference that the chip program is OpenAI's \"#1 investment priority\" in 2027 and that OpenAI will sell its chips to other companies; Jalapeño co-designed with Broadcom; 1.3 gigawatts in 2027 and more than 5 gigawatts in 2028, making OpenAI Broadcom's second-largest XPU customer; 2028 orders could be $100 billion or more of Broadcom's $230 billion AI revenue outlook for fiscal 2028; mass shipments late 2027 per The Information; SB Energy Texas site talks, lenders discussing a high-teens rate; OpenAI annualized revenue about $50 billion at end of November per The Wall Street Journal; Broadcom fell 7.82% on Dec. 4 and closed at $312.04 on Dec. 8; Q4 AI revenue guide $21.7 billion; analysts expect normalized EPS to rise from $6.82 in fiscal 2025 to $30.15 in fiscal 2028",
+   "url": "https://www.tikr.com/blog/openai-reportedly-makes-its-chips-its-top-investment-priority-for-2027-and-plans-to-sell-them-broadcom-reports-december-9"
+  },
+  {
+   "label": "AInvest, December 2026 — Friar's chip remarks reported secondhand from Wells Fargo TMT conference; 10-gigawatt Broadcom–OpenAI agreement from October 2025, H2 2026 through end of 2029; 300-megawatt Texas site, mass shipments late 2027; early Jalapeño tests about 1.9 times tokens per watt of Nvidia's GB200 on certain workloads; OpenAI signed about $750 billion of computing commitments through 2030 against more than $130 billion of cash, per The Wall Street Journal; Broadcom financing platform with Apollo and Blackstone aimed at more than 20 gigawatts by end of 2028",
+   "url": "https://www.ainvest.com/news/openais-chip-plan-is-a-credit-story-in-silicon-clothing-2612/"
+  },
+  {
+   "label": "InvestingLive, December 2026 — Friar spoke at Wells Fargo TMT conference Dec. 7, no public transcript; Q3 revenue about $10 billion, up 140–150% year over year, similar growth expected in Q4; Jalapeño efficiency advantage could theoretically translate into a 33–47% reduction in power consumption at equivalent throughput",
+   "url": "https://investinglive.com/stocks/everyone-is-focused-on-what-openai-said-about-revenue-yesterday-but-that-wasn-t-the-important-detail/"
+  },
+  {
+   "label": "FinanceFeeds, December 9, 2026 — Broadcom reports fiscal Q4 after the close Dec. 9, call at 5:00 p.m. ET; company guidance revenue about $34.8 billion, AI semiconductor revenue $21.7 billion, non-GAAP operating margin about 66%; consensus revenue $34.88 billion and adjusted EPS $3.83, up about 94% and 96%; first-quarter AI revenue guide near $24.2 billion keeps the $115 billion fiscal 2027 target on track; Morningstar five stars with $650 fair value estimate",
+   "url": "https://financefeeds.com/broadcom-earnings-avgo-stock-ai-revenue-115-billion-target/"
+  },
+  {
+   "label": "The Inference, December 9, 2026 — Options price about a 10.95% move in Broadcom stock, roughly $159 billion of market value; non-GAAP gross margin guided to about 73%, down from 75.0% in Q3; Broadcom has matched or beaten its AI revenue guidance in each of the last six quarters; watch for answers on Google's 2027 TPU orders",
+   "url": "https://theinference.org/article/broadcom-reports-tonight-with-options-putting-159-billion-on-the-line"
+  },
+  {
+   "label": "MarketBeat, November 2026 — Analyst Ming-Chi Kuo's surveys indicate Google is cutting planned 2027 shipments of Broadcom-designed TPU 8i; Anthropic expected to become Broadcom's largest XPU customer in 2027, OpenAI second-largest in 2028; OpenAI reportedly expects a cumulative free cash flow loss of $278 billion from 2026 to 2030",
+   "url": "https://www.marketbeat.com/articles/broadcoms-google-tpu-scare-puts-a-new-spotlight-on-its-other-ai-customers/?ref=altamiraequity.com"
+  },
+  {
+   "label": "The Motley Fool, December 9, 2026 — PHLX Semiconductor Index dropped 15% in October and 12% in November, worst two-month stretch since 2008; Nvidia gross margin context and Broadcom AI revenue $16.7 billion in Q3, up 221% year over year; CEO Hock Tan expects AI revenue of $115 billion in fiscal 2027 and $230 billion in fiscal 2028",
+   "url": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/"
+  }
+ ],
+ "tags": [
+  "avgo",
+  "avgo-openai-customer-becomes-rival"
+ ],
+ "meta": {
+  "author": "The Signal Editorial Team",
+  "estimatedReadTime": "6 min"
+ },
+ "image": {
+  "src": "/img/articles/avgo-openai-customer-becomes-rival.jpg",
+  "fit": "cover",
+  "caption": "Photo: The Signal / AI-generated.",
+  "alt": "Editorial image for 'The Customer Is Now the Competitor: OpenAI Will Sell the Chip It Built With Broadcom'."
+ }
+}
