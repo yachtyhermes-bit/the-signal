@@ -1,0 +1,108 @@
+{
+  "slug": "iren-ercot-texas-grid-two-thirds-no-customer",
+  "title": "Texas Asked 465 Data Centers Who Their Customer Is. Two-Thirds Couldn't Name One.",
+  "subtitle": "",
+  "summary": "Texas's grid operator found that 286 of 429 data centers requesting grid power — two-thirds, holding about 61 percent of the 177.4 gigawatts requested — have no end-use customer under contract, turning the AI buildout's biggest queue into a financing question just as Broadcom's $22.3 billion AI quarter proves real chip demand is still booming.",
+  "format": "explainer",
+  "ticker": "IREN",
+  "tickers": [
+    "IREN"
+  ],
+  "sector": "ai-power",
+  "sentiment": "neutral",
+  "date": "2026-12-12T16:15:59Z",
+  "featured": false,
+  "premium": false,
+  "bodyHtml": "<p>The Texas grid operator did something nobody else in the AI boom has bothered to do. It asked the builders a simple question: who is your customer?</p><p>On December 10, the Electric Reliability Council of Texas published its Data Center State and Community Impact Report, built on a mandatory survey of every data center and crypto-mining facility of 25 megawatts or more seeking a grid connection in the state. Of the 429 facilities analyzed, 286 — two-thirds — reported having no end-use customer under contract for their computing capacity. Those customerless projects hold about 61 percent of all the grid demand requested, roughly 108 gigawatts. That is more power than the entire Texas grid has ever delivered at its peak.</p><p>The scale of the ask is the first thing to sit with. The 429 facilities requested 177.4 gigawatts of grid demand, against a record Texas peak of 91.1 gigawatts set on July 22, 2026. Developers told ERCOT they expect to energize about 131 gigawatts of that by the end of 2028, and their combined 2032 peak demand — counting on-site generation — would reach 184.3 gigawatts, roughly twice the record peak. They reported about $4.0 trillion of planned capital investment, and 150 of the facilities expect about $214 billion in public financial assistance over their lifetimes, including roughly $167 billion from the state's data center sales tax exemption and about $42 billion in property tax abatements.</p><p>The report was ordered by Governor Greg Abbott in an August 3 letter asking how far data centers pay their own way, supply their own power and water, and affect their neighbors. The answers are the raw material for the political fight now forming. About 598,000 peak construction jobs against about 74,000 permanent ones — an eight-to-one ratio, because data centers are capital, not labor. Planned water withdrawals of about 4.4 billion gallons a year, roughly 0.1 percent of Texas's 2024 use, though a quarter of facilities reported no water figure at all, so that number is a lower bound — and nine facilities account for about two-thirds of the water. Only 22 percent of facilities had completed a noise study.</p><p>That is why this report matters beyond Texas. The same week, Senator Josh Hawley introduced the first Republican bill for a one-year national moratorium on AI data center construction. Governor-elect Gina Hinojosa has called for a halt to new projects, saying the facilities are raising utility rates and depleting water. ERCOT also disqualified 18 proposed AI-related projects worth roughly 11.2 gigawatts in its latest interconnection review. A state document putting 598,000 temporary jobs against 74,000 permanent ones, plus 4.4 billion gallons of water and a noise study almost nobody has done, is the kind of citation local ordinances are built on.</p><p>But the honest reading of the headline number is narrower than the headlines, and the distinction is the whole story. An interconnection request is not a construction project. It is an application for a place in a queue — cheap relative to a build, non-binding, and routinely duplicated across operators by developers shopping for power. ERCOT says so itself: every figure is developer-reported, not independently verified, and the totals are sums of October submissions, not a forecast. The operator warns that requested demand overstates what will actually connect, because not every project will be built.</p><p>So the correct claim is not \"two-thirds of AI data centers are being built with no customer.\" It is that two-thirds of the facilities that asked Texas for grid capacity have nobody contracted to use them. That is still the strongest single piece of evidence this year that announced AI capacity is running ahead of contracted demand — and it arrives in the exact week the financing chain started to crack in public. Nscale paused construction at its $45 billion Anthropic campus and its board is weighing a sale. Blackstone walked away from Lambda's pre-IPO round after due diligence, and Coatue walked too. Hedge funds are pulling back from data center spending, with the outlook cut 40 percent, according to The Information's reporting carried by the Seoul Economic Daily. The Federal Reserve raised rates a quarter point on December 9, with its dot plot pointing to two more hikes in 2027 — the worst possible backdrop for debt-funded builders.</p><p>Friday's market drew the split in the open. The Philadelphia Semiconductor Index jumped 4.24 percent and the Nasdaq rose 1.09 percent, led by Broadcom, which surged 8.72 percent after reporting AI semiconductor revenue of $22.3 billion in a quarter, up 245 percent year on year, and guiding to $26 billion for the next. But the debt-funded data center names kept falling: IREN dropped 12.23 percent, CoreWeave 7.24 percent, Nebius 6.58 percent. Chips rallied. The buildings that house them did not. That divergence is the trade now.</p><p>The bull case has a real answer to the ERCOT number, and it is worth stating plainly. The queue is the top of a funnel, not a pipeline. Developers file early because grid capacity is scarce and the queue is the asset; customers sign late because hyperscalers and labs contract capacity as models and budgets firm up. A lag between applying for power and signing a customer is normal — the question is how much of the lag is normal and how much is speculative. And the demand side is not imaginary: Broadcom's $22.3 billion quarter is contracted, shipped silicon. GPU rental prices are rising, not falling — Nvidia's B300 rented for $9.03 an hour on December 10, up 17.7 percent over four weeks, according to S&P Global Platts data — because with capital and grid access blocked, compute that can switch on today commands a premium. The scarcest thing in AI right now is not a chip. It is a powered, financed, operating rack.</p><p>It is one snapshot from one grid, and ERCOT does not plan to reissue the survey — there is no second reading yet to tell whether the no-customer share is rising or falling as projects sign tenants. And no hyperscaler has cut announced capex guidance, the cleanest test of a real bust, with Broadcom guiding in the opposite direction. What the report does is move the burden of proof. For two years, the buildout's defenders could point at queues and gigawatts and call it demand. Now the operator that has to serve those gigawatts has published the other half of the ledger: most of it has no customer yet, and the public is being asked to subsidize it to the tune of $214 billion.</p><p>So watch three things. First, ERCOT's December 17 presentation to the Public Utility Commission of Texas, and the project-level data expected in January 2027 — names and counties will turn an anonymous queue into specific projects investors can price. Second, whether any hyperscaler cuts announced capex guidance by more than a quarter; Meta's first 2027 capex outlook, expected in late January, is the next scheduled reading. Third, whether the no-customer share becomes a trend rather than a snapshot — if a second grid, PJM or the Southeast, publishes anything comparable, the Texas number stops being a Texas story and becomes an industry one.</p><p>The AI boom spent two years measured in gigawatts announced. This week Texas published the first official count of how many of those gigawatts anyone has actually promised to buy. The answer was two-thirds of nothing yet — and the market is now deciding which gigawatts are real.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+  "bottomLine": "Texas's grid operator found that 286 of 429 data centers requesting grid power — two-thirds, holding about 61 percent of the 177.4 gigawatts requested — have no end-use customer under contract, turning the AI buildout's biggest queue into a financing question just as Broadcom's $22.3 billion AI quarter proves real chip demand is still booming.",
+  "keyTerms": [
+    {
+      "term": "ERCOT",
+      "definition": "The Electric Reliability Council of Texas, the grid operator for most of Texas; it published the December 10, 2026 Data Center State and Community Impact Report."
+    },
+    {
+      "term": "Interconnection queue",
+      "definition": "The list of projects that have applied for grid capacity; an application is cheap and non-binding, so queues routinely overstate what will actually be built."
+    },
+    {
+      "term": "End-use customer",
+      "definition": "The company that will actually buy and use a data center's computing capacity; two-thirds of surveyed Texas facilities reported having none under contract."
+    },
+    {
+      "term": "Gigawatt (GW)",
+      "definition": "A billion watts of electrical capacity; the 429 surveyed facilities requested 177.4 GW, about twice Texas's record grid peak of 91.1 GW."
+    },
+    {
+      "term": "Neocloud",
+      "definition": "A specialist cloud provider that buys GPUs, mainly from Nvidia, and rents out AI computing power and data-center capacity to other companies."
+    },
+    {
+      "term": "Batch Zero",
+      "definition": "ERCOT's audit of large-load interconnection requests, which disqualified 18 AI-related projects worth roughly 11.2 gigawatts in its latest review."
+    },
+    {
+      "term": "Capex",
+      "definition": "Capital expenditure, the money companies spend on long-lived assets like data centers and chips; a hyperscaler cutting announced capex is the cleanest test of an AI spending bust."
+    },
+    {
+      "term": "Public financial assistance",
+      "definition": "Tax breaks and subsidies developers expect over a project's life; Texas facilities in the survey expect about $214 billion, mostly from the state sales tax exemption and property tax abatements."
+    }
+  ],
+  "links": [
+    {
+      "label": "AGI Watch, December 12, 2026 — ERCOT published its Data Center State and Community Impact Report on December 10, 2026",
+      "url": "https://www.agiwatch.ai/explainers/are-ai-data-centres-being-built-without-customers"
+    },
+    {
+      "label": "Ask the Grid, December 11, 2026 — 286 of 429 facilities (67%), holding 61% of requested grid demand, report no end-use customer",
+      "url": "https://askthegrid.com/stories/ercot-data-center-community-impact"
+    },
+    {
+      "label": "Build, December 11, 2026 — ERCOT report published December 10, 2026, filed in PUCT Project No. 59142",
+      "url": "https://build.inc/insights/ercot-data-center-impact-report-power-water"
+    },
+    {
+      "label": "956 Industries, December 11, 2026 — 598,000 peak construction jobs vs about 74,000 permanent jobs",
+      "url": "https://www.956industries.com/post/ercot-data-center-report-429-facilities-177-gw-two-thirds-no-customer-rio-grande-water"
+    },
+    {
+      "label": "Electrical Ledger, December 11, 2026 — 429 projects requested 177.4 GW, nearly twice the 91.1 GW all-time peak reached July 22, 2026",
+      "url": "https://electricalledger.com/news/ercot-data-center-177-gw-request-texas/"
+    },
+    {
+      "label": "i10X News, December 12, 2026 — 286 of 429 facilities, 67%, say they have no end-use customer yet",
+      "url": "https://i10x.ai/news/ercot-data-center-audit-texas-two-thirds-no-customer-batch-zero"
+    },
+    {
+      "label": "456X Semi-AI Morning Narrative Brief, December 12, 2026 — Nscale paused a $45 billion Anthropic data center after failing to secure financing support from Nvidia",
+      "url": "https://456xresearch.substack.com/p/nscale-pauses-45b-anthropic-data"
+    },
+    {
+      "label": "Seoul Economic Daily, December 12, 2026 — Blackstone declined to participate in Lambda's final pre-listing funding round after due diligence",
+      "url": "https://en.sedaily.com/world/2026/12/12/hedge-funds-retreat-from-ai-data-centers-as-spending"
+    },
+    {
+      "label": "Motley Fool, December 12, 2026 — Broadcom AI semiconductor revenue $22.3 billion, up 245% year on year",
+      "url": "https://www.fool.com/investing/2026/12/12/broadcom-just-proved-why-it-s-a-better-buy-than-nvidia-for-2027/"
+    },
+    {
+      "label": "Investopedia, December 11, 2026 — Nasdaq rose 1.1% and the S&P 500 added 0.3% on December 11",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899"
+    }
+  ],
+  "tags": [
+    "iren",
+    "iren-ercot-texas-grid-two-thirds-no-customer"
+  ],
+  "meta": {
+    "author": "The Signal Editorial Team",
+    "estimatedReadTime": "5 min"
+  },
+  "image": {
+    "src": "/img/articles/iren-ercot-texas-grid-two-thirds-no-customer.jpg",
+    "fit": "cover",
+    "caption": "Photo: The Signal / AI-generated.",
+    "alt": "Editorial image for 'Texas Asked 465 Data Centers Who Their Customer Is. Two-Thirds Couldn't Name One.'."
+  }
+}
