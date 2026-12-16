@@ -1,0 +1,108 @@
+{
+  "slug": "etf-review-seim-2026-12-16",
+  "title": "The ETF Review: What SEI's Optimizer Did to a Momentum Bet",
+  "subtitle": "An active algorithm softened an autumn crash by trading high-beta tech for drug distributors, discount stores and banks.",
+  "summary": "SEI's active momentum ETF cushioned the late-2026 factor unwind better than its multi-billion-dollar index rivals. It achieved that feat by quietly diluting its momentum exposure with defensive value stocks.",
+  "ticker": "SEIM",
+  "tickerName": "SEI QiM U.S. Large Cap Momentum Active ETF",
+  "tickers": [
+    "MSFT",
+    "NVDA",
+    "GOOGL",
+    "MU"
+  ],
+  "company": "SEI Investments Management Corporation",
+  "sector": "etfs",
+  "sentiment": "neutral",
+  "date": "2026-12-16T18:00:00Z",
+  "featured": false,
+  "premium": false,
+  "image": {
+    "src": "/img/articles/etf-review-seim-2026-12-16.jpg",
+    "fit": "cover",
+    "caption": "A brass-and-wood mechanical apparatus with vertical rods and a sliding carriage on a dark desk, flanked by a tall stack of blank cream paper, a leather-strapped wooden box and a brown leather case with brass buckles, lit by a low articulated lamp. Photo: The Signal / AI-generated.",
+    "alt": "An ink-and-watercolour illustration of a dark wooden desk holding a wooden-framed mechanical apparatus with brass rods and a sliding carriage, blank stacks of cream paper and a strapped wooden box on the left, a brown leather case with brass buckles, an open blank notebook and fountain pen on the right, and an articulated desk lamp casting warm light against a textured grey ground."
+  },
+  "tags": [
+    "SEIM",
+    "SPMO",
+    "MTUM",
+    "SEI Investments",
+    "ETF review",
+    "momentum factor",
+    "active quant",
+    "factor crowding",
+    "style drift",
+    "concentration",
+    "fees",
+    "VOO"
+  ],
+  "links": [
+    {
+      "label": "SEI: SEIM fund overview, objective and strategy →",
+      "url": "https://www.seic.com/financial-advisors/flexible-investment-solutions/etfs/sei-qim-us-large-cap-momentum-active-etf-seim"
+    },
+    {
+      "label": "SEI: the QiM factor ETF family and its quantitative process →",
+      "url": "https://www.seic.com/financial-advisors/flexible-investment-solutions/etfs/sei-qim-factor-etfs"
+    },
+    {
+      "label": "SEIM summary prospectus, July 31, 2026 (fee table, strategy language, risks) →",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888997/000110465926090992/tm2617692d13_497k.htm"
+    },
+    {
+      "label": "SEIM fund-name change supplement, effective June 8, 2026 →",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888997/000110465926068975/tm2615627d2_497.htm"
+    },
+    {
+      "label": "SEIM semi-annual shareholder report, September 30, 2026 (assets, holdings count, turnover, sector weights, top ten) →",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888997/000139834426021428/fp0101366-1_ncsrs.htm"
+    },
+    {
+      "label": "SEIM portfolio holdings filing (N-PORT), September 30, 2026 →",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888997/000204825126010719/primary_doc.xml"
+    },
+    {
+      "label": "StockAnalysis: SEIM profile, assets, valuation and top holdings →",
+      "url": "https://stockanalysis.com/etf/seim/"
+    },
+    {
+      "label": "StockAnalysis: SEIM complete holdings table, December 11, 2026 weights →",
+      "url": "https://stockanalysis.com/etf/seim/holdings/"
+    },
+    {
+      "label": "StockAnalysis: Invesco S&P 500 Momentum ETF (SPMO) profile and performance →",
+      "url": "https://stockanalysis.com/etf/spmo/"
+    },
+    {
+      "label": "StockAnalysis: iShares MSCI USA Momentum Factor ETF (MTUM) profile and performance →",
+      "url": "https://stockanalysis.com/etf/mtum/"
+    },
+    {
+      "label": "StockAnalysis: Vanguard S&P 500 ETF (VOO) profile and performance →",
+      "url": "https://stockanalysis.com/etf/voo/"
+    },
+    {
+      "label": "Invesco: SPMO fund page →",
+      "url": "https://www.invesco.com/us/financial-products/etfs/product-detail?audienceType=Investor&ticker=SPMO"
+    },
+    {
+      "label": "iShares: MTUM fund page →",
+      "url": "https://www.ishares.com/us/products/251614/ishares-msci-usa-momentum-factor-etf"
+    }
+  ],
+  "meta": {
+    "author": "The Signal Editorial",
+    "estimatedReadTime": "12 min",
+    "editorialTags": [
+      "seim",
+      "sei-investments",
+      "etf-review",
+      "momentum-factor",
+      "active-quant",
+      "style-drift",
+      "concentration"
+    ]
+  },
+  "bodyHtml": "<p>Most investors buy a momentum fund for raw horsepower. You want the fastest horses in the market, running without a saddle, catching every breath of market euphoria until the tape snaps. You expect to own the winners everyone argues about on social media, sized up until your knuckles turn white. You accept the violent drawdowns as the unavoidable cover charge for owning what is working right now.</p>\n\n<p>If you bought the SEI QiM U.S. Large Cap Momentum Active ETF expecting that thrill, you got a surprise this year. The fund, which trades under the ticker SEIM, looks less like a stripped-down drag racer and more like a luxury sedan with automatic emergency braking. When the road got icy this autumn, that brake system saved the bumper. It also ensured the car could not keep pace when the highway was clear.</p>\n\n<p>SEIM is an actively managed exchange-traded fund with about $1.43 billion in assets. Unlike mechanical index funds that track a fixed ruleset, SEIM employs an algorithm managed by six portfolio managers at SEI Investments Management Corporation. The fund scours large-cap American equities to identify stocks with superior price velocity, strong earnings revisions, and surprise profitability.</p>\n\n<p>Here is the central tension of the product. The prospectus tells you that the fund hunts for momentum as its primary goal. But it also commands the quantitative optimizer to manage secondary exposures to value, quality, and low volatility. That sounds like prudent risk management around a conference table. In practice, it means the computer spent late 2026 diluting the exact factor you thought you were paying for.</p>\n\n<p>Understanding whether SEIM is brilliant or compromised comes down to how you view that trade-off. Did SEI engineer a smarter momentum mousetrap that protects you from factor crashes? Or did it hand you a closet value portfolio wearing an aggressive factor label?</p>\n\n<h2>What you actually own</h2>\n\n<p>Take a close look at SEIM's top tier today and you will notice something peculiar for a momentum vehicle. The largest holding as of December 11 is Microsoft, sitting at 4.91% of the portfolio. Rounding out the top positions are Visa at 4.19%, Nvidia at 4.13%, and Apple at 4.10%. Those four familiar giants make sense in any large-cap growth or trend-following strategy.</p>\n\n<p>Look just beneath them, however, and the picture shifts dramatically. You own Micron at 3.20% and Johnson & Johnson at 2.98%. Alphabet holds 2.84%, followed closely by Bank of New York Mellon at 2.79%, Fortinet at 2.70%, and drug distributor Cardinal Health at 2.64%. The next tier features biotechnology giant Amgen at 2.42%, Target at 2.31%, United Rentals at 2.30%, eBay at 2.26%, and cigarette maker Altria at 2.25%.</p>\n\n<p>If you put that list in front of an unsuspecting allocator, they would guess they were reviewing an equity-income fund or a conservative core portfolio. That is a long way from the high-octane artificial intelligence complex that dominated the tape for eighteen months.</p>\n\n<p>The portfolio looked remarkably different just ten weeks earlier. In SEI's official semi-annual report dated September 30, Nvidia was the fund's top holding at 6.6%. Alphabet took second place at 6.0%. Together, just two mega-cap tech champions commanded nearly 13% of the entire fund. High-flying semiconductor equipment and infrastructure names like Lam Research, Dell, and Applied Materials were comfortably parked inside the top tier.</p>\n\n<p>Between the end of September and mid-December, those hardware darlings vanished from the top 25 entirely. Ciena, nVent, and Caterpillar were pushed aside as well. Nvidia's allocation was trimmed by more than a third. Alphabet's weight was cut in half. In their place surged healthcare distribution, consumer staples, and dividend-paying defensives. Target climbed from a modest 0.6% position in late September to 2.3% by December.</p>\n\n<p>This shift reshaped the portfolio's risk profile. Back in June, SEIM's single largest holding stood at 7.0%. By September, the top slot commanded 6.6%. Today, no single company accounts for more than 4.91% of assets. The top ten holdings together make up 34.50% of the portfolio across 77 total names. That is down from 37.62% in June.</p>\n\n<p>The portfolio de-escalated its bets across the board. When a momentum fund trims its winners to buy drug distributors, discount retailers, and custody banks, it changes your exposure. You are no longer riding pure market sentiment. You are holding a committee of factors designed to keep you from losing your lunch.</p>\n\n<h2>How the sausage is made</h2>\n\n<p>To understand how a momentum fund ends up owning Altria and Cardinal Health, you have to look into the algorithm's engine bay. SEIM does not track an index. It is an active quantitative ETF, renamed in June 2026 to add the \"QiM\" branding, which stands for Quantitative Investment Management.</p>\n\n<p>In a passive momentum ETF like the Invesco S&P 500 Momentum ETF (SPMO) or the iShares MSCI USA Momentum Factor ETF (MTUM), human judgment is barred at the door. Those index rivals use transparent, mathematical scorecards. SPMO takes the 100 stocks in the S&P 500 with the highest volatility-adjusted momentum and weights them by market capitalization multiplied by their momentum score. MTUM measures price appreciation over six- and twelve-month periods, adjusts for three-year volatility, and rebalances twice a year.</p>\n\n<p>When market leadership turns over, index-tracking funds experience violent reconstitutions. Reconstitution is simply the scheduled process where an index dumps the stocks that lost their speed and buys the new leaders. Because these index giants only rebalance on fixed dates, they can ride losing trends downward for months before their rulebooks let them cut ties.</p>\n\n<p>SEIM takes a completely different path. Its six portfolio managers let their proprietary quantitative model run continuously. The model evaluates large-cap American equities on share price velocity, earnings stability, profitability trends, and analyst revisions.</p>\n\n<p>Then comes the crucial step: the optimizer. An optimizer is a software program that balances competing mathematical goals. In SEIM, the optimizer wants to maximize your exposure to high-momentum stocks. At the exact same time, it enforces strict guardrails on secondary factors like value, balance-sheet quality, and low volatility.</p>\n\n<p>Think of it as packing for a mountaineering expedition with two guides who disagree. One guide packs climbing ropes and ice axes to reach the summit as fast as possible. The second guide slips extra blankets, canned soup, and a first-aid kit into the pack behind his back. The result is a bag that is safer in a blizzard, but noticeably heavier on the way up.</p>\n\n<p>SEI does not publish a rebalance calendar. We do know that the fund turned over 36% of its portfolio in the six months ending September 30. That cadence suggests continuous, quiet adjustments rather than a single massive portfolio swap.</p>\n\n<p>The vehicle itself operates through standard ETF plumbing. When institutional investors buy or sell large blocks, Authorized Participants use in-kind creation and redemption baskets. This mechanism swaps underlying shares directly instead of selling them for cash on the open market. That structure shields shareholders from the capital gains distributions that normally plague active mutual funds with high turnover. You get active factor rotation with modern tax efficiency and intraday liquidity on the Cboe BZX exchange.</p>\n\n<h2>The bill</h2>\n\n<p>SEIM charges a single unitary management fee of 0.15%. That covers all operating costs; SEI absorbs the rest.</p>\n\n<p>In plain dollar terms, a 0.15% expense ratio costs you $150 a year on a $100,000 position. Over a ten-year holding period, assuming no change in principal, you hand over roughly $1,500 for SEI's quantitative team to steer the portfolio.</p>\n\n<p>How does that compare to the alternatives? It lands squarely in the ring with passive momentum rivals. MTUM charges an identical 0.15%. SPMO edges it out slightly at 0.13%, which works out to $130 a year on that same $100,000 position. Paying an active management fee that matches or beats passive factor rivals is a rare bargain in the ETF landscape.</p>\n\n<p>The true comparison, however, is not against other momentum funds. It is against the market itself. A broad-market core holding like the Vanguard S&P 500 ETF (VOO) charges 0.03%. That is $30 a year on your $100,000 account. Over ten years, VOO consumes just $300 in fees. The gap between SEIM and a standard index fund is $120 a year, or $1,200 across a decade.</p>\n\n<p>That premium is your cost of admission. To justify it, SEIM must generate enough excess return over the S&P 500 to cover that fee drag while surviving factor unwinds.</p>\n\n<p>There are secondary friction costs to consider. With roughly $1.43 billion in assets, SEIM is a viable, liquid product. Yet it remains small alongside the giants of the category. SPMO manages over $19.3 billion, while MTUM oversees nearly $15.6 billion.</p>\n\n<p>SEIM trades roughly 98,000 shares a day. That is plenty of volume for retail accounts, but it means you should use limit orders during choppy market opens. While the fund is permitted to lend up to one-third of its securities to short sellers to generate extra yield, management notes this is not an active part of the strategy. You are paying a clean 0.15% for the model, nothing more and nothing less.</p>\n\n<h2>The scoreboard</h2>\n\n<p>Until autumn, 2026 was shaping up as a banner year for trend followers. Tech capital expenditure was booming, corporate balance sheets were flush, and momentum strategies were crushing broad-market benchmarks.</p>\n\n<p>Then the momentum trade came apart. The slide began in mid-October, when high-beta semiconductor and software stocks that had carried the market for quarters met heavy selling. By November 5, the unwind had turned into a rout. In that single session, MTUM dropped 8.2%, and SPMO fell 7.3%. Broad equities, tracked by VOO, slid 4.4%. SEIM absorbed a 5.7% hit.</p>\n\n<p>Look at performance from October 7 to mid-December, and SEI's defensive optimizer proved its worth. Through that ten-week drawdown, SEIM fell 15.2%. By comparison, SPMO tumbled 20.0%, and MTUM dropped 20.6%. By dialing down its mega-cap tech exposure and holding ballast like Johnson & Johnson and Bank of New York Mellon, SEIM spared its investors roughly five percentage points of sheer pain.</p>\n\n<p>Look at drawdown from each fund's individual peak in 2026, and the divergence remains clear. SEIM sits 16.8% below its June high. SPMO has plunged 24.1% from its summit, while MTUM has surrendered 25.7%.</p>\n\n<p>Now pull back to the full year. Despite that admirable defense in the autumn, SEIM is up just 1.4% year-to-date through December 16. That leaves it trailing the plain S&P 500, which has advanced 2.4%. It also trails both of its primary rivals: SPMO is up 3.2% on the year, and MTUM is up 2.7%.</p>\n\n<p>How does a fund cushion a crash and still trail for the year? Because it spent the first nine months lagging the pure factor. At the start of October, SEIM was sitting on gains near 20%. But its rivals had run even hotter. When the music stopped, SEIM fell from a lower roof.</p>\n\n<p>Over longer horizons, that drag becomes more visible. Over the trailing three years, SEIM delivered an annualized return of 19.4%. That comfortably beat the S&P 500's 15.4% annualized pace. But it lagged SPMO, which compounded at an astonishing 24.7% per year over the same stretch. MTUM generated 19.0% over three years, roughly matching SEIM.</p>\n\n<p>On valuation, SEIM trades near 21 times trailing earnings and about 15 times forward earnings. That trailing multiple sits right in line with the S&P 500, but its forward multiple is notably lower than the index's 17 times. Wall Street expects the companies inside SEIM to grow their bottom lines faster than the broader market over the next twelve months. The fund's dividend yield sits at 0.70%, below the S&P 500's 1.17% and slightly trailing both SPMO and MTUM.</p>\n\n<h2>What you're really betting on</h2>\n\n<p>When you buy SEIM, you are not betting on raw market velocity. You are betting that factor crashes hurt more than factor rallies help.</p>\n\n<p>You are wagering that an active quantitative optimizer can spot trouble and dampen volatility better than a mechanical index can. You are also betting on factor overlap. Take a close look at the competition and you will find an awkward truth: factor crowding is everywhere.</p>\n\n<p>Micron and Johnson & Johnson sit in the top ten of SEIM, SPMO, and MTUM simultaneously. Alphabet and Apple appear in the upper echelons of almost every momentum portfolio on the market. When quantitative funds all crowd into the same handful of names, they create a liquidity trap. If institutions decide to de-risk, everyone heads for the same narrow exit door at once.</p>\n\n<p>SEIM's bet is that holding smaller positions across 77 names—capping its top holding below 5%—protects you from that stampede. Invesco's SPMO lets Apple run past 11% and puts half its entire portfolio in just ten stocks. If Apple sneezes, SPMO catches pneumonia. SEIM prefers to spread the risk.</p>\n\n<p>The skeptic's argument against this strategy is devastatingly simple. Over three years, you paid five times the cost of an S&P 500 index fund and lagged a low-cost, rules-based alternative by more than five percentage points a year. A quantitative model that constantly waters down momentum with value and low-volatility screens is not risk-managed; it is compromised.</p>\n\n<p>By trying to be everything at once, SEIM risks delivering the worst of both worlds. In bull runs, you miss the explosive upside because the optimizer trims your champions to buy Target and Altria. In market corrections, you still lose double digits—a 15.2% decline in ten weeks is hardly safe harbor.</p>\n\n<p>If you wanted value and low volatility, you could buy dedicated funds for those factors at single-digit basis points. Buying them inside a momentum wrapper looks like style drift wearing an active management fee. If the market resumes its upward climb and mega-cap growth reasserts its dominance, SEIM will almost certainly lag again. That outcome would prove that the fund's secondary constraints do nothing more than clip its wings.</p>\n\n<h2>How to use it</h2>\n\n<p>SEIM does not belong at the core of a balanced portfolio. It is not an anchor tenant like a total stock market fund. It belongs on the perimeter as a satellite allocation.</p>\n\n<p>If you already allocate capital to growth strategies or high-beta momentum, SEIM is best understood as a replacement for pure-play momentum funds like SPMO or MTUM. It suits the investor who believes in trend following as an investment philosophy, but who historically panic-sells during brutal drawdowns.</p>\n\n<p>If watching an ETF drop 20% in two months forces you to click sell, you cannot own pure momentum. SEIM offers a smoother ride for investors who want factor exposure without a repeat of the 8.2% single-session hit MTUM took in November.</p>\n\n<p>Conversely, if you are an aggressive growth investor looking for maximum upside, this fund is not for you. You will spend every bull market frustrated that your momentum ETF owns cigarette makers, healthcare distributors, and custody banks while the semiconductor index hits record highs.</p>\n\n<p>For taxable accounts, the wrapper helps but is not a free pass. In-kind creation and redemption means the fund is not forced to sell stocks when money leaves, which keeps the tax bill contained. Yet SEI's own disclosure warns that active trading can generate short-term gains taxed at a higher rate. Turnover of 36% in six months is exactly how that happens.</p>\n\n<h2>The verdict</h2>\n\n<p>SEIM solved momentum's biggest problem by taking away part of its engine. When the factor unwind hit in October 2026, SEI's quantitative optimizer earned its fee by sheltering investors from five percentage points of downside that crushed its passive rivals.</p>\n\n<p>It bought that cushion by turning its back on the market's hottest leaders. If you are comfortable holding defensive stalwarts inside a momentum wrapper, the trade-off makes sense. If you demand pure factor exposure, the compromise will feel like an anchor.</p>\n\n<p>Watch the fund's next portfolio disclosure closely. If defensive names like Altria, Target, and Cardinal Health remain cemented in the top tier when market leadership re-accelerates, SEIM will have completed its transformation into a multi-factor value blend. If it rotates back into growth, the optimizer will prove it can pivot in both directions.</p>\n\n<p>This analysis is for educational purposes only and does not constitute investment advice.</p>\n\n<p class=\"disclosure\">Analysis, not advice. We may own these names and we may sell them at any time.</p>"
+}
