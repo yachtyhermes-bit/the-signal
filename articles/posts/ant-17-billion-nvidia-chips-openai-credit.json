@@ -1,0 +1,88 @@
+{
+  "slug": "ant-17-billion-nvidia-chips-openai-credit",
+  "title": "Anthropic Can Borrow $17 Billion for Nvidia Chips. OpenAI Can't Expand Its Credit Line.",
+  "subtitle": "",
+  "summary": "Anthropic is in early talks to borrow about $17 billion for Nvidia chips — the first deal from Nvidia's $500 billion financing framework — the same day banks resist expanding OpenAI's unused $5.2 billion credit line. AI's binding constraint is now credit, not compute.",
+  "format": "explainer",
+  "ticker": "ANT",
+  "tickers": [
+    "ANT"
+  ],
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-17T16:15:48Z",
+  "featured": false,
+  "premium": false,
+  "bodyHtml": "<p>The AI race stopped being only about who has the best model. On Wednesday it became about who can still borrow.</p><p>Anthropic is in early talks with Goldman Sachs, Apollo Global Management and Blackstone to raise about $17 billion in debt to buy Nvidia chips, Bloomberg reported, via Reuters. The deal would be the first out of the $500 billion financing partnership Nvidia announced earlier this year with six Wall Street firms to help its customers fund AI infrastructure. Anthropic declined to comment, and the size and structure may still change. The market did not wait for the paperwork: Nvidia jumped 7.8 percent in early trading Thursday, and Anthropic's own shares rose about 1.4 percent, according to Barron's.</p><p>Hours earlier, the other lab got the opposite answer. OpenAI has approached banks in recent weeks about expanding its revolving credit facility — roughly $5.2 billion, secured in March, grown by July, and still unused — ahead of a planned IPO. Some banks are resisting, Reuters reported, wary of increasing their exposure as investors grow more cautious about companies facing a prolonged path to profitability. OpenAI declined to comment. Anthropic, for comparison, secured a $15 billion revolving credit facility in September, before its November IPO, with several participating banks also serving as underwriters on the offering.</p><p>Same industry. Same week. One lab is being offered $17 billion to buy more chips; the other cannot get banks to enlarge an undrawn credit line a third that size. That gap is the story, because credit — not compute, not talent, not benchmarks — is now the binding constraint on who gets to keep scaling.</p><p>Understand what Nvidia actually built. The $500 billion figure was never Nvidia's money. In August, Nvidia signed memorandums of understanding with Apollo, Blackstone, Goldman Sachs, BlackRock, Brookfield and KKR to mobilize more than $500 billion in third-party capital for AI infrastructure, with Nvidia indicating it could provide residual-value support of up to 25 percent on qualifying projects. In plain terms: Wall Street lends, the customer buys Nvidia chips, and Nvidia cushions part of the risk that those chips are worth less than expected when the loan comes due. Until Wednesday, that machine had produced a headline and, by most accounts, no closed deals. An Anthropic transaction would be its first real output — proof that the financing channel Nvidia designed to keep its own sales growing actually clears.</p><p>It also fits a pattern Anthropic has already run with Nvidia's rival. In October, Bank of America, Blackstone, Citi and Morgan Stanley announced a $63 billion financing structure through a special purpose vehicle to buy Broadcom XPU accelerators and networking gear and lease them to Anthropic, with Broadcom providing residual-value support equal to the first-lien portion of the financing. Read those two deals together and the new competitive axis is obvious. Broadcom backstopped its Anthropic financing deeply. Nvidia is offering up to 25 percent support and asking lenders to carry the rest. Chipmakers are no longer just competing on performance per watt. They are competing on how much of their customer's credit risk they will absorb to make the sale happen — and Anthropic, courted by both, is collecting financing from each side of the chip war.</p><p>Why do lenders say yes to Anthropic and hesitate on OpenAI? Part of it is simply sequence. Anthropic already went public, raised enormous equity, and now reports as a listed company; its September $15 billion revolver was arranged while banks were competing for IPO underwriting fees. OpenAI is asking pre-IPO, after raising roughly $11 billion in November at a $1.25 trillion valuation, while The Information reports it is expected to burn $45 billion in cash in 2026 — up from an earlier $25 billion projection — and another $40 billion in 2027. Banks competing for IPO roles often join credit facilities to strengthen their position, as Reuters noted, which makes the resistance more telling, not less: even with underwriting fees on the table, some lenders do not want more OpenAI exposure at current terms.</p><p>Now the bear case, because Wednesday's rally priced a press report, not a closed loan. First, these are early talks. No pricing, maturity, collateral package or final backstop has been disclosed, and any of those could shrink the deal or kill it. Second, $17 billion is small against Anthropic's own obligations. Its November prospectus disclosed about $895.4 billion in compute and infrastructure commitments, with about $69.8 billion due in the twelve months after September 30, against about $131.9 billion in cash and short-term investments. The new debt does not fund that mountain; it adds interest payments on top of it, secured by hardware that depreciates faster than almost any collateral Wall Street has ever lent against. A GPU's resale value in year four is a guess, and the residual-value guarantee exists precisely because lenders know it. Third, the circularity concern that has haunted this trade all year applies in full: Nvidia is an Anthropic investor, Anthropic borrows to buy Nvidia chips, and Nvidia backstops part of the loan that funds its own revenue. That does not make the revenue fake, but it means demand is increasingly a function of financing terms, not just end-customer budgets. Fourth, OpenAI's setback should not be overstated. Its revolver is unused; this is banks haggling over exposure and price, not a liquidity crisis, and a company that just raised $11 billion at a $1.25 trillion valuation is not shut out of capital — it is being told the next dollar costs more.</p><p>That last point is the real signal. Nobody is saying no to AI. Lenders are starting to discriminate — by borrower, by backstop, by who has already raised equity and who still needs to. In a boom, credit is a commodity. In a maturing trade, credit is a ranking. Wednesday, Wall Street published its ranking: Anthropic at the front of the line, OpenAI negotiating for a bigger line.</p><p>Watch three things. First, whether the $17 billion closes, and at what price — the interest rate and the size of Nvidia's backstop will tell you what lenders actually think Anthropic's chips are worth as collateral. Second, OpenAI's revolver: if it expands only at a higher price or with fewer banks, the cost-of-capital gap between the labs becomes a durable competitive fact heading into its IPO. Third, Anthropic's next commitments disclosure — if the $895 billion figure keeps climbing faster than revenue, today's financing win becomes tomorrow's refinancing question.</p><p>The models will keep getting better. The question investors now have to answer is simpler and older: who gets lent to, on what terms, and who is standing behind the loan when the chips get old?</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+  "bottomLine": "Anthropic's early talks to borrow about $17 billion for Nvidia chips — the first deal from Nvidia's $500 billion financing partnership — landing the same day banks resist expanding OpenAI's unused $5.2 billion credit line shows AI's binding constraint has shifted from compute to credit, with lenders now ranking the labs by backstop and balance sheet rather than by model quality alone.",
+  "keyTerms": [
+    {
+      "term": "Revolving credit facility",
+      "definition": "A credit line a company can draw and repay repeatedly; OpenAI's is about $5.2 billion and unused, while Anthropic secured $15 billion before its IPO."
+    },
+    {
+      "term": "Residual-value support",
+      "definition": "A guarantee covering part of the gap if financed equipment is worth less than expected; Nvidia indicated up to 25 percent on qualifying projects, while Broadcom supported the first-lien portion of its $63 billion Anthropic structure."
+    },
+    {
+      "term": "Special purpose vehicle (SPV)",
+      "definition": "A separate entity created to hold assets and debt, used in the Broadcom-Anthropic financing to buy accelerators and lease them to Anthropic."
+    },
+    {
+      "term": "Vendor financing",
+      "definition": "When a seller helps fund its customer's purchase, directly or through partners and guarantees; the structure critics call circular when the loan proceeds buy the seller's own product."
+    },
+    {
+      "term": "Collateral",
+      "definition": "Assets pledged against a loan; here, rapidly depreciating AI chips whose future resale value is uncertain."
+    },
+    {
+      "term": "Commitments",
+      "definition": "Contracted future spending, such as Anthropic's roughly $895.4 billion in compute and infrastructure obligations, which are not all debt but must still be paid."
+    },
+    {
+      "term": "Cost of capital",
+      "definition": "What a company must pay, in interest or dilution, to raise money; the gap between Anthropic's and OpenAI's access is a cost-of-capital gap."
+    }
+  ],
+  "links": [
+    {
+      "label": "Reuters, December 16, 2026 — Anthropic in talks with Goldman Sachs, Apollo and Blackstone to raise about $17 billion to buy Nvidia chips, per Bloomberg; first deal from Nvidia's $500 billion partnership; early stage, size and structure may change",
+      "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+    },
+    {
+      "label": "Reuters, December 16, 2026 — OpenAI faces resistance from some banks on expanding its roughly $5.2 billion unused revolving credit facility ahead of a planned IPO; Anthropic secured $15 billion in September; OpenAI raised about $11 billion in November at a $1.25 trillion valuation; expected cash burn of $45 billion in 2026 and $40 billion in 2027 per The Information",
+      "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+    },
+    {
+      "label": "Barron's, December 17, 2026 — Nvidia jumped 7.8 percent in early trading and Anthropic rose 1.4 percent to $133.20 after the $17 billion debt report",
+      "url": "https://www.barrons.com/articles/anthropic-stock-sandisk-marvell-ai-rally-2db54935"
+    },
+    {
+      "label": "TradingView/Stocktwits, December 16, 2026 — Nvidia's August memorandums with Apollo, Blackstone, Goldman Sachs, BlackRock, Brookfield and KKR to mobilize more than $500 billion in third-party capital, with residual-value support of up to 25 percent on qualifying projects",
+      "url": "https://www.tradingview.com/news/stocktwits:5e7b98f72094b:0-anthropic-reportedly-seeks-first-17b-slice-of-nvidia-s-500b-financing-framework/"
+    },
+    {
+      "label": "Broadcom, October 26, 2026 — Bank of America, Blackstone, Citi and Morgan Stanley $63 billion SPV financing to buy Broadcom XPU accelerators and networking solutions to lease to Anthropic, with Broadcom residual-value support equal to the first-lien portion",
+      "url": "https://www.broadcom.com/company/news/financial-releases/64786"
+    },
+    {
+      "label": "Closer Method reading of Anthropic's S-1/A filed November 2, 2026 — About $895.4 billion in compute and infrastructure commitments, about $69.8 billion due in the twelve months after September 30, 2026, against about $131.9 billion in cash and short-term investments",
+      "url": "https://closermethod.com/blog/anthropic-s1-895-billion-compute-commitments/"
+    }
+  ],
+  "tags": [
+    "ant",
+    "ant-17-billion-nvidia-chips-openai-credit"
+  ],
+  "meta": {
+    "author": "The Signal Editorial Team",
+    "estimatedReadTime": "5 min"
+  },
+  "image": {
+    "src": "/img/articles/ant-17-billion-nvidia-chips-openai-credit.jpg",
+    "fit": "cover",
+    "caption": "Photo: The Signal / AI-generated.",
+    "alt": "Editorial image for 'Anthropic Can Borrow $17 Billion for Nvidia Chips. OpenAI Can't Expand Its Credit Line.'."
+  }
+}
