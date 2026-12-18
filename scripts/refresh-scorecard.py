@@ -22,6 +22,7 @@ os.makedirs(DATA_DIR, exist_ok=True)
 COMPANIES = {
     'GOOGL': {'name': 'Alphabet Inc.', 'sector': 'Internet Content', 'logo': ''},
     'PLTR': {'name': 'Palantir Technologies Inc.', 'sector': 'AI Software', 'logo': ''},
+    'ETN': {'name': 'Eaton Corporation plc', 'sector': 'AI Power', 'logo': ''},
     'GEV': {'name': 'GE Vernova', 'sector': 'AI Power', 'logo': ''},
     'META': {'name': 'Meta Platforms', 'sector': 'Social Media', 'logo': ''},
     'CEG': {'name': 'Constellation Energy', 'sector': 'AI Power', 'logo': ''},

@@ -7,18 +7,18 @@
     "score": 98,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +256.3% YoY to $133.19B",
-      "P/E at 8.2x \u2014 attractively valued",
-      "Target upside +155.3%"
+      "Revenue up +379.3% YoY to $133.19B",
+      "P/E at 7.8x \u2014 attractively valued",
+      "Target upside +72.1%"
     ],
-    "upside": "+155.3%",
+    "upside": "+72.1%",
     "logo": "",
     "metrics": {
       "revenue": "$133.19B",
-      "growth": "+256.3%",
+      "growth": "+379.3%",
       "netIncome": "$84.97B",
-      "pe": "8.2x",
-      "ps": "5.2x"
+      "pe": "7.8x",
+      "ps": "7.3x"
     }
   },
   {
@@ -29,17 +29,17 @@
     "score": 98,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +65.5% YoY to $361.81B",
-      "P/E at 14.6x \u2014 attractively valued",
-      "Target upside +76.8%"
+      "Revenue up +103.2% YoY to $361.81B",
+      "P/E at 14.8x \u2014 attractively valued",
+      "Target upside +66.9%"
     ],
-    "upside": "+76.8%",
+    "upside": "+66.9%",
     "logo": "",
     "metrics": {
       "revenue": "$361.81B",
-      "growth": "+65.5%",
+      "growth": "+103.2%",
       "netIncome": "$226.26B",
-      "pe": "14.6x",
+      "pe": "14.8x",
       "ps": "9.1x"
     }
   },
@@ -48,21 +48,21 @@
     "name": "AMAT",
     "sector": "Equity",
     "signal": "Strong Bullish",
-    "score": 80,
+    "score": 93,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +4.4% YoY to $34.45B",
-      "P/E at 24.5x \u2014 attractively valued",
-      "Target upside +82.4%"
+      "Revenue up +53.1% YoY to $34.45B",
+      "P/E at 25.9x \u2014 attractively valued",
+      "Target upside +71.5%"
     ],
-    "upside": "+82.4%",
+    "upside": "+71.5%",
     "logo": "",
     "metrics": {
       "revenue": "$34.45B",
-      "growth": "+4.4%",
+      "growth": "+53.1%",
       "netIncome": "$10.09B",
-      "pe": "24.5x",
-      "ps": "7.1x"
+      "pe": "25.9x",
+      "ps": "7.5x"
     }
   },
   {
@@ -70,21 +70,21 @@
     "name": "Meta Platforms",
     "sector": "Social Media",
     "signal": "Strong Bullish",
-    "score": 84,
+    "score": 83,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +22.2% YoY to $241.61B",
-      "P/E at 19.4x \u2014 attractively valued",
-      "Target upside +49.3%"
+      "Revenue up +26.1% YoY to $241.61B",
+      "P/E at 24.0x \u2014 attractively valued",
+      "Target upside +20.8%"
     ],
-    "upside": "+49.3%",
+    "upside": "+20.8%",
     "logo": "",
     "metrics": {
       "revenue": "$241.61B",
-      "growth": "+22.2%",
+      "growth": "+26.1%",
       "netIncome": "$75.25B",
-      "pe": "19.4x",
-      "ps": "6.0x"
+      "pe": "24.0x",
+      "ps": "7.4x"
     }
   },
   {
@@ -92,65 +92,65 @@
     "name": "Alphabet Inc.",
     "sector": "Internet Content",
     "signal": "Strong Bullish",
-    "score": 81,
+    "score": 84,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +15.1% YoY to $471.10B",
-      "P/E at 14.2x \u2014 attractively valued",
-      "Target upside +47.1%"
+      "Revenue up +24.7% YoY to $471.10B",
+      "P/E at 14.6x \u2014 attractively valued",
+      "Target upside +38.3%"
     ],
-    "upside": "+47.1%",
+    "upside": "+38.3%",
     "logo": "",
     "metrics": {
       "revenue": "$471.10B",
-      "growth": "+15.1%",
-      "netIncome": "$235.69B",
-      "pe": "14.2x",
-      "ps": "7.1x"
+      "growth": "+24.7%",
+      "netIncome": "$235.31B",
+      "pe": "14.6x",
+      "ps": "7.3x"
     }
   },
   {
     "ticker": "CEG",
     "name": "Constellation Energy",
     "sector": "AI Power",
-    "signal": "Bullish",
-    "score": 77,
-    "color": "#84cc16",
+    "signal": "Strong Bullish",
+    "score": 91,
+    "color": "#10b981",
     "drivers": [
-      "Revenue up +8.3% YoY to $34.25B",
-      "P/E at 19.7x \u2014 attractively valued",
-      "Target upside +41.2%"
+      "Revenue up +45.4% YoY to $34.25B",
+      "P/E at 21.5x \u2014 attractively valued",
+      "Target upside +28.5%"
     ],
-    "upside": "+41.2%",
+    "upside": "+28.5%",
     "logo": "",
     "metrics": {
       "revenue": "$34.25B",
-      "growth": "+8.3%",
+      "growth": "+45.4%",
       "netIncome": "$4.37B",
-      "pe": "19.7x",
-      "ps": "2.5x"
+      "pe": "21.5x",
+      "ps": "2.8x"
     }
   },
   {
-    "ticker": "PLTR",
-    "name": "Palantir Technologies Inc.",
-    "sector": "AI Software",
+    "ticker": "ETN",
+    "name": "Eaton Corporation plc",
+    "sector": "AI Power",
     "signal": "Strong Bullish",
-    "score": 83,
+    "score": 80,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +56.2% YoY to $7.29B",
-      "Premium valuation at 104x P/E",
-      "Target upside +59.9%"
+      "Revenue up +28.0% YoY to $31.98B",
+      "Target upside +36.4%",
+      "Net income $3.90B"
     ],
-    "upside": "+59.9%",
+    "upside": "+36.4%",
     "logo": "",
     "metrics": {
-      "revenue": "$7.29B",
-      "growth": "+56.2%",
-      "netIncome": "$3.67B",
-      "pe": "103.5x",
-      "ps": "48.6x"
+      "revenue": "$31.98B",
+      "growth": "+28.0%",
+      "netIncome": "$3.90B",
+      "pe": "33.1x",
+      "ps": "4.0x"
     }
   },
   {
@@ -158,21 +158,21 @@
     "name": "GE Vernova",
     "sector": "AI Power",
     "signal": "Strong Bullish",
-    "score": 81,
+    "score": 84,
     "color": "#10b981",
     "drivers": [
-      "Revenue up +9.0% YoY to $44.04B",
-      "P/E at 18.5x \u2014 attractively valued",
-      "Target upside +70.1%"
+      "Revenue up +26.8% YoY to $44.04B",
+      "P/E at 21.1x \u2014 attractively valued",
+      "Target upside +36.6%"
     ],
-    "upside": "+70.1%",
+    "upside": "+36.6%",
     "logo": "",
     "metrics": {
       "revenue": "$44.04B",
-      "growth": "+9.0%",
+      "growth": "+26.8%",
       "netIncome": "$10.37B",
-      "pe": "18.5x",
-      "ps": "4.2x"
+      "pe": "21.1x",
+      "ps": "4.8x"
     }
   }
 ]
