@@ -1,0 +1,88 @@
+{
+ "slug": "mu-sold-out-2027-hbm-41-billion-customer-commitments",
+ "title": "Micron Sold Out of AI Memory for 2027. Customers Put Up $41 Billion to Get in Line.",
+ "subtitle": "",
+ "summary": "Micron's record $63.61 billion quarter, sold-out 2027 HBM supply and $41 billion in mostly-cash customer commitments show memory has flipped from commodity to bottleneck — but Friday's selloff on export-control, China and consumer-demand warnings says investors are now pricing the 2028 capacity wave",
+ "format": "explainer",
+ "ticker": "MU",
+ "tickers": [
+  "MU"
+ ],
+ "sector": "ai",
+ "sentiment": "neutral",
+ "date": "2026-12-18T16:16:03Z",
+ "featured": false,
+ "premium": false,
+ "bodyHtml": "<p>Memory used to be the commodity at the bottom of the AI stack — the part buyers squeezed on price while Nvidia collected the margin. Thursday night, Micron reported numbers that say the squeeze has reversed. Customers are now paying up front, in cash, just to reserve a place in line.</p><p>Micron's fiscal first-quarter revenue hit a record $63.61 billion, up 366 percent from $13.64 billion a year earlier and ahead of analyst expectations, the Wall Street Journal reported. Net profit was $47.21 billion. The two data-center units — Cloud Memory at $20.91 billion and Core Data Center at $20.89 billion — supplied nearly two-thirds of sales. And yet the stock fell nearly 5 percent in Friday premarket trading, Reuters reported, after closing Thursday at a level that left it up more than 200 percent this year but almost 30 percent below its June record high.</p><p>That reaction is the whole argument in one move. The bulls see a shortage so severe that buyers have rewritten how memory is bought. The bears see peak-cycle numbers and a forecast that only just cleared the bar: Micron guided fiscal second-quarter revenue to $68 billion, plus or minus $1.5 billion, against a $67.64 billion LSEG consensus, per Reuters. A beat, yes. The kind of beat that reprices a stock up 200 percent in a year, no.</p><p>Start with what changed structurally, because it is genuinely new. Micron said its high-bandwidth memory — the stacked DRAM that sits beside AI accelerators — is sold out for calendar 2027, with pricing and volumes finalized, and that it expects the industry HBM market to roughly triple in 2027 to approach $200 billion. Management said about 80 percent of fiscal 2027 volume is already committed through strategic customer agreements, annual contracts and other commitments, and about half of fiscal 2028. The company counted 29 signed strategic customer agreements at quarter-end, with cumulative financial commitments under those and other sales agreements reaching $41 billion, the vast majority in cash deposits, and roughly $172 billion in remaining performance obligations — contracted future revenue counted at minimum prices.</p><p>Read that again. In the old memory cycle, customers cancelled orders at the first sign of softness and suppliers ate the inventory. In this one, customers lodge billions in deposits under multi-year, take-or-pay deals to guarantee supply, and Micron's noncurrent customer contract liabilities more than doubled in a single quarter, to $26.6 billion from $12.9 billion, according to MarketWatch. Apple made the pattern concrete a day earlier: Micron and Apple announced strategic agreements encompassing about $8.5 billion in direct financial commitments for memory from Micron's Manassas, Virginia plant, including memory for Apple's in-house 5G modems, with production expected to begin in 2028. When the most famously ruthless supply-chain negotiator in tech signs an $8.5 billion commitment for American-made memory, scarcity is not a talking point. It is a procurement strategy.</p><p>The physics underneath explains why suppliers suddenly hold the cards. HBM consumes far more wafer capacity than conventional DRAM — Reuters noted it tightens supply across the whole market — so every AI accelerator shipped effectively taxes the memory supply available to everyone else. Micron's rivals tell the same story: Samsung has said its 2027 HBM supply is sold out, and SK hynix has said its DRAM and HBM orders are effectively booked through 2029, Reuters reported. Three suppliers, one bottleneck, and buyers competing with deposits instead of purchase orders.</p><p>Now the bear case, because Friday's sellers were not imagining things. First, the cracks are real and Micron named them itself: U.S. export controls, softening consumer demand in China and stricter data-center regulations are denting demand for some chips, smartphone shipments will fall more sharply than the company anticipated, and PC shipments are expected to decline, Reuters reported. Morgan Stanley put the tension plainly: in a normal cycle, consumer weakness and inventory buildup would be harbingers of the end of the cycle — even as the bank argued data-center strength is the true signal. Both halves of that sentence matter. Second, margins have stopped climbing. Gross margin held at about 87 percent, an extraordinary level for memory, and guidance implies it stays there rather than rising; at some point flat at the ceiling reads as a plateau. Third, the deposits are not profit. They are liabilities, largely repayable if customers meet their purchase commitments, which means part of Micron's swelling cash pile is customers' money held against future delivery. Fourth, supply is coming. Micron unveiled a $25 billion packaging facility in New York on Thursday, its board added $36 billion to buyback authorization, and research firm Omdia has estimated commodity DRAM prices will fall from 2028 as supply grows, per Reuters. Analysts expect the DRAM supply-demand gap to narrow in 2028 — the same year those deposits start coming due and the new capacity starts arriving. Morgan Stanley cut its price target to $1,000 from $1,080 and J.P. Morgan to $1,075 from $1,540 after the results, though both kept overweight ratings, Reuters reported. That is not capitulation. It is the sound of a multiple being applied to earnings nobody trusts to last.</p><p>So which is it: a structurally repriced bottleneck, or the top of the most violent memory cycle in history? The honest answer is that Thursday's report supports both, on different time horizons. For 2027, the contracted position is about as strong as this industry gets — HBM sold out, most volume committed, $172 billion in contracted revenue at minimum prices, customers funding the queue with their own cash. For 2028 and beyond, everything depends on whether AI data-center demand grows fast enough to absorb the capacity now being built with the profits of the shortage — and on whether export controls and data-center regulation keep shaving demand at the edges.</p><p>Watch three things. First, contract pricing resets: if 2027 HBM prices finalize significantly higher, as management signaled, the bottleneck thesis gains another year. Second, the deposit balance: if customer commitments keep growing, buyers still fear scarcity more than overpaying; if they stall, the fear is fading. Third, consumer memory: if phone and PC weakness spreads from NAND into DRAM pricing, the normal-cycle warning Morgan Stanley flagged stops being hypothetical.</p><p>The AI trade spent two years arguing about who owns the accelerator. Micron just showed where the next fight is: the memory stacked beside it, sold out a year ahead, with the world's biggest buyers paying billions for the privilege of waiting.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+ "bottomLine": "Micron's record $63.61 billion quarter, sold-out 2027 HBM supply and $41 billion in mostly-cash customer commitments show memory has flipped from commodity to bottleneck — but Friday's selloff on export-control, China and consumer-demand warnings says investors are now pricing the 2028 capacity wave, not the 2027 shortage.",
+ "keyTerms": [
+  {
+   "term": "High-bandwidth memory (HBM)",
+   "definition": "Stacked DRAM placed beside AI accelerators to feed them data fast; Micron says its calendar 2027 supply is sold out with pricing and volumes finalized."
+  },
+  {
+   "term": "Strategic customer agreement",
+   "definition": "Micron's multi-year, take-or-pay supply contracts; 29 were signed at quarter-end, backed by customer deposits."
+  },
+  {
+   "term": "Remaining performance obligations",
+   "definition": "Contracted future revenue not yet delivered, about $172 billion for Micron at minimum contract prices."
+  },
+  {
+   "term": "Contract liabilities",
+   "definition": "Money customers have paid in advance that Micron owes back in product or repayment; the noncurrent balance more than doubled to $26.6 billion in one quarter."
+  },
+  {
+   "term": "Take-or-pay",
+   "definition": "A contract where the buyer must pay for committed volume whether or not it takes delivery, shifting demand risk from supplier to customer."
+  },
+  {
+   "term": "Gross margin",
+   "definition": "Revenue left after manufacturing costs; Micron's held at about 87 percent, extraordinary for memory and now flat rather than rising."
+  },
+  {
+   "term": "DRAM and NAND",
+   "definition": "The two main memory types: DRAM is fast working memory, NAND is storage; consumer weakness is hitting NAND and phone/PC demand first."
+  }
+ ],
+ "links": [
+  {
+   "label": "Wall Street Journal, December 17, 2026 — Micron fiscal first-quarter revenue of $63.61 billion, up from $13.64 billion a year earlier, net profit of $47.21 billion, Cloud Memory revenue of $20.91 billion and Core Data Center revenue of $20.89 billion, and a $36 billion increase to buyback authorization",
+   "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e"
+  },
+  {
+   "label": "Reuters, December 18, 2026 — Shares fell nearly 5 percent premarket Friday after Micron flagged export controls, softening China consumer demand and stricter data-center regulations; smartphone and PC shipment outlook; Morgan Stanley and J.P. Morgan price-target cuts with overweight ratings maintained; stock up more than 200 percent this year and almost 30 percent below its June record",
+   "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/"
+  },
+  {
+   "label": "Reuters, December 17, 2026 — Second-quarter revenue forecast of $68 billion plus or minus $1.5 billion versus $67.64 billion LSEG consensus; HBM wafer intensity; Samsung 2027 HBM sold out and SK hynix orders booked through 2029; Omdia estimate of falling commodity DRAM prices from 2028; $25 billion New York packaging facility",
+   "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/"
+  },
+  {
+   "label": "MarketWatch, December 17, 2026 — Micron's noncurrent customer contract liabilities surged to $26.6 billion at the beginning of December, more than double the $12.9 billion recorded three months earlier",
+   "url": "https://www.marketwatch.com/livecoverage/micron-earnings-stock-mu-results-guidance-q1/card/micron-s-long-term-customer-prepayments-more-than-double-Os7HsPP2Aap4D0DxyKBS"
+  },
+  {
+   "label": "Micron and Apple, December 16, 2026 — Strategic agreements encompassing approximately $8.5 billion in direct financial commitments for memory from Micron's Manassas, Virginia facility, including memory for Apple's in-house 5G cellular modems, production expected to begin in 2028",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+  },
+  {
+   "label": "Seoul Economic Daily, December 18, 2026 — Micron said 2027 HBM volumes are sold out with price and quantity finalized, the HBM market is forecast to approach $200 billion in 2027, and supply-demand imbalance is expected to persist through 2027 and 2028",
+   "url": "https://en.sedaily.com/world/2026/12/18/micron-says-2027-hbm-output-sold-out-plans-first-us"
+  }
+ ],
+ "tags": [
+  "mu",
+  "mu-sold-out-2027-hbm-41-billion-customer-commitments"
+ ],
+ "meta": {
+  "author": "Charles Osi",
+  "estimatedReadTime": "5 min"
+ },
+ "image": {
+  "src": "/img/articles/mu-sold-out-2027-hbm-41-billion-customer-commitments.jpg",
+  "fit": "cover",
+  "caption": "Photo: The Signal / AI-generated.",
+  "alt": "Editorial image for 'Micron Sold Out of AI Memory for 2027. Customers Put Up $41 Billion to Get in Line.'."
+ }
+}
