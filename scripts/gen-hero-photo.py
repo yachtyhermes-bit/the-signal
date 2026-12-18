@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""The Signal photoreal hero: editorial documentary photograph.
+
+For editions that should read as a real photograph rather than an illustration:
+35mm editorial photography, natural light, real materials, shallow depth of
+field, no lettering anywhere.
+
+Usage:
+  SUBJECT="a toolmaker's cleanroom at shift change ..." \
+  /home/chino/video-venv/bin/python3 scripts/gen-hero-photo.py <slug>
+"""
+import os
+import sys
+
+import requests
+from PIL import Image
+
+W, H = 1536, 864
+FINAL_W, FINAL_H = 1920, 1080
+MAX_BYTES = 400 * 1024
+
+STYLE = (
+    "Photorealistic editorial photograph, shot on a full-frame camera with a 35mm "
+    "lens, natural available light, documentary reportage framing: {subject}. "
+    "Real optical behaviour: true-to-life materials, brushed metal, concrete, "
+    "glass and fabric with accurate reflections and micro-texture; shallow depth "
+    "of field with the subject sharp and the background falling softly out of "
+    "focus; believable colour grading, gentle highlight roll-off, fine natural "
+    "grain, no HDR halos, no artificial vignette. Wide 16:9 editorial composition "
+    "filling the entire frame edge to edge, one clear subject with breathing "
+    "space around it, background fully present and in focus enough to read as a "
+    "real place. No illustration, no cartoon, no 3D render, no CGI, no clay or "
+    "miniature look, no neon, no glowing UI, no lens flare, no digital-art sheen."
+)
+
+NO_TEXT = (
+    " Absolutely no lettering anywhere: no text, no letters, no words, no "
+    "numbers, no signage with writing, no brand names, no logos, no trademarks, "
+    "no watermark, no credit line, no caption, no artist signature in any corner, "
+    "no frame, no border. Every sign, screen, label and document is a blank "
+    "unmarked surface."
+)
+
+
+def load_fal_key():
+    for p in ('/home/chino/hermes-workspace/studio-api/.env',
+              '/home/chino/.hermes/profiles/yachty/.env'):
+        if not os.path.exists(p):
+            continue
+        for line in open(p, errors='ignore'):
+            if line.strip().startswith('FAL_KEY='):
+                k = line.split('=', 1)[1].strip().strip('"').strip("'")
+                if k:
+                    return k
+    real = '/home/chino/video_output/.fal_real'
+    if os.path.exists(real):
+        raw = open(real).read().strip().split('\n')[0]
+        return raw.split('|', 1)[1] if '|' in raw else raw
+    return os.environ.get('FAL_KEY')
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit('usage: gen-hero-photo.py <slug>   (SUBJECT env var required)')
+    slug = sys.argv[1]
+    subject = os.environ.get('SUBJECT', '').strip()
+    if not subject:
+        sys.exit('SUBJECT env var required')
+    key = load_fal_key()
+    if not key:
+        sys.exit('ERROR: FAL_KEY not found')
+    os.environ['FAL_KEY'] = key
+
+    import fal_client
+
+    prompt = STYLE.format(subject=subject) + NO_TEXT
+    if os.environ.get('DRY_RUN') == '1':
+        print(prompt)
+        return
+    print('generating photoreal hero…')
+    res = fal_client.subscribe('fal-ai/flux/schnell', arguments={
+        'prompt': prompt,
+        'image_size': {'width': W, 'height': H},
+        'num_inference_steps': 4,
+        'enable_safety_checker': False,
+    })
+    url = res['images'][0]['url']
+    raw_path = f'/tmp/{slug}-photo.jpg'
+    open(raw_path, 'wb').write(requests.get(url, timeout=180).content)
+
+    img = Image.open(raw_path).convert('RGB')
+    cw, ch = img.size
+    target = FINAL_W / FINAL_H
+    if cw / ch > target:
+        nw = int(ch * target)
+        img = img.crop(((cw - nw) // 2, 0, (cw + nw) // 2, ch))
+    else:
+        nh = int(cw / target)
+        img = img.crop((0, (ch - nh) // 2, cw, (ch + nh) // 2))
+    img = img.resize((FINAL_W, FINAL_H), Image.Resampling.LANCZOS)
+
+    out = f'/home/chino/thesignal/public/img/articles/{slug}.jpg'
+    backup = f'/home/chino/thesignal/_backup_dist/img/articles/{slug}.jpg'
+    quality = 90
+    while True:
+        img.save(out, 'JPEG', quality=quality, optimize=True, progressive=True)
+        size = os.path.getsize(out)
+        if size <= MAX_BYTES or quality <= 72:
+            break
+        quality -= 4
+    os.makedirs(os.path.dirname(backup), exist_ok=True)
+    img.save(backup, 'JPEG', quality=quality, optimize=True, progressive=True)
+    print(f'wrote {out} ({size // 1024} KB, q{quality}) and backup')
+
+
+if __name__ == '__main__':
+    main()

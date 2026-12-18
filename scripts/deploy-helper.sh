@@ -56,6 +56,13 @@ signal_deploy() {
   fi
 
   rm -rf /tmp/signal-dist
+  # Stock-only refreshes rebuild pages without running build.js, so dist/data/build-info.json
+  # can be missing. The post-deploy verifier then compared an empty marker against the live
+  # domain, never matched, and reported every successful deploy as a failure (the 2-hourly
+  # stock job failed this way while the site was actually live). Always mint one per deploy.
+  mkdir -p dist/data
+  printf '{\n  "built": "%s",\n  "pid": %s\n}\n' \
+    "$(date -u +%Y-%m-%dT%H:%M:%S.000Z)" "$$" > dist/data/build-info.json
   cp -r dist /tmp/signal-dist
   # dist/audio and dist/img hold file-level symlinks into public/{audio,img}, which
   # signal_strip has just moved away. Copied verbatim they are dangling, and the Vercel

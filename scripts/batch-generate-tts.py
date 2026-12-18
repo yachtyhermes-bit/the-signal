@@ -38,12 +38,34 @@ GEN_TIMEOUT = 420  # seconds per article — 5000 chars streams at roughly realt
 
 os.makedirs(TMP_DIR, exist_ok=True)
 
+def _split_text(text, limit=MAX_CHARS - 800):
+    """Split on sentence boundaries so no part hits the edge-tts 5k cap."""
+    parts, cur = [], ''
+    for s in re.split(r'(?<=[.!?])\s+', text):
+        if len(cur) + len(s) + 1 <= limit:
+            cur = f'{cur} {s}'.strip()
+        else:
+            if cur:
+                parts.append(cur)
+            while len(s) > limit:
+                cut = s.rfind(' ', 0, limit)
+                cut = cut if cut > 0 else limit
+                parts.append(s[:cut])
+                s = s[cut:].strip()
+            cur = s
+    if cur:
+        parts.append(cur)
+    return parts
+
+
 async def generate_one(slug, text, out_path):
-    communicate = edge_tts.Communicate(text[:MAX_CHARS], VOICE)
+    parts = _split_text(text)
     with open(out_path, "wb") as fout:
-        async for chunk in communicate.stream():
-            if chunk["type"] == "audio":
-                fout.write(chunk["data"])
+        for part in parts:
+            communicate = edge_tts.Communicate(part, VOICE)
+            async for chunk in communicate.stream():
+                if chunk["type"] == "audio":
+                    fout.write(chunk["data"])
     if os.path.getsize(out_path) > 500:
         return True
     os.unlink(out_path)

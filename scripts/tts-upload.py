@@ -35,6 +35,8 @@ if not token or not acct:
     sys.exit(1)
 
 mp3_files = list(Path(TMP_DIR).glob("*.mp3"))
+# pathlib glob matches dotfiles (.part-<slug>-NNN.mp3 chunk cache) — never upload those
+mp3_files = [f for f in mp3_files if not f.name.startswith(".")]
 mp3_files = [f for f in mp3_files if f.stat().st_size > 500]
 if not mp3_files:
     print("No MP3s to upload", flush=True)

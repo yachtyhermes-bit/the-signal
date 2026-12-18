@@ -370,7 +370,7 @@ const html = `<!DOCTYPE html>
         </div>
       </div>
       <div class="stock-footer-bottom">
-        <div class="stock-footer-tag">The Signal Editorial Team · readthesignal.net</div>
+        <div class="stock-footer-tag">Charles Osi · readthesignal.net</div>
         <div class="stock-footer-copy">© 2026 The Signal — Market Intelligence. Data from public sources. Not investment advice.</div>
       </div>
     </div>

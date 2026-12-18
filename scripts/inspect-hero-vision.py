@@ -40,7 +40,7 @@ r = requests.post(
         "X-Title": "The Signal Hero QA",
     },
     json={
-        "model": "google/gemini-2.5-flash",
+        "model": os.environ.get("VISION_MODEL", "google/gemini-3.8-flash"),
         "messages": [
             {
                 "role": "user",

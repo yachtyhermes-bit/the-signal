@@ -165,7 +165,7 @@ def main():
                  "mega-cap", "Made in America"],
         "links": LINKS,
         "meta": {
-            "author": "The Signal Editorial",
+            "author": "Charles Osi",
             "estimatedReadTime": f"{max(1, round(words / 220))} min",
             "keyMetrics": KEY_METRICS,
             "editorialTags": ["aapl", "apple", "micron", "lpddr5x", "modem", "qualcomm", "c2",

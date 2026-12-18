@@ -168,7 +168,7 @@ def main():
                  "DARPA", "quantum-benchmarking-initiative", "skywater", "photonics", "defense-technology"],
         "links": LINKS,
         "meta": {
-            "author": "The Signal Editorial",
+            "author": "Charles Osi",
             "estimatedReadTime": f"{max(1, round(words / 220))} min",
             "editorialTags": ["ionq", "quantum-computing", "trapped-ion", "quantum-interconnect",
                               "darpa-qbi", "skywater", "photonic-interconnect", "defense-tech"],

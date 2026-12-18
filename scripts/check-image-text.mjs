@@ -5,11 +5,12 @@
 //
 // ENV: OPENROUTER_API_KEY must be set
 
-const fs = require('fs');
-const path = require('path');
-const https = require('https');
+import fs from 'fs';
+import path from 'path';
+import https from 'https';
+import { fileURLToPath } from 'url';
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = path.join(ROOT, 'articles', 'posts');
 const IMG_DIR = path.join(ROOT, 'public', 'img', 'articles');
 
@@ -29,7 +30,7 @@ function toBase64(filePath) {
 function callVision(imageBase64, mimeType) {
   return new Promise((resolve, reject) => {
     const payload = JSON.stringify({
-      model: 'google/gemini-2.5-flash',
+      model: process.env.VISION_MODEL || 'google/gemini-3.8-flash',
       messages: [{
         role: 'user',
         content: [

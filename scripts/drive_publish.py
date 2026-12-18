@@ -166,7 +166,7 @@ def main():
         'links': f['links'],
         'tags': [t.strip() for t in a.tags.split(',') if t.strip()],
         'meta': {
-            'author': f.get('byline', 'The Signal Editorial Team'),
+            'author': f.get('byline', 'Charles Osi'),
             'estimatedReadTime': f'{read_min} min',
         },
         'image': {

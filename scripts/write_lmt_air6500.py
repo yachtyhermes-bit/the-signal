@@ -64,7 +64,7 @@ article = {
         {"label": "Lockheed Martin: Project AIR6500 →", "url": "https://www.lockheedmartin.com/en-au/products/air-6500.html"}
     ],
     "meta": {
-        "author": "The Signal Editorial Team",
+        "author": "Charles Osi",
         "estimatedReadTime": "5 minutes",
         "editorialTags": [
             "lockheed-martin",
