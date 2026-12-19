@@ -1,0 +1,133 @@
+{
+  "slug": "nbis-nvidia-gpu-hour-revenue-share-2026",
+  "title": "Nebius Faces Nvidia's Draft Proposal to Take the First Cut of Cloud Compute",
+  "subtitle": "A reported plan to retain hardware ownership outside the United States threatens to turn high-margin AI clouds into low-margin landlords.",
+  "summary": "Nvidia is reportedly proposing terms that let it keep ownership of AI servers deployed abroad while claiming the first five dollars of every hourly rental fee. For infrastructure providers like Nebius, the move could shrink lucrative compute revenues down to a narrow hosting spread.",
+  "ticker": "NBIS",
+  "tickerName": "Nebius Group",
+  "company": "Nebius Group N.V.",
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-19T16:00:00Z",
+  "price": 106.17,
+  "premium": false,
+  "featured": false,
+  "tags": [
+    "NBIS",
+    "Nebius Group",
+    "Nvidia",
+    "neocloud",
+    "GPU cloud",
+    "AI infrastructure",
+    "Vera Rubin",
+    "revenue share",
+    "export controls",
+    "CoreWeave",
+    "AI capex"
+  ],
+  "links": [
+    {
+      "label": "Bloomberg: Nvidia proposes new revenue-sharing terms to cloud providers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
+    },
+    {
+      "label": "Investing.com: Nvidia mulls revenue sharing for non-US data centers to avoid chip diversions",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-mulls-revsharing-for-nonus-data-centers-to-avoid-chip-diversions-5093299"
+    },
+    {
+      "label": "Tom's Hardware: Nvidia's $5-per-GPU-hour rental terms and the $3 provider spread",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"
+    },
+    {
+      "label": "TipRanks: Nvidia's reported chip-rental model and existing GPU rental prices",
+      "url": "https://www.tipranks.com/news/nvidias-new-ai-chip-rental-model-could-give-it-a-large-share-of-cloud-revenue"
+    },
+    {
+      "label": "Jensen Huang prepared remarks, House Permanent Select Committee on Intelligence (Dec. 10, 2026)",
+      "url": "https://courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf"
+    },
+    {
+      "label": "Nvidia Form 10-Q, quarter ended Oct. 25, 2026 (neocloud commitments and revenue share)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "label": "Nebius third quarter 2026 results",
+      "url": "https://assets.nebius.com/assets/508584f1-b73d-484f-b64f-f96a5bc3b515/Nebius%20Q3%202026%20Financial%20Results%20Press%20Release.pdf"
+    },
+    {
+      "label": "Nebius third quarter 2026 shareholder letter",
+      "url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf"
+    },
+    {
+      "label": "Nebius Form 6-K, third quarter 2026 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d1.htm"
+    },
+    {
+      "label": "Nebius to construct 310 MW AI factory in Finland",
+      "url": "https://nebius.com/newsroom/nebius-to-construct-310-mw-ai-factory-in-finland"
+    },
+    {
+      "label": "Nebius first quarter 2026 shareholder letter (owned capacity share of contracted power)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_ex99-2.htm"
+    },
+    {
+      "label": "CoreWeave third quarter 2026 results",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/"
+    },
+    {
+      "label": "IREN first quarter fiscal 2027 results",
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results"
+    },
+    {
+      "label": "Al Jazeera: US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary"
+    },
+    {
+      "label": "TIKR: Chanos on the neocloud moat and Nvidia's rental model",
+      "url": "https://www.tikr.com/blog/nvidia-will-rent-its-own-chips-please-explain-that-neocloud-moat-to-me-again-says-jim-chanos-bad-news-for-coreweave-and-nebius"
+    },
+    {
+      "label": "Lambda GPU Cloud pricing",
+      "url": "https://lambda.com/pricing"
+    },
+    {
+      "label": "Nebius investor relations remarks, UBS conference (Dec. 2, 2026)",
+      "url": "https://stockanalysis.com/stocks/nbis/transcripts/821453-30th-annual-ubs-global-technology-and-ai-conference/"
+    },
+    {
+      "label": "TIKR: Nebius consensus estimates and the Baird downgrade",
+      "url": "https://www.tikr.com/blog/nebius-stock-baird-downgrade-110-price-target"
+    }
+  ],
+  "meta": {
+    "author": "Charles Osi",
+    "estimatedReadTime": "4 min",
+    "keyMetrics": {
+      "Price": 106.17,
+      "Market Cap": "~$31.1B",
+      "Forward P/E": "N/A (net loss)",
+      "Total Revenue (TTM)": "$2.19B",
+      "52-Week Low": 73.52,
+      "52-Week High": 299.86,
+      "Analyst Consensus": "Buy (22 analysts)",
+      "Analyst Target Mean": 220.86
+    },
+    "relatedTickers": [
+      "NVDA",
+      "CRWV"
+    ],
+    "seoKeywords": [
+      "Nebius stock",
+      "NBIS stock",
+      "Nvidia revenue share",
+      "Nvidia GPU rental terms",
+      "neocloud squeeze",
+      "Vera Rubin 200 lease",
+      "Nebius Nvidia dependence",
+      "AI cloud margins",
+      "neocloud business model",
+      "Nebius Lappeenranta"
+    ]
+  },
+  "bodyHtml": "<p>Nebius Group is a landlord for artificial intelligence. Spun out of Yandex in 2024 and based in Amsterdam, the company pours concrete, locks down electric substations, racks thousands of Nvidia processors, and rents raw compute by the hour to frontier labs. For the past two years, running an independent cloud has felt like subletting Manhattan apartments during a housing freeze: you borrow cash, buy scarce chips, and lease them out at an eye-watering markup.</p><p>Now, your chip supplier wants to take over the lease.</p><div class=\"stats-card\"><div class=\"stats-card-title\">The Numbers That Matter</div><table class=\"stats-table\"><tr><td class=\"stat-label\">Price <span class=\"stats-live-badge\">LIVE</span></td><td class=\"stats-value\" data-live-ticker=\"NBIS\" data-live-field=\"price\">$106.17</td></tr><tr><td class=\"stat-label\">Market Cap</td><td class=\"stats-value\">~$31.1B</td></tr><tr><td class=\"stat-label\">Forward P/E</td><td class=\"stats-value\">N/A (net loss)</td></tr><tr><td class=\"stat-label\">Total Revenue (TTM)</td><td class=\"stats-value\">$2.19B</td></tr><tr><td class=\"stat-label\">52-Week Low</td><td class=\"stats-value\">$73.52</td></tr><tr><td class=\"stat-label\">52-Week High</td><td class=\"stats-value\">$299.86</td></tr><tr><td class=\"stat-label\">Analyst Consensus</td><td class=\"stats-value\">Buy (22 analysts)</td></tr><tr><td class=\"stat-label\">Analyst Target Mean</td><td class=\"stats-value\">$220.86</td></tr></table><div class=\"stats-card-note\">Price refreshes live &middot; All other figures as of December 18, 2026</div></div><p>According to draft terms reported by Bloomberg, Nvidia has begun floating a radical overhaul for servers shipped outside the United States. Instead of selling its upcoming Vera Rubin systems outright, Nvidia wants to retain full legal ownership of the hardware for its entire working life. Under the reported proposal, Nvidia would pocket roughly the first $5 of every GPU-hour the cloud provider bills to customers. The provider would keep whatever it charges above that floor up to about $8 an hour, with any revenue above $8 split between the two.</p><p>Nvidia has not formally launched the program, the reported numbers are still being negotiated, and the chipmaker declined to comment. Yet the financial mechanism is unmistakable. If you rent out a processor for $8 an hour, your revenue take instantly collapses from the full ticket down to $3. Out of that three-dollar spread, you still have to pay for electricity, cooling, facility staff, and your own corporate debt. Nvidia goes from selling you the shovel to owning the mine and demanding the first nugget of ore.</p><p>Jensen Huang tipped his hand to lawmakers in Washington earlier this month. In prepared remarks to the House Intelligence Committee, Huang argued that keeping permanent ownership of AI servers prevents regional cloud outfits from secretly diverting advanced silicon to blacklisted hubs like China. A provider cannot illicitly resell hardware it does not legally own. That regulatory push matters because Nebius has built its main growth engine across Europe, led by a massive 310-megawatt data center campus under construction in Lappeenranta, Finland. If Washington and Nvidia build an ownership fence around international deployments, Nebius sits directly inside the perimeter.</p><p>The bear case cuts straight to the survival of the neocloud business model. Short-seller Jim Chanos put it bluntly: excess rents for a product in severe shortage should accrue to the producer, not to a middleman leasing that same product. If Nebius loses the ability to book the full rental fee on its newest systems, the story changes. It stops trading like an indispensable cloud platform and starts looking like a co-location warehouse earning a thin hosting fee.</p><p>Wall Street consensus currently models Nebius generating over $26 billion in revenue by 2028, a target that assumes the company pockets the whole rental dollar. When your gross spread narrows to three dollars an hour before site costs, servicing billions in data center debt turns perilous. Look at sector pioneer CoreWeave, which paid $846 million in net interest in the third quarter against just $207 million of operating income. That is what leverage meeting margin compression looks like.</p><p>Giving up hardware ownership is not entirely one-sided. Advanced processors age like fresh milk, and forcing Nvidia to keep the title means Nvidia absorbs the brutal depreciation and obsolescence risks. Nebius, which guided 2026 capital expenditures to roughly $27 billion, could suddenly trade crushing equipment debt for flexible operating expenses. Management also points out that it already owns more than 75% of its contracted power capacity, giving it genuine leverage over grid access that Nvidia cannot easily bypass.</p><p>For equity investors, the re-rating debate boils down to a single distinction: does Nebius sell high-margin cloud infrastructure or low-margin machine hosting? If the market decides that future international expansions will yield only a capped, three-dollar spread, valuation multiples across the sector must reset lower. But if Nebius proves that Nvidia-retained hardware represents only a tiny slice of its fleet while holding its $12 billion to $13 billion revenue outlook for 2027, the current discount will look overdone.</p><p>We are watching the fourth-quarter earnings report in early 2027 for management's first accounting of how much capacity will ship under Nvidia-owned terms, and whether this export-control playbook expands into the domestic American market. The era of easy GPU arbitrage is officially over.</p><p class=\"disclosure\">Disclosure: The Signal holds no position in NBIS. Positions may change. This is not financial advice.</p>"
+}
