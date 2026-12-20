@@ -1,82 +1,82 @@
 {
   "name": "The Signal Portfolio",
   "inception": "2024-06-01",
-  "lastUpdated": "2026-11-20T23:02:18.181Z",
+  "lastUpdated": "2026-12-19T23:01:10.617Z",
   "periods": {
     "sinceInception": {
       "label": "Since Inception",
-      "portfolioReturn": 163.56,
+      "portfolioReturn": 222.75,
       "coveragePct": 92.4,
       "uncovered": [
         "NBIS",
         "AIPO",
         "MDA"
       ],
-      "spyReturn": 30.7,
-      "qqqReturn": 34.28,
-      "vsSPY": 132.86,
-      "vsQQQ": 129.28
+      "spyReturn": 37.82,
+      "qqqReturn": 49.6,
+      "vsSPY": 184.93,
+      "vsQQQ": 173.15
     },
     "ytd": {
       "label": "YTD",
-      "portfolioReturn": -3.22,
+      "portfolioReturn": 13.46,
       "coveragePct": 99.5,
       "uncovered": [
         "MDA"
       ],
-      "spyReturn": 0.97,
-      "qqqReturn": -0.76,
-      "vsSPY": -4.19,
-      "vsQQQ": -2.46
+      "spyReturn": 6.47,
+      "qqqReturn": 10.57,
+      "vsSPY": 6.99,
+      "vsQQQ": 2.89
     },
     "oneYear": {
       "label": "1 Year",
-      "portfolioReturn": 6.31,
+      "portfolioReturn": 14.87,
       "coveragePct": 99.5,
       "uncovered": [
         "MDA"
       ],
-      "spyReturn": 5.71,
-      "qqqReturn": 3.89,
-      "vsSPY": 0.6,
-      "vsQQQ": 2.42
+      "spyReturn": 6.88,
+      "qqqReturn": 9.86,
+      "vsSPY": 7.99,
+      "vsQQQ": 5.01
     }
   },
   "holdings": [
     {
       "ticker": "AMD",
       "weight": 7.2,
-      "return": 159.49
+      "return": 213.57
     },
     {
       "ticker": "NVDA",
       "weight": 7.2,
-      "return": 9.16
+      "return": 22.8
     },
     {
       "ticker": "AMZN",
       "weight": 6.5,
-      "return": 38.4
+      "return": 48.24
     },
     {
       "ticker": "GOOG",
       "weight": 6.5,
-      "return": 51.36
+      "return": 59.74
     },
     {
       "ticker": "RKLB",
       "weight": 6.4,
-      "return": 948.96
+      "return": 1284.06
     },
     {
       "ticker": "GE",
       "weight": 6.3,
-      "return": 91.76
+      "return": 110.23
     },
     {
       "ticker": "META",
       "weight": 6.1,
-      "return": 17.46
+      "return": 49.21
     },
     {
       "ticker": "NBIS",
@@ -86,67 +86,67 @@
     {
       "ticker": "AVGO",
       "weight": 5.7,
-      "return": 130.28
+      "return": 195.82
     },
     {
       "ticker": "TSM",
       "weight": 5.5,
-      "return": 105.69
+      "return": 129.14
     },
     {
       "ticker": "SOFI",
       "weight": 5,
-      "return": 84.34
+      "return": 93.94
     },
     {
       "ticker": "RTX",
       "weight": 5,
-      "return": 77.12
+      "return": 87.86
     },
     {
       "ticker": "CRWD",
       "weight": 4.1,
-      "return": 197.31
+      "return": 230.61
     },
     {
       "ticker": "PLTR",
       "weight": 3.5,
-      "return": 573.03
+      "return": 858.07
     },
     {
       "ticker": "HOOD",
       "weight": 3.3,
-      "return": 192.15
+      "return": 243.7
     },
     {
       "ticker": "MSFT",
       "weight": 3.2,
-      "return": 17.17
+      "return": 9.34
     },
     {
       "ticker": "CHAT",
       "weight": 2.9,
-      "return": 74.35
+      "return": 117.38
     },
     {
       "ticker": "AXON",
       "weight": 2.5,
-      "return": 4.53
+      "return": 58.26
     },
     {
       "ticker": "RBRK",
       "weight": 2.1,
-      "return": 246.41
+      "return": 326
     },
     {
       "ticker": "SHLD",
       "weight": 1.4,
-      "return": 62.38
+      "return": 86.5
     },
     {
       "ticker": "VST",
       "weight": 1.2,
-      "return": 23.59
+      "return": 49.98
     },
     {
       "ticker": "AIPO",
@@ -156,7 +156,7 @@
     {
       "ticker": "LUNR",
       "weight": 0.8,
-      "return": 77.63
+      "return": 119.03
     },
     {
       "ticker": "MDA",

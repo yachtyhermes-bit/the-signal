@@ -2,24 +2,24 @@
   {
     "ticker": "NVDA",
     "name": "NVIDIA Corporation",
-    "currentPrice": 135.76,
-    "changePercent": -7.0,
-    "changeDirection": "down",
+    "currentPrice": 141.22,
+    "changePercent": 2.5,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 246.67,
-      "upside": "+81.7%"
+      "price": 231.21,
+      "upside": "+63.7%"
     },
     "earnings": {
       "revTtm": "$361.81B",
       "revGrowth": "+103.2%",
       "netIncome": "$226.26B",
-      "peRatio": "14.6x",
-      "psRatio": "9.1x"
+      "peRatio": "14.8x",
+      "psRatio": "9.4x"
     },
     "analyst": {
       "consensus": "Strong Buy",
-      "target": 246.67,
+      "target": 231.21,
       "buys": 49,
       "holds": 2,
       "sells": 1
@@ -28,24 +28,24 @@
   {
     "ticker": "AVGO",
     "name": "Broadcom Inc.",
-    "currentPrice": 306.97,
-    "changePercent": -11.45,
-    "changeDirection": "down",
+    "currentPrice": 391.05,
+    "changePercent": 0.51,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 526.47,
-      "upside": "+71.5%"
+      "price": 502.07,
+      "upside": "+28.4%"
     },
     "earnings": {
-      "revTtm": "$89.10B",
-      "revGrowth": "+85.5%",
-      "netIncome": "$38.26B",
-      "peRatio": "39.2x",
-      "psRatio": "16.4x"
+      "revTtm": "$106.53B",
+      "revGrowth": "+96.7%",
+      "netIncome": "$45.47B",
+      "peRatio": "41.8x",
+      "psRatio": "17.6x"
     },
     "analyst": {
       "consensus": "Strong Buy",
-      "target": 526.47,
+      "target": 502.07,
       "buys": 28,
       "holds": 3,
       "sells": 0
@@ -54,25 +54,25 @@
   {
     "ticker": "AMZN",
     "name": "Amazon.com, Inc.",
-    "currentPrice": 249.86,
-    "changePercent": -2.92,
-    "changeDirection": "down",
+    "currentPrice": 264.38,
+    "changePercent": 1.91,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 326.51,
-      "upside": "+30.7%"
+      "price": 327.2,
+      "upside": "+23.8%"
     },
     "earnings": {
       "revTtm": "$797.46B",
       "revGrowth": "+12.1%",
       "netIncome": "$134.78B",
-      "peRatio": "20.2x",
-      "psRatio": "3.4x"
+      "peRatio": "21.4x",
+      "psRatio": "3.6x"
     },
     "analyst": {
       "consensus": "Strong Buy",
-      "target": 326.51,
-      "buys": 59,
+      "target": 327.2,
+      "buys": 60,
       "holds": 3,
       "sells": 0
     }
@@ -80,24 +80,24 @@
   {
     "ticker": "KTOS",
     "name": "Kratos Defense & Security",
-    "currentPrice": 27.47,
-    "changePercent": -7.34,
-    "changeDirection": "down",
+    "currentPrice": 33.49,
+    "changePercent": 2.76,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 74.68,
-      "upside": "+171.9%"
+      "price": 70.88,
+      "upside": "+111.6%"
     },
     "earnings": {
       "revTtm": "$1.65B",
       "revGrowth": "+35.7%",
       "netIncome": "$22.00M",
-      "peRatio": "228.9x",
-      "psRatio": "3.1x"
+      "peRatio": "279.1x",
+      "psRatio": "3.8x"
     },
     "analyst": {
       "consensus": "Strong Buy",
-      "target": 74.68,
+      "target": 70.88,
       "buys": 15,
       "holds": 5,
       "sells": 0
@@ -106,20 +106,20 @@
   {
     "ticker": "ANET",
     "name": "Arista Networks, Inc.",
-    "currentPrice": 168.3,
-    "changePercent": -11.23,
-    "changeDirection": "down",
+    "currentPrice": 226.2,
+    "changePercent": 2.97,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
       "price": 249.65,
-      "upside": "+48.3%"
+      "upside": "+10.4%"
     },
     "earnings": {
       "revTtm": "$11.89B",
       "revGrowth": "+58.5%",
       "netIncome": "$4.75B",
-      "peRatio": "45.1x",
-      "psRatio": "17.9x"
+      "peRatio": "58.9x",
+      "psRatio": "24.0x"
     },
     "analyst": {
       "consensus": "Strong Buy",
@@ -132,24 +132,24 @@
   {
     "ticker": "MSFT",
     "name": "Microsoft Corporation",
-    "currentPrice": 489.45,
-    "changePercent": -1.78,
-    "changeDirection": "down",
+    "currentPrice": 452.15,
+    "changePercent": 2.95,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 636.12,
-      "upside": "+30.0%"
+      "price": 634.14,
+      "upside": "+40.2%"
     },
     "earnings": {
       "revTtm": "$346.44B",
       "revGrowth": "+18.8%",
       "netIncome": "$142.63B",
-      "peRatio": "25.5x",
-      "psRatio": "10.5x"
+      "peRatio": "23.6x",
+      "psRatio": "9.7x"
     },
     "analyst": {
       "consensus": "Strong Buy",
-      "target": 636.12,
+      "target": 634.14,
       "buys": 36,
       "holds": 4,
       "sells": 0
@@ -158,24 +158,24 @@
   {
     "ticker": "SOFI",
     "name": "SoFi Technologies Inc.",
-    "currentPrice": 12.81,
-    "changePercent": -5.28,
-    "changeDirection": "down",
+    "currentPrice": 13.13,
+    "changePercent": 4.12,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 20.84,
-      "upside": "+62.7%"
+      "price": 20.38,
+      "upside": "+55.2%"
     },
     "earnings": {
       "revTtm": "$4.69B",
       "revGrowth": "+43.9%",
       "netIncome": "$737.86M",
-      "peRatio": "23.3x",
-      "psRatio": "3.5x"
+      "peRatio": "23.9x",
+      "psRatio": "3.6x"
     },
     "analyst": {
       "consensus": "Buy",
-      "target": 20.84,
+      "target": 20.38,
       "buys": 11,
       "holds": 7,
       "sells": 0
@@ -184,24 +184,24 @@
   {
     "ticker": "VST",
     "name": "Vistra Corp.",
-    "currentPrice": 117.84,
-    "changePercent": -5.08,
-    "changeDirection": "down",
+    "currentPrice": 139.86,
+    "changePercent": 3.22,
+    "changeDirection": "up",
     "fairValue": {
       "status": "Undervalued",
-      "price": 197.75,
-      "upside": "+67.8%"
+      "price": 197.83,
+      "upside": "+41.4%"
     },
     "earnings": {
       "revTtm": "$20.59B",
       "revGrowth": "+27.7%",
       "netIncome": "$2.52B",
-      "peRatio": "15.9x",
-      "psRatio": "1.9x"
+      "peRatio": "18.3x",
+      "psRatio": "2.3x"
     },
     "analyst": {
       "consensus": "Strong Buy",
-      "target": 197.75,
+      "target": 197.83,
       "buys": 23,
       "holds": 1,
       "sells": 1

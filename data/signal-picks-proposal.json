@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-12-01",
   "profile_version": 1,
   "target_swaps": 4,
   "incumbents": {
@@ -37,10 +37,10 @@
   "highlights": [
     "NVDA",
     "AVGO",
-    "MRVL",
     "AMZN",
-    "ANET",
+    "MRVL",
     "MSFT",
+    "ANET",
     "SOFI",
     "VST"
   ],
@@ -81,8 +81,8 @@
       "moat": "Wide",
       "cluster": "semis",
       "growth_pct": 53.1,
-      "pe": 25.6,
-      "upside": 72.7,
+      "pe": 27.1,
+      "upside": 68.1,
       "buys": 33,
       "blocked": []
     },
@@ -99,9 +99,9 @@
       "moat": "Narrow",
       "cluster": "semis",
       "growth_pct": 44.7,
-      "pe": 108.2,
-      "upside": 40.7,
-      "buys": 47,
+      "pe": 91.4,
+      "upside": 51.2,
+      "buys": 48,
       "blocked": []
     },
     "AMZN": {
@@ -117,8 +117,8 @@
       "moat": "Wide",
       "cluster": "megacap",
       "growth_pct": 12.1,
-      "pe": 21.0,
-      "upside": 25.9,
+      "pe": 20.9,
+      "upside": 26.1,
       "buys": 59,
       "blocked": []
     },
@@ -135,27 +135,27 @@
       "moat": "Wide",
       "cluster": "semis",
       "growth_pct": 58.5,
-      "pe": 47.4,
-      "upside": 41.3,
+      "pe": 45.9,
+      "upside": 36.5,
       "buys": 30,
       "blocked": []
     },
     "AVAV": {
-      "score": 54.4,
+      "score": 54.9,
       "parts": {
         "moat": 16,
         "theme_fit": 20,
         "growth": 2.85,
         "profitability": 6,
         "valuation": 0,
-        "coverage": 9.5
+        "coverage": 10.0
       },
       "moat": "Narrow",
       "cluster": "defense",
       "growth_pct": 5.7,
       "pe": null,
-      "upside": 121.5,
-      "buys": 19,
+      "upside": 110.3,
+      "buys": 20,
       "blocked": []
     },
     "AVGO": {
@@ -171,9 +171,9 @@
       "moat": "Wide",
       "cluster": "semis",
       "growth_pct": 85.5,
-      "pe": 42.2,
-      "upside": 59.3,
-      "buys": 48,
+      "pe": 41.4,
+      "upside": 61.0,
+      "buys": 47,
       "blocked": []
     },
     "AXON": {
@@ -189,27 +189,27 @@
       "moat": "Narrow",
       "cluster": "defense",
       "growth_pct": 27.9,
-      "pe": 104.1,
-      "upside": 67.2,
+      "pe": 117.8,
+      "upside": 47.7,
       "buys": 18,
       "blocked": []
     },
     "CEG": {
-      "score": 91.0,
+      "score": 90.5,
       "parts": {
         "moat": 16,
         "theme_fit": 20,
         "growth": 20,
         "profitability": 15,
         "valuation": 10,
-        "coverage": 10.0
+        "coverage": 9.5
       },
       "moat": "Narrow",
       "cluster": "ai-power",
       "growth_pct": 45.4,
-      "pe": 19.9,
-      "upside": 37.2,
-      "buys": 20,
+      "pe": 19.3,
+      "upside": 41.0,
+      "buys": 19,
       "blocked": []
     },
     "CRWV": {
@@ -226,7 +226,7 @@
       "cluster": "ai-cloud",
       "growth_pct": 168.2,
       "pe": null,
-      "upside": 169.7,
+      "upside": 138.6,
       "buys": 31,
       "blocked": [
         "excluded by policy"
@@ -258,8 +258,8 @@
       "moat": "Wide",
       "cluster": "megacap",
       "growth_pct": 24.7,
-      "pe": 14.7,
-      "upside": 42.6,
+      "pe": 15.3,
+      "upside": 33.6,
       "buys": 53,
       "blocked": []
     },
@@ -276,9 +276,9 @@
       "moat": "Narrow",
       "cluster": "defense",
       "growth_pct": 35.7,
-      "pe": 242.9,
-      "upside": 156.2,
-      "buys": 24,
+      "pe": 255.8,
+      "upside": 135.7,
+      "buys": 25,
       "blocked": []
     },
     "META": {
@@ -294,8 +294,8 @@
       "moat": "Wide",
       "cluster": "megacap",
       "growth_pct": 26.1,
-      "pe": 20.0,
-      "upside": 44.9,
+      "pe": 21.6,
+      "upside": 33.0,
       "buys": 55,
       "blocked": []
     },
@@ -312,8 +312,8 @@
       "moat": "Narrow",
       "cluster": "semis",
       "growth_pct": 36.5,
-      "pe": 43.5,
-      "upside": 134.0,
+      "pe": 47.7,
+      "upside": 97.3,
       "buys": 38,
       "blocked": []
     },
@@ -330,9 +330,9 @@
       "moat": "Wide",
       "cluster": "megacap",
       "growth_pct": 18.8,
-      "pe": 26.2,
-      "upside": 26.8,
-      "buys": 53,
+      "pe": 25.4,
+      "upside": 30.6,
+      "buys": 55,
       "blocked": []
     },
     "MU": {
@@ -348,9 +348,9 @@
       "moat": "Wide",
       "cluster": "semis",
       "growth_pct": 379.3,
-      "pe": 8.8,
-      "upside": 140.2,
-      "buys": 45,
+      "pe": 9.3,
+      "upside": 117.7,
+      "buys": 44,
       "blocked": []
     },
     "NFLX": {
@@ -366,8 +366,8 @@
       "moat": "Narrow",
       "cluster": "megacap",
       "growth_pct": 11.8,
-      "pe": 17.0,
-      "upside": 43.8,
+      "pe": 17.9,
+      "upside": 37.3,
       "buys": 33,
       "blocked": []
     },
@@ -384,9 +384,9 @@
       "moat": "Wide",
       "cluster": "semis",
       "growth_pct": 103.2,
-      "pe": 15.3,
-      "upside": 73.6,
-      "buys": 45,
+      "pe": 16.6,
+      "upside": 58.8,
+      "buys": 49,
       "blocked": []
     },
     "PLTR": {
@@ -402,8 +402,8 @@
       "moat": "Wide",
       "cluster": "software",
       "growth_pct": 95.9,
-      "pe": 107.2,
-      "upside": 46.4,
+      "pe": 118.6,
+      "upside": 31.8,
       "buys": 24,
       "blocked": []
     },
@@ -421,7 +421,7 @@
       "cluster": "software",
       "growth_pct": 37.9,
       "pe": null,
-      "upside": 12.1,
+      "upside": 7.6,
       "buys": 29,
       "blocked": []
     },
@@ -439,7 +439,7 @@
       "cluster": "defense",
       "growth_pct": 72.7,
       "pe": null,
-      "upside": 85.1,
+      "upside": 66.4,
       "buys": 17,
       "blocked": []
     },
@@ -456,8 +456,8 @@
       "moat": "Narrow",
       "cluster": "defense",
       "growth_pct": 11.1,
-      "pe": 31.8,
-      "upside": 16.7,
+      "pe": 32,
+      "upside": 14.5,
       "buys": 16,
       "blocked": []
     },
@@ -475,7 +475,7 @@
       "cluster": "fintech",
       "growth_pct": 43.9,
       "pe": 24.5,
-      "upside": 54.4,
+      "upside": 52.5,
       "buys": 11,
       "blocked": []
     },
@@ -492,27 +492,27 @@
       "moat": "Wide",
       "cluster": "defense",
       "growth_pct": 161.4,
-      "pe": 577.7,
-      "upside": 93.8,
-      "buys": 32,
+      "pe": 599.6,
+      "upside": 85.0,
+      "buys": 33,
       "blocked": []
     },
     "TSLA": {
-      "score": 70.0,
+      "score": 70,
       "parts": {
         "moat": 25,
         "theme_fit": 20,
         "growth": 0,
         "profitability": 15,
         "valuation": 0,
-        "coverage": 10.0
+        "coverage": 10
       },
       "moat": "Wide",
       "cluster": "megacap",
       "growth_pct": -0.2,
-      "pe": 410.1,
-      "upside": 10.5,
-      "buys": 20,
+      "pe": 454.6,
+      "upside": 2.0,
+      "buys": 22,
       "blocked": []
     },
     "VST": {
@@ -528,27 +528,27 @@
       "moat": "Narrow",
       "cluster": "ai-power",
       "growth_pct": 27.7,
-      "pe": 16.4,
-      "upside": 62.7,
+      "pe": 17.1,
+      "upside": 55.3,
       "buys": 23,
       "blocked": []
     },
     "ZS": {
-      "score": 73.5,
+      "score": 71.2,
       "parts": {
         "moat": 25,
         "theme_fit": 20,
-        "growth": 12.45,
+        "growth": 10.25,
         "profitability": 6,
         "valuation": 0,
         "coverage": 10
       },
       "moat": "Wide",
       "cluster": "software",
-      "growth_pct": 24.9,
+      "growth_pct": 20.5,
       "pe": null,
-      "upside": 18.1,
-      "buys": 37,
+      "upside": -1.4,
+      "buys": 21,
       "blocked": []
     }
   }

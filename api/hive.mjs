@@ -117,26 +117,20 @@ async function readData() {
   if (memoryCache && (Date.now() - memoryCacheTime) < MEMORY_CACHE_TTL) {
     return JSON.parse(JSON.stringify(memoryCache));
   }
-  // 2. Try /tmp/hive-data.json (fast path for warm invocations)
   const fs = await import('fs/promises');
+  // 2. GitHub raw is the source of truth. Reading it before the /tmp copy matters: every
+  //    leaderboard request writes the in-memory copy back to GitHub, so a warm lambda that
+  //    trusted /tmp would keep re-publishing its own stale snapshot and silently revert data
+  //    written by another instance (the Hive sat frozen at the June snapshot this way).
   try {
-    const data = await fs.readFile(HIVE_PATH, 'utf8');
-    const parsed = JSON.parse(data);
-    normalizeData(parsed);
-    memoryCache = parsed;
-    memoryCacheTime = Date.now();
-    return JSON.parse(JSON.stringify(parsed));
-  } catch { /* cold start — fall through to GitHub */ }
-  // 3. Fall back to GitHub raw content
-  try {
-    const response = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${GITHUB_PATH}`, {
-      signal: AbortSignal.timeout(8000)
+    const response = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${GITHUB_PATH}?t=${Date.now()}`, {
+      signal: AbortSignal.timeout(8000),
+      headers: { 'Cache-Control': 'no-cache' }
     });
     if (response.ok) {
       const text = await response.text();
       const parsed = JSON.parse(text);
       normalizeData(parsed);
-      // Write to /tmp for warm invocations later
       try {
         await fs.writeFile(HIVE_PATH, JSON.stringify(parsed, null, 2), 'utf8');
       } catch {}
@@ -144,7 +138,16 @@ async function readData() {
       memoryCacheTime = Date.now();
       return JSON.parse(JSON.stringify(parsed));
     }
-  } catch { /* GitHub unavailable — return default */ }
+  } catch { /* GitHub unavailable — fall back to the local copy */ }
+  // 3. Warm-invocation cache on /tmp
+  try {
+    const data = await fs.readFile(HIVE_PATH, 'utf8');
+    const parsed = JSON.parse(data);
+    normalizeData(parsed);
+    memoryCache = parsed;
+    memoryCacheTime = Date.now();
+    return JSON.parse(JSON.stringify(parsed));
+  } catch { /* cold and offline — fall through to defaults */ }
   // 4. Return default empty structure
   const defaults = { portfolios: {}, priceCache: {}, accounts: {}, watchlists: {} };
   memoryCache = defaults;
@@ -192,6 +195,20 @@ async function writeData(data) {
 }
 
 async function githubPush(data) {
+  // Never let a stale instance clobber newer data: if the published file already holds more
+  // trades than this copy, another instance (or scripts/hive-desk.py) is ahead of us.
+  try {
+    const probe = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${GITHUB_PATH}?t=${Date.now()}`, {
+      signal: AbortSignal.timeout(6000), headers: { 'Cache-Control': 'no-cache' }
+    });
+    if (probe.ok) {
+      const remote = await probe.json();
+      if ((remote.trades || []).length > (data.trades || []).length) {
+        console.log(`hive: skipping stale write (local ${ (data.trades||[]).length } < remote ${remote.trades.length})`);
+        return;
+      }
+    }
+  } catch { /* offline probe — proceed */ }
   const url = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${GITHUB_PATH}`;
   const content = Buffer.from(JSON.stringify(data, null, 2)).toString('base64');
 
