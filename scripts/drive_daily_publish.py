@@ -73,7 +73,14 @@ def slug_of(md_text):
     return m.group(1).strip() if m else None
 
 
-def hero_name_for(md_text, entries, ticker, slug):
+def hero_name_for(md_text, entries, ticker, slug, used_stems=None):
+    """Pick the hero that belongs to THIS slug.
+
+    Order: explicit "## Hero image" filename in the draft -> exact slug stem ->
+    slug prefix -> ticker match scored by token overlap with the slug (>=2
+    shared words). Never fall back to an arbitrary ticker file: an old hero
+    from the same ticker is worse than no publication.
+    """
     sec = re.search(r'##\s*Hero image\s*\n+(.*)', md_text, re.S)
     if sec:
         m = re.search(r'([A-Za-z0-9._-]+\.(?:jpg|jpeg|png|webp))', sec.group(1))
@@ -82,13 +89,38 @@ def hero_name_for(md_text, entries, ticker, slug):
             for e in entries:
                 if e['name'] == name:
                     return e
-    stems = {slug.replace('-', ''), slug.split('-')[0], (ticker or '').lower()}
-    for e in entries:
-        if not e['name'].lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
-            continue
-        flat = re.sub(r'[^a-z0-9]', '', e['name'].lower())
-        if any(s and s in flat for s in stems):
+
+    def norm(x):
+        return re.sub(r'[^a-z0-9]', '', x.lower())
+
+    def stem(e):
+        base = norm(os.path.splitext(e['name'])[0])
+        return base[:-4] if base.endswith('hero') else base
+
+    exts = ('.jpg', '.jpeg', '.png', '.webp')
+    imgs = [e for e in entries if e['name'].lower().endswith(exts)]
+    if used_stems:
+        imgs = [e for e in imgs if stem(e) not in used_stems]
+    nslug = norm(slug)
+
+    for e in imgs:
+        if stem(e) == nslug:
             return e
+    for e in imgs:
+        if stem(e).startswith(nslug):
+            return e
+
+    slug_tokens = set(t for t in slug.lower().split('-') if t)
+
+    def overlap(e):
+        toks = set(re.split(r'[-_.\s]+', os.path.splitext(e['name'])[0].lower()))
+        return len(toks & slug_tokens)
+
+    cands = [e for e in imgs if ticker and ticker.lower() in norm(e['name'])]
+    if cands:
+        best = max(cands, key=overlap)
+        if overlap(best) >= 2:
+            return best
     return None
 
 
@@ -137,7 +169,18 @@ def main():
     title = (re.search(r'\*\*Title:\*\*\s*(.+)', md) or [None, ''])[1].strip()
     print(f"newest unpublished: {pick['entry']['name']} (modified {pick['entry']['mod']}) -> slug {slug}")
 
-    hero = hero_name_for(md, entries, ticker, slug)
+    used_stems = set()
+    for fn in os.listdir(POSTS):
+        if not fn.endswith('.json'):
+            continue
+        try:
+            d = json.load(open(os.path.join(POSTS, fn)))
+            src = (d.get('image') or {}).get('src', '')
+            if src:
+                used_stems.add(re.sub(r'[^a-z0-9]', '', os.path.splitext(os.path.basename(src))[0].lower()))
+        except Exception:
+            pass
+    hero = hero_name_for(md, entries, ticker, slug, used_stems)
     if not hero:
         print('HERO NOT FOUND — aborting, nothing published')
         return 3
