@@ -166,7 +166,7 @@ def main():
         'links': f['links'],
         'tags': [t.strip() for t in a.tags.split(',') if t.strip()],
         'meta': {
-            'author': f.get('byline', 'Charles Osi'),
+            'author': 'Charles Osi' if ('editorial' in str(f.get('byline', '')).lower() or 'the signal' in str(f.get('byline', '')).lower()) else f.get('byline', 'Charles Osi'),
             'estimatedReadTime': f'{read_min} min',
         },
         'image': {
@@ -203,6 +203,17 @@ def main():
         if os.path.getsize(dest) < 400000:
             break
     print('hero', dest, os.path.getsize(dest), 'bytes')
+    # Refuse silent hero reuse: the Drive draft package sometimes ships an
+    # older article's hero file, which makes several tickers share one picture.
+    import hashlib
+    h_new = hashlib.md5(open(dest, 'rb').read()).hexdigest()
+    for d in (IMGDIR, os.path.join(REPO, '_backup_dist', 'img', 'articles')):
+        for f in os.listdir(d):
+            if f == f'{slug}.jpg' or not f.lower().endswith('.jpg'):
+                continue
+            p = os.path.join(d, f)
+            if hashlib.md5(open(p, 'rb').read()).hexdigest() == h_new:
+                print(f'  \u26a0\ufe0f HERO DUPLICATE: {slug}.jpg is byte-identical to {f} — generate a fresh hero')
 
     with open(out_json, 'w', encoding='utf-8') as fh:
         json.dump(doc, fh, ensure_ascii=False, indent=1)
