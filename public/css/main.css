@@ -7928,6 +7928,8 @@ body.pulse-modal-open {
 .hero-signup .newsletter-status.error { color: #f87171; }
 @media (max-width: 640px) {
   .hero-newsletter-form { flex-direction: column; }
+  /* In column direction flex-basis becomes height: reset the 200px basis or the input becomes a 200px box */
+  .hero-newsletter-form .newsletter-input { flex: 0 0 auto; width: 100%; height: 46px; }
   .hero-newsletter-form .newsletter-btn { width: 100%; }
 }
 
