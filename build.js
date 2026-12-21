@@ -174,6 +174,12 @@ for (const jsFile of ['nav.js', 'hero-video.js', 'prices.js', 'newsletter.js']) 
   }
 }
 
+// ─── 1.5.5556. robots.txt + favicon ───
+// Single source = _backup_dist/robots.txt; the helper also re-syncs the dormant
+// public/ mirror, aborts if the Disallow/Sitemap lines are missing, and ships
+// public/favicon.ico to dist/ (pages link it, nothing ever deployed it).
+require('./scripts/sync-robots-and-favicon.js');
+
 // ─── 1.5.6. TTS audio ───
 // Audio is pre-generated into R2 (bucket the-signal-audio, key v2/<slug>.mp3) and
 // served to the player by /api/tts/, which reads that cache. There is no local
