@@ -1,5 +1,14 @@
 {
-  "subscribers": [],
-  "updatedAt": null,
-  "count": 0
+  "subscribers": [
+    {
+      "email": "qa-final-20261221@readthesignal.net",
+      "subscribedAt": "2026-12-21T06:49:41.175Z",
+      "source": "qa-final",
+      "tier": "free",
+      "status": "active",
+      "unsubToken": "60bbd9d5cd1165e5"
+    }
+  ],
+  "updatedAt": "2026-12-21T06:49:41.175Z",
+  "count": 1
 }
