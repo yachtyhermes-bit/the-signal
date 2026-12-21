@@ -1522,21 +1522,11 @@
     })();
 
     // ── Load dynamic portfolio data ──
-    // build.js bakes the same JSON into <script id="svsData"> at build time, so the page
-    // renders from data already on the document even if the fetch is slow or fails.
-    // The network copy is only used when the inline block is missing.
-    var __svsDataEl = document.getElementById('svsData');
-    var __svsInline = null;
-    if (__svsDataEl) {
-      try { __svsInline = JSON.parse(__svsDataEl.textContent); } catch (e) { __svsInline = null; }
-    }
-    var __svsDataPromise = __svsInline
-      ? Promise.resolve(__svsInline)
-      : fetch('/data/portfolio-returns.json', { cache: 'no-store' }).then(function(r) {
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          return r.json();
-        });
-    __svsDataPromise
+    fetch('/data/portfolio-returns.json')
+      .then(function(r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
       .then(function(d) {
         // 1. Hero return box
         var si = d.periods && d.periods.sinceInception;
@@ -1735,15 +1725,14 @@
         }
       })
       .catch(function(err) {
-        // Only show error message if nothing was rendered at all (build-time cards
-        // are already on the page — never wipe them on a transient JS failure).
+        // Only show error message on actual fetch failure
         var svsCards = document.getElementById('svsCards');
-        if (svsCards && !svsCards.querySelector('.svs-card')) {
+        if (svsCards) {
           svsCards.innerHTML = '<p style="color:var(--color-stealth-80); grid-column:1/-1;">Unable to load portfolio data. Please try again later.</p>';
         }
-        var svsChartCardFail = document.getElementById('svsChartCard');
-        if (svsChartCardFail && !document.querySelector('#svsChartPlot svg')) svsChartCardFail.style.display = 'none';
-        console.warn('Portfolio data render failed:', err && err.message);
+        var chartCard = document.getElementById('svsChartCard');
+        if (chartCard) chartCard.style.display = 'none';
+        console.warn('Portfolio data fetch failed:', err.message);
       });
   </script>
   <script>

@@ -109,9 +109,7 @@ function dotsHtml(pts, color) {
 
 function buildHead(inv, styleCss) {
   const slug = inv.slug;
-  // Canonical must be the served form: Vercel trailingSlash:true 308s the bare
-  // path to the trailing-slash URL, so the canonical ends with a slash.
-  const url = 'https://readthesignal.net/' + slug + '/';
+  const url = 'https://readthesignal.net/' + slug;
   const desc = esc(inv.description || '');
   return [
     '<!DOCTYPE html>',
@@ -131,7 +129,7 @@ function buildHead(inv, styleCss) {
     '  <meta property="og:type" content="website">',
     '  <link rel="preconnect" href="https://fonts.googleapis.com">',
     '  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">',
-    '  <link rel="stylesheet" href="/css/main.css?v=34">',
+    '  <link rel="stylesheet" href="/css/main.css?v=27">',
     '  <link rel="stylesheet" href="/css/nav.css?v=1">',
     '  <script async src="https://www.googletagmanager.com/gtag/js?id=G-98KDVDFBCW"></script>',
     '  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-98KDVDFBCW\');</script>',
@@ -491,7 +489,7 @@ function buildInvestorsArray(investors) {
     if (extra > 0) pills.push(JSON.stringify('+' + extra + ' more'));
     lines.push('      {');
     lines.push('        name: ' + JSON.stringify(inv.name) + ',');
-    lines.push('        pageUrl: ' + JSON.stringify('/' + inv.slug + '/') + ',');
+    lines.push('        pageUrl: ' + JSON.stringify('/' + inv.slug) + ',');
     lines.push('        handle: ' + JSON.stringify(inv.handle || '') + ',');
     lines.push('        category: ' + JSON.stringify(inv.category || '') + ',');
     lines.push('        categoryClass: ' + JSON.stringify(inv.slug) + ',');
@@ -524,72 +522,6 @@ function buildColorsBlock(investors) {
   return lines.join('\n');
 }
 
-// Server-rendered investor directory injected into dist/insights/index.html.
-// The JS-rendered card grid above it is client-side only, so the page shipped
-// ~150 words of chrome and Google filed it under "Crawled — currently not
-// indexed". This block puts the tracked portfolios (name, mandate, bio, top
-// holdings, filing date, link) in the HTML so the page has real content.
-function buildStaticInvestorSection(investors) {
-  const cards = investors.map(inv => {
-    const top = (inv.holdings || []).slice(0, 5).map(h =>
-      '          <li><a href="/stocks/' + esc(String(h.ticker).toUpperCase()) + '/">' + esc(h.ticker) + '</a>' +
-      '<span class="inv-static-co">' + esc(h.company || '') + '</span>' +
-      '<span class="inv-static-wt">' + fmtNum(h.weight) + '%</span></li>'
-    ).join('\n');
-    const url = '/' + inv.slug + '/';
-    return [
-      '      <article class="inv-static-card">',
-      '        <h3><a href="' + url + '">' + esc(inv.name) + '</a></h3>',
-      '        <p class="inv-static-meta">' + esc(inv.title || inv.category || '') + '</p>',
-      '        <p class="inv-static-bio">' + esc(inv.bio || inv.description || '') + '</p>',
-      '        <p class="inv-static-label">Largest disclosed positions</p>',
-      '        <ul class="inv-static-list">',
-      top,
-      '        </ul>',
-      '        <p class="inv-static-foot">Holdings as of ' + esc(inv.lastUpdate || 'latest filing') +
-        ' &middot; <a href="' + url + '">Full portfolio and performance &rarr;</a></p>',
-      '      </article>',
-    ].join('\n');
-  }).join('\n');
-
-  return [
-    '<style>',
-    '    /* Server-rendered investor directory */',
-    '    .inv-static{max-width:1160px;margin:56px auto 0;padding:0 24px 8px}',
-    '    .inv-static h2{font-size:22px;font-weight:800;letter-spacing:-0.2px;margin:0 0 12px}',
-    '    .inv-static > p{font-size:15px;line-height:1.7;color:var(--text-secondary);max-width:840px;margin:0 0 14px}',
-    '    .inv-static-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin:22px 0 8px}',
-    '    .inv-static-card{border:1px solid var(--border);border-radius:12px;background:var(--bg-card);padding:20px 22px}',
-    '    .inv-static-card h3{margin:0 0 4px;font-size:17px;font-weight:700}',
-    '    .inv-static-card h3 a{color:var(--text-primary);text-decoration:none}',
-    '    .inv-static-card h3 a:hover{color:var(--blue)}',
-    '    .inv-static-meta{margin:0 0 10px;font-size:12px;letter-spacing:0.8px;text-transform:uppercase;color:var(--text-primary);font-weight:700}',
-    '    .inv-static-bio{margin:0 0 12px;font-size:14px;line-height:1.65;color:var(--text-secondary)}',
-    '    .inv-static-label{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:0.6px;text-transform:uppercase;color:var(--text-secondary)}',
-    '    .inv-static-list{list-style:none;margin:0 0 12px;padding:0}',
-    '    .inv-static-list li{display:flex;align-items:baseline;gap:8px;font-size:13px;padding:4px 0;border-bottom:1px solid var(--border)}',
-    '    .inv-static-list li:last-child{border-bottom:none}',
-    '    .inv-static-list a{font-family:\'JetBrains Mono\',monospace;font-weight:700;color:var(--blue);text-decoration:none}',
-    '    .inv-static-list a:hover{text-decoration:underline}',
-    '    .inv-static-co{flex:1;color:var(--text-secondary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
-    '    .inv-static-wt{font-family:\'JetBrains Mono\',monospace;color:var(--text-primary)}',
-    '    .inv-static-foot{margin:0;font-size:12px;line-height:1.6;color:var(--text-secondary)}',
-    '    .inv-static-foot a{color:var(--blue);text-decoration:none}',
-    '    .inv-static-foot a:hover{text-decoration:underline}',
-    '    @media (max-width:700px){.inv-static{margin-top:40px;padding:0 16px 8px}.inv-static-grid{grid-template-columns:1fr}}',
-    '</style>',
-    '<section class="inv-static" aria-labelledby="invStaticHeading">',
-    '    <h2 id="invStaticHeading">The portfolios The Signal tracks</h2>',
-    '    <p>Six portfolios, tracked from the documents that actually disclose them. For funds and holding companies that means the quarterly 13F filing, which lists long positions and their weights as of the quarter end; for congressional accounts it means periodic transaction reports filed under disclosure rules; for concentrated activist stakes it means 13D and 13G filings. Every page below ties each position back to that source, and each one carries its own as-of date so you can tell how stale it is.</p>',
-    '    <p>Use them as a window into how very different investors think about the same market: a value compounder holding consumer brands and banks, an index-heavy congressional book, a growth manager concentrated in speculative technology, a concentrated activist, a corporate insider account, and a single-stock retail-famous stake. Weights are reported, not guessed &mdash; a 13F is a snapshot taken up to 45 days before it is published, so it will not show a position opened last week.</p>',
-    '    <div class="inv-static-grid">',
-    cards,
-    '    </div>',
-    '    <p>Returns shown on each investor page compare the disclosed book against the S&amp;P 500 over the same window; multi-year figures are third-party estimates and are labelled as such. Nothing here is investment advice, and a filing tells you what someone owned, not why.</p>',
-    '</section>',
-  ].join('\n');
-}
-
 function syncInsights(insightsHtml, investors) {
   // 1) Regenerate `const investors = [...]`
   const ARRAY_RE = /const investors = (\[[\s\S]*?\]);/;
@@ -617,24 +549,6 @@ function syncInsights(insightsHtml, investors) {
       insightsHtml = insightsHtml.replace(/\n\s*<\/style>/, '\n' + colorsBlock + '\n  </style>');
     } else {
       insightsHtml = insightsHtml.replace('</head>', colorsBlock + '\n</head>');
-    }
-  }
-
-  // 3) Server-rendered investor directory (durable: regenerated every build from
-  //    data/traders.json, so holdings/weights stay in sync with the trader pages)
-  const S_START = '<!-- INSIGHTS-STATIC-START -->';
-  const S_END = '<!-- INSIGHTS-STATIC-END -->';
-  const staticBlock = S_START + '\n' + buildStaticInvestorSection(investors) + '\n' + S_END;
-  if (insightsHtml.indexOf(S_START) !== -1 && insightsHtml.indexOf(S_END) !== -1) {
-    const a = insightsHtml.indexOf(S_START);
-    const b = insightsHtml.indexOf(S_END) + S_END.length;
-    insightsHtml = insightsHtml.slice(0, a) + staticBlock + insightsHtml.slice(b);
-  } else {
-    const anchor = '<div class="traders-grid" id="tradersGrid"></div>';
-    if (insightsHtml.indexOf(anchor) !== -1) {
-      insightsHtml = insightsHtml.replace(anchor, anchor + '\n\n      ' + staticBlock);
-    } else {
-      console.warn('  ⚠️  build-traders: no #tradersGrid anchor in dist/insights/index.html — static directory NOT injected');
     }
   }
   return insightsHtml;

@@ -25,12 +25,6 @@ const EXPLAINERS_TEMPLATE = path.join(ROOT, 'articles', 'explainers-template.htm
 const POSTS_DIR = path.join(ROOT, 'articles', 'posts');
 const BUILD_TS = Date.now(); // cache-busting timestamp for images
 
-// ONE price feed: data/prices.json (fetch-prices.js → api/prices.mjs + every widget).
-const priceFmt = require('./scripts/market-time.js');
-const priceRender = require('./scripts/price-render.js');
-const priceSnapshot = priceFmt.loadPrices();
-const priceAsOf = priceFmt.priceAsOf(priceSnapshot);
-
 const SECTORS = {
   ai: 'AI', cyber: 'Cyber', defense: 'Defense',
   space: 'Space', 'mega-cap': 'Mega-Cap', quantum: 'Quantum',
@@ -91,7 +85,52 @@ function injectRocketNav(html) {
   return html;
 }
 
-const { buildMonthlyPicks } = require('./scripts/monthly-picks.js');
+// ─── Monthly Stock Picks Builder ───
+const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+function buildMonthlyPicks() {
+  const picksDir = path.join(ROOT, 'articles', 'monthly-picks');
+  if (!fs.existsSync(picksDir)) return '';
+
+  const files = fs.readdirSync(picksDir)
+    .filter(f => f.endsWith('.json'))
+    .sort()
+    .reverse();
+
+  if (files.length === 0) return '';
+
+  const latest = JSON.parse(fs.readFileSync(path.join(picksDir, files[0]), 'utf8'));
+
+  if (!latest.youtubeEmbed) return '';
+
+  const monthDisplay = MONTHS_SHORT[latest.month - 1] + ' ' + latest.year;
+
+  return `
+    <section class="monthly-picks-section">
+      <div class="monthly-picks-bg"></div>
+      <div class="monthly-picks-inner">
+        <div class="monthly-picks-header">
+          <div class="monthly-picks-badge">
+            <span class="monthly-picks-badge-dot"></span>
+            Monthly Picks
+          </div>
+          <h2 class="monthly-picks-title">Our <span class="monthly-picks-gradient">Top Picks</span> for <span class="monthly-picks-month">${monthDisplay}</span></h2>
+          <p class="monthly-picks-desc">${escapeHtml(latest.description || 'This month we\'re bullish on AI infrastructure, defense contracts, and space expansion. Here are our 6 top stock picks for July 2025.')}</p>
+        </div>
+        <div class="monthly-picks-video-full">
+          <div class="monthly-picks-video-wrapper">
+            <iframe src="${latest.youtubeEmbed}" title="${escapeAttr(latest.youtubeTitle || latest.title)}"
+              frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="monthly-picks-video-caption">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Watch the full breakdown
+          </div>
+        </div>
+      </div>
+    </section>`;
+}
 
 // ─── 1. Copy frozen assets ───
 console.log('📦 Copying frozen assets from _backup_dist/...');
@@ -165,7 +204,7 @@ if (fs.existsSync(landingSrc)) {
 // ─── 1.5.5555. Copy canonical JS (public source of truth → dist) ───
 // public/js is authoritative for these files; _backup_dist/js holds older copies and
 // dist/js is only populated from it, so anything not listed here never reaches the site.
-for (const jsFile of ['nav.js', 'hero-video.js', 'prices.js', 'newsletter.js']) {
+for (const jsFile of ['nav.js', 'hero-video.js']) {
   const jsSrc = path.join(ROOT, 'public', 'js', jsFile);
   const jsDst = path.join(DST, 'js', jsFile);
   if (fs.existsSync(jsSrc)) {
@@ -173,12 +212,6 @@ for (const jsFile of ['nav.js', 'hero-video.js', 'prices.js', 'newsletter.js']) 
     console.log(`  ✅ public/js/${jsFile} → dist/js/${jsFile}`);
   }
 }
-
-// ─── 1.5.5556. robots.txt + favicon ───
-// Single source = _backup_dist/robots.txt; the helper also re-syncs the dormant
-// public/ mirror, aborts if the Disallow/Sitemap lines are missing, and ships
-// public/favicon.ico to dist/ (pages link it, nothing ever deployed it).
-require('./scripts/sync-robots-and-favicon.js');
 
 // ─── 1.5.6. TTS audio ───
 // Audio is pre-generated into R2 (bucket the-signal-audio, key v2/<slug>.mp3) and
@@ -436,10 +469,6 @@ if (!template) {
         }
       }
 
-      // Price stat cells + mid-article newsletter signup (scripts/price-render.js)
-      bodyHtml = priceRender.normalizeStatCells(bodyHtml, priceSnapshot);
-      bodyHtml = priceRender.injectArticleNewsletter(bodyHtml);
-
       const isPremium = article.premium === true ? 'true' : 'false';
 
       let html = template
@@ -577,8 +606,9 @@ if (!explainersTemplate) {
   console.log(`  📗 /explainers/ — ${explainers.length} explainers`);
 }
 
-// ─── 8.5. Inject Trending Stocks + homepage ticker tape from the price snapshot ───
-const prices = priceSnapshot;
+// ─── 8.5. Inject Trending Stocks list from live prices ───
+const pricesPath2 = path.join(ROOT, 'data', 'prices.json');
+const prices = fs.existsSync(pricesPath2) ? JSON.parse(fs.readFileSync(pricesPath2, 'utf8')) : {};
 const trendingTickers = ['NVDA', 'AVGO', 'TSLA', 'MSFT', 'AMZN', 'PLTR', 'META'];
 let trendingHtml = '';
 for (const sym of trendingTickers) {
@@ -601,17 +631,13 @@ for (const sym of trendingTickers) {
 }
 indexHtml = indexHtml.replace('TRENDING_STOCKS_PLACEHOLDER', trendingHtml);
 
-// ─── 8.5b. Homepage ticker tape + visible 'Prices as of ...' labels ───
-indexHtml = priceRender.injectHomepagePrices(indexHtml, prices, priceAsOf);
-
 // ─── 8.6. Inject Signal Highlights cards from live data ───
 const highlightsPath = path.join(ROOT, 'data', 'signal-highlights.json');
 if (fs.existsSync(highlightsPath)) {
   const highlights = JSON.parse(fs.readFileSync(highlightsPath, 'utf8'));
   let cardsHtml = '';
   for (const h of highlights) {
-    // Price/change from the shared snapshot (helpers in scripts/price-render.js).
-    const { curPrice, curChange, dir, upsideStr } = priceRender.highlightView(h, prices);
+    const dir = h.changeDirection || (h.changePercent >= 0 ? 'up' : 'down');
     const buys = h.analyst.buys || 0;
     const holds = h.analyst.holds || 0;
     const sells = h.analyst.sells || 0;
@@ -625,8 +651,8 @@ if (fs.existsSync(highlightsPath)) {
       `<div class="detail-ticker">${h.ticker}</div>` +
       `<div class="detail-name">${h.name}</div></div>` +
       `<div class="detail-header-right">` +
-      `<div class="detail-price" data-price="${h.ticker}">$${curPrice.toFixed(2)}</div>` +
-      `<div class="detail-change ${dir}" data-change="${h.ticker}">${curChange >= 0 ? '+' : ''}${curChange.toFixed(2)}%</div>` +
+      `<div class="detail-price">$${h.currentPrice}</div>` +
+      `<div class="detail-change ${dir}">${h.changePercent >= 0 ? '+' : ''}${h.changePercent}%</div>` +
       `</div></div>` +
       // Fair Value
       `<div class="detail-card-section"><div class="detail-section-title">Fair Value</div>` +
@@ -634,8 +660,8 @@ if (fs.existsSync(highlightsPath)) {
       `<span class="detail-fv-badge">${h.fairValue.status}</span></div>` +
       `<div class="detail-fv-rows">` +
       `<div class="detail-fv-row"><span class="detail-fv-label">Fair Value</span><span class="detail-fv-val">$${h.fairValue.price}</span></div>` +
-      `<div class="detail-fv-row"><span class="detail-fv-label">Current Price</span><span class="detail-fv-val">$${curPrice.toFixed(2)}</span></div>` +
-      `<div class="detail-fv-row"><span class="detail-fv-label">Upside</span><span class="detail-fv-val detail-fv-upside">${upsideStr}</span></div>` +
+      `<div class="detail-fv-row"><span class="detail-fv-label">Current Price</span><span class="detail-fv-val">$${h.currentPrice}</span></div>` +
+      `<div class="detail-fv-row"><span class="detail-fv-label">Upside</span><span class="detail-fv-val detail-fv-upside">${h.fairValue.upside}</span></div>` +
       `</div></div></div>` +
       // Earnings
       `<div class="detail-card-section"><div class="detail-section-title">Earnings</div>` +
@@ -660,7 +686,7 @@ if (fs.existsSync(highlightsPath)) {
   indexHtml = indexHtml.replace('SIGNAL_HIGHLIGHTS_PLACEHOLDER', cardsHtml);
 
   // ─── 8.7. Inject Monthly Stock Picks ───
-  const monthlyPicksHtml = buildMonthlyPicks(ROOT);
+  const monthlyPicksHtml = buildMonthlyPicks();
   if (monthlyPicksHtml) {
     indexHtml = indexHtml.replace('<!-- MONTHLY_PICKS -->', monthlyPicksHtml);
     console.log('  ✅ Monthly Stock Picks section injected');
@@ -934,10 +960,7 @@ const distDataDir = path.join(DST, 'data');
 if (fs.existsSync(dataDir)) {
   fs.cpSync(dataDir, distDataDir, {
     recursive: true,
-    // Never ship private operational data to the public site: subscriber emails live in
-    // data/newsletter-subscribers.json and are only read/written by api/newsletter.mjs.
-    filter: (src) => !/\.bak(-|$)/i.test(path.basename(src)) &&
-      path.basename(src) !== 'newsletter-subscribers.json',
+    filter: (src) => !/\.bak(-|$)/i.test(path.basename(src)),
   });
   const dataCount = countFiles(distDataDir);
   console.log(`  ✅ ${dataCount} data files → dist/data/`);
@@ -961,24 +984,8 @@ if (fs.existsSync(svsSrc)) {
   // Rewrite image paths in SVS page too (copied after main rewriter)
   let svsContent = fs.readFileSync(svsDst, 'utf8');
   svsContent = svsContent.replace(/"\/img\//g, '"' + R2_IMG_BASE + '/img/');
-
-  // Pre-render portfolio data + inline JSON (scripts/price-render.js) so the page can
-  // never sit on "Loading portfolio data..." if JS or the fetch fails.
-  try {
-    svsContent = priceRender.prerenderSvs(svsContent, ROOT);
-  } catch (e) {
-    console.log(`  ⚠️  SVS pre-render skipped: ${e.message}`);
-  }
-
   fs.writeFileSync(svsDst, svsContent);
   console.log(`  ✅ Signal vs. Street page synced from project root`);
-}
-
-// ─── Standalone /scorecard/ page (built from the homepage Scorecard section) ───
-try {
-  require('./scripts/build-scorecard-page.js');
-} catch (e) {
-  console.error('  ⚠️  /scorecard/ page build failed:', e.message);
 }
 
 // ─── Pricing page ───

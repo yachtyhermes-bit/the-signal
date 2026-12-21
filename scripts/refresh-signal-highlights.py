@@ -63,26 +63,9 @@ def fetch_one(ticker):
     except Exception as e:
         print(f'  ⚠️  yfinance failed for {ticker}: {e}', file=sys.stderr)
 
-    # Price + change come from the ONE shared snapshot (data/prices.json) so the Signal
-    # Highlights cards show the same number as the ticker tape, Trending and /stocks/<T>/.
-    # yfinance is only a fallback for tickers missing from the snapshot.
     price = info.get('currentPrice') or info.get('regularMarketPrice')
     prev_close = info.get('regularMarketPreviousClose') or info.get('previousClose')
     change_pct = ((price - prev_close) / prev_close * 100) if price and prev_close else 0
-    try:
-        _snap_path = os.path.join(DATA_DIR, 'prices.json')
-        if os.path.exists(_snap_path):
-            with open(_snap_path) as _f:
-                _snap = json.load(_f)
-            _q = _snap.get(ticker) or {}
-            if _q.get('price') is not None:
-                price = _q['price']
-            if _q.get('changePercent') is not None:
-                change_pct = _q['changePercent']
-            elif _q.get('previousClose') and _q.get('price') is not None:
-                change_pct = ((_q['price'] - _q['previousClose']) / _q['previousClose']) * 100
-    except Exception as _e:
-        print(f'  [prices.json] {_e}', file=sys.stderr)
     target = info.get('targetMeanPrice') or info.get('targetMedianPrice')
     revenue = info.get('totalRevenue')
     rev_growth = info.get('revenueGrowth')

@@ -97,7 +97,6 @@ def build_section(rows):
             '<h2 class="scorecard-title">Signal <span>Scorecard</span></h2></div>'
             '<p class="scorecard-subtitle">High-signal intelligence, researched with AI and '
             'reviewed by humans</p>'
-            '<a class="scorecard-view-all" href="/scorecard/">Open the full Scorecard &rarr;</a>'
             f'<div class="scorecard-grid" id="scorecardGrid">{cards}</div>'
             + table(rows) + '</div></section>')
 

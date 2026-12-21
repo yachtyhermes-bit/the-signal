@@ -4,7 +4,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const marketTime = require('./market-time.js');
 
 const ROOT = path.join(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -23,7 +22,6 @@ if (!fs.existsSync(financialsPath)) {
 
 const financials = JSON.parse(fs.readFileSync(financialsPath, 'utf8'));
 const prices = fs.existsSync(pricesPath) ? JSON.parse(fs.readFileSync(pricesPath, 'utf8')) : {};
-const priceAsOfLabel = marketTime.priceAsOf(prices).label;
 const symbols = Object.keys(financials);
 
 console.log(`📊 Building stocks index for ${symbols.length} tickers...`);
@@ -32,7 +30,6 @@ console.log(`📊 Building stocks index for ${symbols.length} tickers...`);
 const stockListData = symbols.map(sym => {
   const fin = financials[sym];
   const name = (fin && fin.company && fin.company.name) || sym;
-  const sector = (fin && fin.company && fin.company.sector) || '';
   const price = prices[sym];
   const isPrivate = (fin && fin.company && fin.company.isPrivate) || (price && price.isPrivate);
 
@@ -51,20 +48,20 @@ const stockListData = symbols.map(sym => {
   const moatBadge = moatRating === 'Wide' ? '🛡️ Strong Edge' : (moatRating === 'Narrow' ? '🛡️ Defensible Edge' : '');
 
   if (isPrivate) {
-    return { sym, name, sector, price: 'Private Company', change: 'No Public Data', changeClass: 'private', isPrivate: true, moatRating, moatClass, moatBadge };
+    return { sym, name, price: 'Private Company', change: 'No Public Data', changeClass: 'private', isPrivate: true, moatRating, moatClass, moatBadge };
   }
 
   const priceVal = price && price.price != null ? price.price : null;
   const changePct = price && price.changePercent != null ? price.changePercent : null;
   if (priceVal == null && changePct == null) {
     // No data available — treat like private/no-data rather than showing broken dashes
-    return { sym, name, sector, price: 'Private Company', change: 'No Public Data', changeClass: 'private', isPrivate: true, moatRating, moatClass, moatBadge };
+    return { sym, name, price: 'Private Company', change: 'No Public Data', changeClass: 'private', isPrivate: true, moatRating, moatClass, moatBadge };
   }
   const priceStr = priceVal != null ? '$' + priceVal.toFixed(2) : '—';
   const changeStr = changePct != null ? (changePct >= 0 ? '+' : '') + changePct.toFixed(2) + '%' : '—';
   const changeClass = changePct != null ? (changePct >= 0 ? 'positive' : 'negative') : '';
 
-  return { sym, name, sector, price: priceStr, change: changeStr, changeClass, isPrivate: false, moatRating, moatClass, moatBadge };
+  return { sym, name, price: priceStr, change: changeStr, changeClass, isPrivate: false, moatRating, moatClass, moatBadge };
 });
 
 // Build stock cards HTML — slim row layout
@@ -81,53 +78,6 @@ const cardsHtml = stockListData.map(s => {
   </a>`;
 }).join('\n');
 
-// Server-rendered coverage table — the crawlable version of the ticker list.
-// The card grid above is also server-rendered, but a card only carries a ticker,
-// a name and a quote; this table adds the company sector and moat rating so the
-// page reads as a real directory of the coverage universe (was ~269 words of
-// chrome, which Google filed under "Crawled — currently not indexed").
-const coverageRows = stockListData.slice().sort((a, b) => a.sym.localeCompare(b.sym)).map(s => {
-  const moatLabel = s.moatRating === 'Wide' ? 'Wide' : (s.moatRating === 'Narrow' ? 'Narrow' : 'None');
-  return `        <tr>
-          <td class="cov-ticker"><a href="/stocks/${esc(s.sym.toUpperCase())}/">$${esc(s.sym)}</a></td>
-          <td class="cov-name">${esc(s.name)}</td>
-          <td class="cov-sector">${esc(s.sector || '—')}</td>
-          <td class="cov-price" data-price="${esc(s.sym)}">${esc(s.price)}</td>
-          <td class="cov-change ${s.changeClass}" data-change="${esc(s.sym)}">${esc(s.change)}</td>
-          <td class="cov-moat ${s.moatClass}">${esc(moatLabel)}</td>
-        </tr>`;
-}).join('\n');
-
-const coverageTableHtml = `    <section class="stocks-coverage" aria-labelledby="coverageHeading">
-      <h2 class="stocks-section-heading" id="coverageHeading">The Signal coverage universe</h2>
-      <p class="stocks-section-lede">Every company with a dedicated Signal stock page, ordered by ticker, with the last quoted price, the day's move and our Morningstar-style moat rating. Prices as of <span data-price-asof data-price-asof-prefix="">${esc(priceAsOfLabel || 'last close')}</span>.</p>
-      <div class="cov-table-wrap">
-        <table class="cov-table">
-          <thead>
-            <tr>
-              <th scope="col">Ticker</th>
-              <th scope="col">Company</th>
-              <th scope="col">Sector</th>
-              <th scope="col">Price</th>
-              <th scope="col">Day</th>
-              <th scope="col">Moat</th>
-            </tr>
-          </thead>
-          <tbody>
-${coverageRows}
-          </tbody>
-        </table>
-      </div>
-      <p class="stocks-coverage-note">Moat ratings follow a Morningstar-style scale: <strong>Wide</strong> means the advantage should persist for two decades, <strong>Narrow</strong> for roughly ten years, and <strong>None</strong> means no durable edge today. Quotes refresh during US market hours and settle to the previous close outside them.</p>
-    </section>`;
-
-const aboutHtml = `    <section class="stocks-about" aria-labelledby="aboutHeading">
-      <h2 class="stocks-section-heading" id="aboutHeading">How to use these pages</h2>
-      <p>Each ticker above links to a full company page: the business in plain English, what it sells and to whom, the thesis behind our coverage, revenue and earnings history, valuation context, and the moat work behind the rating. The pages are written for readers who want to understand a business rather than watch a ticker tape, and they are updated when the story changes — after an earnings call, a contract award, a guidance revision or a change in the competitive picture.</p>
-      <p>Where the numbers matter, we show them in context: growth against the prior year, margins against the company's own history, and the assumptions behind each rating. We avoid price targets. The Signal publishes analysis of companies and markets; it does not recommend buying or selling any security, and nothing here is personalised investment advice. Do your own work, size positions for your own risk tolerance, and treat every figure on the site as a starting point for your own research.</p>
-      <p>Newer to the coverage list? Start with the sector pages — <a href="/sector/ai/">AI</a>, <a href="/sector/cyber/">cyber</a>, <a href="/sector/defense/">defense</a>, <a href="/sector/space/">space</a> and <a href="/sector/mega-cap/">mega-cap</a> — which group the same companies by theme, or open the <a href="/scorecard/">Signal Scorecard</a> to see how our published calls have aged. Reader questions and corrections go to the newsroom; every correction we make is logged on the <a href="/corrections/">corrections page</a>.</p>
-    </section>`;
-
 // Build search data as JSON for client-side filtering
 const stockListJson = JSON.stringify(stockListData);
 
@@ -141,7 +91,6 @@ const html = `<!DOCTYPE html>
   <link rel="stylesheet" href="/css/stock-card.css">
   <link rel="stylesheet" href="/css/nav.css">
   <link rel="canonical" href="https://readthesignal.net/stocks/">
-  <meta name="robots" content="max-image-preview:large">
   <script src="/js/nav.js" defer></script>
 </head>
 <body class="stock-page">
@@ -224,7 +173,7 @@ const html = `<!DOCTYPE html>
       <div class="stocks-index-hero-inner">
         <h1 class="stocks-index-title">Stocks</h1>
         <p class="stocks-index-subtitle">Tracked companies on The Signal — real-time prices, moat ratings, and deep analysis.</p>
-        <p class="stocks-last-updated">Prices as of <span id="lastUpdatedTime" data-price-asof data-price-asof-prefix="">${esc(priceAsOfLabel || 'last close')}</span></p>
+        <p class="stocks-last-updated">Prices updated: <span id="lastUpdatedTime"></span></p>
       </div>
     </section>
 
@@ -241,10 +190,6 @@ const html = `<!DOCTYPE html>
     <div class="stocks-grid" id="stocksGrid">
       ${cardsHtml}
     </div>
-
-${coverageTableHtml}
-
-${aboutHtml}
   </main>
 
   <script>
@@ -256,6 +201,15 @@ ${aboutHtml}
         document.documentElement.classList.add('light');
         var icon = document.querySelector('.theme-icon');
         if (icon) icon.textContent = '🌙';
+      }
+    })();
+
+    // Last updated timestamp
+    (function() {
+      var el = document.getElementById('lastUpdatedTime');
+      if (el) {
+        var now = new Date();
+        el.textContent = now.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
       }
     })();
 
@@ -346,23 +300,15 @@ ${aboutHtml}
           el.className = el.className.replace(/positive|negative/g,'').trim() + ' ' + (p.changePercent >= 0 ? 'positive' : 'negative');
         }
       });
-      // Quote timestamp comes from the snapshot (d.lastUpdated = exchange quote time),
-      // never from the browser clock.
-      if (window.__priceSnapshotAsOf) {
-        var el = document.getElementById('lastUpdatedTime');
-        if (el) el.textContent = window.__priceSnapshotAsOf;
+      // Update "Last updated" timestamp
+      var el = document.getElementById('lastUpdatedTime');
+      if (el) {
+        var now = new Date();
+        el.textContent = now.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
       }
     }
     function fetchPrices() {
-      fetch('/api/prices/', { cache: 'no-store' }).then(function(r){return r.json()}).then(function(d){
-        if (d.lastUpdated) {
-          var t = new Date(d.lastUpdated);
-          if (!isNaN(t)) {
-            window.__priceSnapshotAsOf = t.toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET';
-          }
-        }
-        updatePrices(d.prices||d);
-      }).catch(function(){});
+      fetch('/api/prices/').then(function(r){return r.json()}).then(function(d){updatePrices(d.prices||d)}).catch(function(){});
     }
     fetchPrices();
     setInterval(fetchPrices, INTERVAL);
@@ -372,33 +318,6 @@ ${aboutHtml}
   <!-- ── FOOTER ── -->
   <style>
     .stocks-last-updated{font-size:13px;color:var(--text-muted);margin-top:8px;letter-spacing:0.3px}
-    /* Crawlable coverage table + methodology copy */
-    .stocks-coverage,.stocks-about{max-width:1100px;margin:56px auto 0;padding:0 24px}
-    .stocks-section-heading{font-size:22px;font-weight:800;letter-spacing:-0.2px;color:var(--text-primary);margin:0 0 10px}
-    .stocks-section-lede{font-size:15px;line-height:1.65;color:var(--text-secondary);margin:0 0 20px;max-width:820px}
-    .cov-table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:var(--bg-card)}
-    .cov-table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
-    .cov-table th{text-align:left;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--text-secondary);font-weight:700;padding:12px 16px;border-bottom:1px solid var(--border);white-space:nowrap}
-    .cov-table td{padding:12px 16px;border-bottom:1px solid var(--border);color:var(--text-secondary);vertical-align:middle}
-    .cov-table tbody tr:last-child td{border-bottom:none}
-    .cov-table tbody tr:hover{background:var(--bg-elevated)}
-    .cov-ticker a{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--accent-light,var(--blue));text-decoration:none}
-    .cov-ticker a:hover{text-decoration:underline}
-    .cov-name{color:var(--text-primary)}
-    .cov-price,.cov-change{font-family:'JetBrains Mono',monospace;white-space:nowrap}
-    .cov-change.positive{color:var(--green)}
-    .cov-change.negative{color:var(--red)}
-    .cov-change.private{color:var(--text-muted);font-style:italic;font-family:inherit}
-    .cov-moat{font-size:12px;font-weight:700;letter-spacing:0.5px}
-    .cov-moat.wide{color:var(--green)}
-    .cov-moat.narrow{color:var(--blue)}
-    .cov-moat.none{color:var(--text-secondary);font-weight:500}
-    .stocks-coverage-note{font-size:13px;line-height:1.6;color:var(--text-secondary);margin:14px 0 0;max-width:820px}
-    .stocks-about{margin-bottom:8px}
-    .stocks-about p{font-size:15px;line-height:1.75;color:var(--text-secondary);margin:0 0 14px;max-width:820px}
-    .stocks-about a{color:var(--accent-light,var(--blue));text-decoration:none}
-    .stocks-about a:hover{text-decoration:underline}
-    @media (max-width:720px){.stocks-coverage,.stocks-about{margin-top:40px;padding:0 16px}.cov-table th,.cov-table td{padding:10px 12px}}
     .stocks-card-change.private{color:var(--text-muted);font-style:italic;font-size:12px}
     .stocks-card-price{white-space:nowrap}
     .stock-footer{border-top:1px solid var(--border);padding:48px 24px 32px;margin-top:48px}

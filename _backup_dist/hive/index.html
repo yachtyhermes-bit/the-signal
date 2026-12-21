@@ -10,7 +10,7 @@
   <meta name="robots" content="max-image-preview:large">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Oxanium:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/main.css?v=34">
+  <link rel="stylesheet" href="/css/main.css?v=32">
   <link rel="stylesheet" href="/css/pulse-badge.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-98KDVDFBCW"></script>
@@ -226,67 +226,6 @@
   </div>
 
     <main class="main"><div class="hive-app"><div class="hive-header-area"><div><h1 class="hive-header-title"><span class="hive-header-icon">🐝</span> The Hive</h1><div class="hive-header-sub">Simulated trading &amp; portfolio leaderboard for The Signal community</div></div></div><div class="hive-auth-bar" id="hiveAuthSection"><div id="authOptions"><button class="hive-cta-btn" onclick="showHiveJoinModal('login')" style="font-size:12px;padding:6px 14px">Sign In</button><button class="hive-cta-btn hive-cta-sm" onclick="showHiveJoinModal('register')" style="font-size:12px;padding:6px 14px;background:transparent;border:1px solid var(--border);color:var(--text-secondary)">Register</button></div><div id="authUserInfo" style="display:none;align-items:center;gap:8px"><span id="authName" class="hive-auth-name"></span><button class="hive-cta-btn" onclick="hiveLogout()" style="font-size:11px;padding:4px 12px;background:transparent;border:1px solid var(--border);color:var(--text-muted)">Sign Out</button></div></div><div class="hive-tabs" id="hiveTabs"><button class="hive-tab hive-tab-active" data-tab="portfolio">Portfolio</button><button class="hive-tab" data-tab="leaderboard">Leaderboard</button><button class="hive-tab" data-tab="signalmaster">Signal Master</button><button class="hive-tab" data-tab="stocks">Stocks</button><button class="hive-tab" data-tab="rules">Rules</button></div><div id="hiveTabPortfolio" class="hive-tab-content hive-tab-active"><div id="hivePortfolioContent"><div class="hive-loading"><div class="hive-spinner"></div><span>Loading portfolio...</span></div></div></div><div id="hiveTabLeaderboard" class="hive-tab-content"><div class="hive-lb-periods"><button class="hive-lb-period-btn" data-period="weekly">Weekly</button><button class="hive-lb-period-btn hive-lb-period-active" data-period="monthly">30 Day</button><button class="hive-lb-period-btn" data-period="alltime">All-Time</button></div><div id="hiveLeaderboardContent"><div class="hive-loading"><div class="hive-spinner"></div><span>Loading leaderboard...</span></div></div></div><div id="hiveTabSignalmaster" class="hive-tab-content"><div id="hiveSignalMasterContent"><div class="hive-loading"><div class="hive-spinner"></div><span>Loading Signal Master...</span></div></div></div><div id="hiveTabStocks" class="hive-tab-content"><div id="hiveStocksContent"><div class="hive-loading"><div class="hive-spinner"></div><span>Loading stocks...</span></div></div></div><div id="hiveTabRules" class="hive-tab-content"><div id="hiveRulesContent"></div></div></div>  </main>
-
-  <!-- ── Static explainer (server-rendered so the page has real, crawlable content
-       instead of only the JS-rendered app shell) ── -->
-  <style>
-    .hive-about{max-width:980px;margin:0 auto;padding:56px 24px 16px;color:#c9d4e8}
-    .hive-about h2{font-family:'Inter',sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.2px;color:#e8e8f0;margin:0 0 14px}
-    .hive-about h3{font-family:'Inter',sans-serif;font-size:16px;font-weight:600;color:#e8e8f0;margin:30px 0 10px;letter-spacing:0.1px}
-    .hive-about p{font-size:15px;line-height:1.75;margin:0 0 14px;color:#a9b8d4}
-    .hive-about ul{margin:0 0 14px;padding-left:20px}
-    .hive-about li{font-size:15px;line-height:1.7;color:#a9b8d4;margin-bottom:6px}
-    .hive-about strong{color:#e8e8f0;font-weight:600}
-    .hive-about a{color:#60a5fa;text-decoration:none}
-    .hive-about a:hover{text-decoration:underline}
-    .hive-about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:18px 0 6px}
-    .hive-about-card{background:#1a2440;border:1px solid #2c426f;border-radius:12px;padding:18px 20px}
-    .hive-about-card h4{margin:0 0 6px;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:#889abb;font-weight:700}
-    .hive-about-card p{font-size:14px;line-height:1.6;margin:0}
-    .hive-about-note{font-size:13px;line-height:1.65;color:#7f90b0;border-top:1px solid #2c426f;margin-top:28px;padding-top:18px}
-    .hive-about-disclaimer{font-size:13px;line-height:1.65;color:#7f90b0;margin-top:10px}
-    @media (max-width:700px){.hive-about{padding:40px 16px 8px}.hive-about h2{font-size:21px}}
-  </style>
-  <section class="hive-about" aria-labelledby="hiveAboutHeading">
-    <h2 id="hiveAboutHeading">About The Hive: how the simulated trading competition works</h2>
-    <p>The Hive is The Signal&rsquo;s paper-trading competition. It exists for readers who want to do more than read a thesis: you take a position, live with the consequence, and find out whether your read on a business survives contact with the market. There is no deposit, no subscription required and no real money involved. Every account starts with <strong>$100,000 of simulated capital</strong> and trades only the stocks in The Signal&rsquo;s coverage universe.</p>
-    <p>The game is deliberately constrained. A portfolio of one high-conviction name is not a strategy, and a portfolio of thirty names is an index fund with extra steps. The rules force a real decision about sizing: at least three positions, at most fifteen, and no single ticker above 40% of the book.</p>
-
-    <h3>Trading rules</h3>
-    <ul>
-      <li>Every player starts with <strong>$100,000</strong> in simulated cash.</li>
-      <li>Hold between <strong>3 and 15 positions</strong> at any time.</li>
-      <li>A single ticker may not exceed <strong>40% of portfolio value</strong>.</li>
-      <li>Orders simulate at <strong>the 4:00 p.m. ET closing price</strong>; weekend and holiday orders queue for the next session.</li>
-      <li><strong>Cash only</strong> &mdash; no margin, no leverage, no short selling. Long-only, fully funded.</li>
-      <li>Only tickers in the coverage universe can be traded.</li>
-      <li>One account per person. Coordinated trades, price-target collusion and multi-account farming get an account removed from the leaderboard.</li>
-    </ul>
-
-    <h3>The coverage universe</h3>
-    <p>Tradeable names are drawn from the same sectors The Signal covers editorially: <strong>AI</strong> (semiconductors, networking, memory, power and data-centre infrastructure), <strong>cybersecurity</strong>, <strong>defense</strong>, <strong>space</strong>, <strong>mega-caps</strong> and <strong>quantum computing</strong>. That is more than 70 tickers across six sectors, from NVDA, AMD and AVGO on the AI side through PANW and CRWD in cyber, RTX, LMT, KTOS and AVAV in defense, RKLB and ASTS in space, the mega-cap platforms, and the pure-play quantum names. A subset of those companies also have full Signal stock pages &mdash; browse the <a href="/stocks/">coverage directory</a> for the ones with published moat and financial work.</p>
-
-    <div class="hive-about-grid">
-      <div class="hive-about-card">
-        <h4>Leaderboard scoring</h4>
-        <p>Players are ranked by total return percentage on portfolio value against the $100,000 starting balance. Three windows run in parallel: Weekly, 30-Day and All-Time. You need at least three active positions to appear.</p>
-      </div>
-      <div class="hive-about-card">
-        <h4>Signal Master</h4>
-        <p>The best 10% of traders by portfolio return are aggregated into a Signal Master portfolio, which shows where the strongest performers in the community are concentrated. It is a reference point, not a recommendation.</p>
-      </div>
-      <div class="hive-about-card">
-        <h4>The Boardroom</h4>
-        <p>The <a href="/hive/boardroom/">Hive Boardroom</a> is the live competition room: leaderboard, community theses and the running head-to-head against the market.</p>
-      </div>
-    </div>
-
-    <h3>What the Hive is not</h3>
-    <p>The Hive is a simulation for education and entertainment. Portfolio values are fictional, fills are modelled on closing prices rather than a real order book, and the competition may be reset periodically for fairness. Nothing in the Hive is investment advice, a recommendation, or a track record &mdash; past performance in a paper portfolio says nothing about future returns in a real account. If you want the research behind the names, start with <a href="/stocks/">the stock pages</a>, the <a href="/scorecard/">Signal Scorecard</a>, and the <a href="/signal-vs-the-street/">Signal vs. the Street</a> tracker.</p>
-    <p class="hive-about-note">Ready to play? Sign in on this page to open your portfolio, or read the <a href="/hive/boardroom/">Boardroom leaderboard</a> first. New members get the full $100,000 on registration &mdash; no card, no deposit.</p>
-    <p class="hive-about-disclaimer">Disclaimer: The Hive is a simulated trading game. All portfolio values are fictional. Past performance does not guarantee future results. No real investments are made.</p>
-  </section>
-
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand"><img src="/img/logo-hex.jpg" alt="The Signal" class="footer-logo"> THE <strong>SIGNAL</strong></div>
