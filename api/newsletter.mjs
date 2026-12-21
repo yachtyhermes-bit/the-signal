@@ -53,6 +53,27 @@ function normalizeStore(raw) {
 }
 
 async function readRemote() {
+  // Authenticated Contents API first: it is the same snapshot the sha we write against
+  // comes from (raw.githubusercontent is CDN-cached for a minute and reading it right
+  // after a write can resurrect the previous list and drop the newest subscriber).
+  if (GITHUB_TOKEN) {
+    try {
+      const res = await fetch(`${API_URL}?ref=${GITHUB_BRANCH}&t=${Date.now()}`, {
+        headers: {
+          'Authorization': `token ${GITHUB_TOKEN}`,
+          'Accept': 'application/vnd.github+json',
+          'Cache-Control': 'no-cache',
+        },
+        signal: AbortSignal.timeout(8000),
+      });
+      if (res.ok) {
+        const j = await res.json();
+        if (j && j.content) return normalizeStore(JSON.parse(Buffer.from(j.content, 'base64').toString('utf8')));
+      } else if (res.status === 404) {
+        return { subscribers: [], updatedAt: null, count: 0 };
+      }
+    } catch { /* fall through to raw */ }
+  }
   try {
     const res = await fetch(`${RAW_URL}?t=${Date.now()}`, {
       signal: AbortSignal.timeout(8000),
@@ -114,7 +135,11 @@ async function writeRemote(store) {
         } catch { /* non-fatal */ }
         return { ok: true };
       }
-      // 409 = SHA moved (someone else wrote between our read and write) — re-read and retry.
+      // 409/422 = SHA moved (someone else wrote between our read and write) —
+      // report a conflict so the caller re-reads and re-applies the append.
+      if (putResp.status === 409 || putResp.status === 422) {
+        return { ok: false, conflict: true };
+      }
       if (putResp.status !== 409 && putResp.status !== 422) {
         const t = await putResp.text();
         console.error(`newsletter: GitHub PUT failed (${putResp.status}): ${t.slice(0, 200)}`);
@@ -185,21 +210,25 @@ export default async function handler(req, res) {
     if (!EMAIL_RE.test(email)) return res.status(400).json({ ok: false, error: 'Enter a valid email address.' });
 
     const result = await serialize(async () => {
-      const store = await readRemote();
-      if (store.subscribers.some((s) => s.email === email)) {
-        return { ok: true, alreadySubscribed: true, count: store.count };
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const store = await readRemote();
+        if (store.subscribers.some((s) => s.email === email)) {
+          return { ok: true, alreadySubscribed: true, count: store.count };
+        }
+        store.subscribers.push({
+          email,
+          subscribedAt: new Date().toISOString(),
+          source,
+          tier: 'free',
+          status: 'active',
+          unsubToken: crypto.createHash('sha256').update(email + 'the-signal-newsletter').digest('hex').slice(0, 16),
+        });
+        const saved = await writeRemote(store);
+        if (saved.ok) return { ok: true, alreadySubscribed: false, count: store.subscribers.length };
+        if (!saved.conflict) return { ok: false, error: saved.error };
+        // conflict: another writer moved the file — loop re-reads and re-appends
       }
-      store.subscribers.push({
-        email,
-        subscribedAt: new Date().toISOString(),
-        source,
-        tier: 'free',
-        status: 'active',
-        unsubToken: crypto.createHash('sha256').update(email + 'the-signal-newsletter').digest('hex').slice(0, 16),
-      });
-      const saved = await writeRemote(store);
-      if (!saved.ok) return { ok: false, error: saved.error };
-      return { ok: true, alreadySubscribed: false, count: store.subscribers.length };
+      return { ok: false, error: 'Storage write conflicted repeatedly' };
     });
 
     if (!result.ok) {
