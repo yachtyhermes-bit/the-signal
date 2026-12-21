@@ -4,6 +4,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const marketTime = require('./market-time.js');
 
 const ROOT = path.join(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
@@ -22,6 +23,7 @@ if (!fs.existsSync(financialsPath)) {
 
 const financials = JSON.parse(fs.readFileSync(financialsPath, 'utf8'));
 const prices = fs.existsSync(pricesPath) ? JSON.parse(fs.readFileSync(pricesPath, 'utf8')) : {};
+const priceAsOfLabel = marketTime.priceAsOf(prices).label;
 const symbols = Object.keys(financials);
 
 console.log(`📊 Building stocks index for ${symbols.length} tickers...`);
@@ -173,7 +175,7 @@ const html = `<!DOCTYPE html>
       <div class="stocks-index-hero-inner">
         <h1 class="stocks-index-title">Stocks</h1>
         <p class="stocks-index-subtitle">Tracked companies on The Signal — real-time prices, moat ratings, and deep analysis.</p>
-        <p class="stocks-last-updated">Prices updated: <span id="lastUpdatedTime"></span></p>
+        <p class="stocks-last-updated">Prices as of <span id="lastUpdatedTime" data-price-asof data-price-asof-prefix="">${esc(priceAsOfLabel || 'last close')}</span></p>
       </div>
     </section>
 
@@ -201,15 +203,6 @@ const html = `<!DOCTYPE html>
         document.documentElement.classList.add('light');
         var icon = document.querySelector('.theme-icon');
         if (icon) icon.textContent = '🌙';
-      }
-    })();
-
-    // Last updated timestamp
-    (function() {
-      var el = document.getElementById('lastUpdatedTime');
-      if (el) {
-        var now = new Date();
-        el.textContent = now.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
       }
     })();
 
@@ -300,15 +293,23 @@ const html = `<!DOCTYPE html>
           el.className = el.className.replace(/positive|negative/g,'').trim() + ' ' + (p.changePercent >= 0 ? 'positive' : 'negative');
         }
       });
-      // Update "Last updated" timestamp
-      var el = document.getElementById('lastUpdatedTime');
-      if (el) {
-        var now = new Date();
-        el.textContent = now.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+      // Quote timestamp comes from the snapshot (d.lastUpdated = exchange quote time),
+      // never from the browser clock.
+      if (window.__priceSnapshotAsOf) {
+        var el = document.getElementById('lastUpdatedTime');
+        if (el) el.textContent = window.__priceSnapshotAsOf;
       }
     }
     function fetchPrices() {
-      fetch('/api/prices/').then(function(r){return r.json()}).then(function(d){updatePrices(d.prices||d)}).catch(function(){});
+      fetch('/api/prices/', { cache: 'no-store' }).then(function(r){return r.json()}).then(function(d){
+        if (d.lastUpdated) {
+          var t = new Date(d.lastUpdated);
+          if (!isNaN(t)) {
+            window.__priceSnapshotAsOf = t.toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET';
+          }
+        }
+        updatePrices(d.prices||d);
+      }).catch(function(){});
     }
     fetchPrices();
     setInterval(fetchPrices, INTERVAL);

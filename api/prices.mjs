@@ -1,40 +1,91 @@
-// Price proxy — Vercel serverless function
-// Fetches from Yahoo Finance server-side (no CORS issues)
-// .mjs for ESM on Vercel
+// Price API — Vercel serverless function
+//
+// ONE FEED: data/prices.json is the single price snapshot for the whole site.
+// scripts/fetch-prices.js (Yahoo Finance) writes it; build.js renders every
+// server-side widget from it and copies the exact same file to /data/prices.json;
+// this endpoint serves that SAME file, so the HTML, the client-side updater and
+// the Hive/watchlist/chart code all show identical price/change per symbol.
+//
+// It does NOT call Yahoo directly anymore. The old version fetched 60 tickers per
+// request and derived price/previousClose independently of data/prices.json, which
+// is how /stocks/ and the homepage could disagree for the same symbol.
+//
+// GET /api/prices/                → { prices: {SYM: quote}, lastUpdated, asOf, count }
+// GET /api/prices/?ticker=NVDA    → { ticker, price, prevClose, change, changePercent, lastUpdated }
+//
+// Every quote carries the exchange quote time (marketTime, e.g. Fri 16:00 ET) so the
+// UI can print an honest "Prices as of ..." instead of the cron/fetch clock.
 
-const TICKERS = [
-  'NVDA','AMD','AVGO','MRVL','TSM','ASML','MU','CBRS','CRWV','NBIS','INTC','IREN','LRCX','AMAT','KLAC','QCOM','SMCI','ANET',
-  'CRWD','PANW','FTNT','ZS','S','CHKP','CYBR','TENB','RBRK',
-  'LMT','RTX','NOC','GD','LHX','KTOS','AVAV','PL','AXON','GE','PLTR',
-  'RKLB','RDW','LUNR','ASTS',
-  'AAPL','MSFT','GOOGL','AMZN','META','TSLA','NFLX',
-  'IONQ','QBTS','QUBT','RGTI',
-  'SOFI','SPCX'
-];
+const SNAPSHOT_URL = process.env.PRICE_SNAPSHOT_URL || 'https://readthesignal.net/data/prices.json';
+const GITHUB_FALLBACK = 'https://raw.githubusercontent.com/yachtyhermes-bit/the-signal/main/data/prices.json';
 
-async function fetchQuote(ticker) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}?interval=1d&range=2d`;
-  const res = await fetch(url, {
-    headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
-  });
-  const data = await res.json();
-  const result = data.chart?.result?.[0];
-  if (!result) return null;
+let cache = null;          // { prices, lastUpdated, fetchedAt }
+const CACHE_TTL = 60000;    // 60s — matches the response Cache-Control
 
-  const meta = result.meta;
-  const quotes = result.indicators?.quote?.[0];
-  const closes = quotes?.close?.filter(c => c != null) || [];
-  const price = closes.length ? closes[closes.length - 1] : meta.regularMarketPrice;
-  const prevClose = closes.length >= 2 ? closes[closes.length - 2] : meta.chartPreviousClose;
-  const changePercent = price && prevClose ? ((price - prevClose) / prevClose) * 100 : null;
+function normalizePrices(raw) {
+  // Accept both the flat price map ({NVDA: {...}}) and a wrapped {prices:{...}}.
+  if (raw && raw.prices && typeof raw.prices === 'object') return raw.prices;
+  return raw && typeof raw === 'object' ? raw : {};
+}
 
+function snapshotMeta(prices) {
+  // Latest QUOTE time (marketTime) across the snapshot; falls back to lastUpdated
+  // only when no quote carries a marketTime (older snapshots).
+  let quoteBest = null, fetchBest = null;
+  for (const sym of Object.keys(prices)) {
+    const q = prices[sym] || {};
+    const mt = q.marketTime ? Date.parse(q.marketTime) : NaN;
+    const lu = q.lastUpdated ? Date.parse(q.lastUpdated) : NaN;
+    if (isFinite(mt) && (!quoteBest || mt > quoteBest)) quoteBest = mt;
+    if (isFinite(lu) && (!fetchBest || lu > fetchBest)) fetchBest = lu;
+  }
+  const t = quoteBest || fetchBest;
   return {
-    ticker,
+    lastUpdated: t ? new Date(t).toISOString() : null,
+    lastFetched: fetchBest ? new Date(fetchBest).toISOString() : null,
+  };
+}
+
+async function loadSnapshot() {
+  if (cache && Date.now() - cache.fetchedAt < CACHE_TTL) return cache;
+  for (const url of [SNAPSHOT_URL, GITHUB_FALLBACK]) {
+    try {
+      const sep = url.includes('?') ? '&' : '?';
+      const res = await fetch(`${url}${sep}t=${Date.now()}`, {
+        signal: AbortSignal.timeout(8000),
+        headers: { 'Cache-Control': 'no-cache' },
+      });
+      if (!res.ok) continue;
+      const raw = await res.json();
+      const prices = normalizePrices(raw);
+      if (Object.keys(prices).length === 0) continue;
+      const meta = snapshotMeta(prices);
+      cache = { prices, ...meta, fetchedAt: Date.now() };
+      return cache;
+    } catch { /* try next source */ }
+  }
+  return cache; // serve last good snapshot if every source is unreachable
+}
+
+// Public quote shape — identical fields whether it comes from the batch or the
+// single-ticker branch, so every consumer reads the same numbers.
+function shapeQuote(sym, q) {
+  const price = q.price != null ? q.price : null;
+  const prevClose = q.previousClose != null ? q.previousClose : (q.prevClose != null ? q.prevClose : null);
+  const change = q.change != null ? q.change : (price != null && prevClose != null ? price - prevClose : null);
+  const changePercent = q.changePercent != null
+    ? q.changePercent
+    : (price != null && prevClose ? ((price - prevClose) / prevClose) * 100 : null);
+  return {
+    ticker: sym,
+    name: q.name || sym,
     price,
     prevClose,
-    change: price - prevClose,
+    previousClose: prevClose,
+    change,
     changePercent,
-    lastUpdated: new Date().toISOString()
+    marketTime: q.marketTime || null,
+    lastUpdated: q.lastUpdated || null,
   };
 }
 
@@ -45,44 +96,33 @@ export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'public, max-age=60, s-maxage=60, stale-while-revalidate=120');
 
   if (req.method === 'OPTIONS') return res.status(200).end();
+  if (req.method !== 'GET') return res.status(405).json({ error: 'Method not allowed' });
 
   try {
-    // If specific ticker requested, return single format
-    const singleTicker = req.query.ticker;
-    if (singleTicker) {
-      const ticker = singleTicker.toUpperCase();
-      if (TICKERS.indexOf(ticker) === -1) {
-        return res.status(404).json({ error: 'Ticker not in coverage universe' });
-      }
-      const quote = await fetchQuote(ticker);
-      if (!quote) {
-        return res.status(502).json({ error: 'Failed to fetch price' });
-      }
-      return res.status(200).json(quote);
+    const snap = await loadSnapshot();
+    if (!snap || Object.keys(snap.prices).length === 0) {
+      return res.status(503).json({ error: 'Price snapshot unavailable' });
     }
 
-    const results = {};
-    const batchSize = 5;
-    for (let i = 0; i < TICKERS.length; i += batchSize) {
-      const batch = TICKERS.slice(i, i + batchSize);
-      const settled = await Promise.allSettled(batch.map(fetchQuote));
-      for (const r of settled) {
-        if (r.status === 'fulfilled' && r.value) {
-          results[r.value.ticker] = r.value;
-        }
-      }
-      if (i + batchSize < TICKERS.length) {
-        await new Promise(r => setTimeout(r, 500));
-      }
+    const single = req.query && req.query.ticker;
+    if (single) {
+      const ticker = String(single).toUpperCase();
+      const q = snap.prices[ticker];
+      if (!q) return res.status(404).json({ error: 'Ticker not in coverage universe' });
+      return res.status(200).json(shapeQuote(ticker, q));
     }
+
+    const prices = {};
+    for (const sym of Object.keys(snap.prices)) prices[sym] = shapeQuote(sym, snap.prices[sym]);
 
     return res.status(200).json({
-      prices: results,
-      lastUpdated: new Date().toISOString(),
-      count: Object.keys(results).length
+      prices,
+      lastUpdated: snap.lastUpdated,
+      lastFetched: snap.lastFetched,
+      count: Object.keys(prices).length,
     });
   } catch (error) {
-    console.error('Price proxy error:', error.message);
-    return res.status(500).json({ error: 'Failed to fetch prices' });
+    console.error('Price API error:', error.message);
+    return res.status(500).json({ error: 'Failed to load prices' });
   }
 }

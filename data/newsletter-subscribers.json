@@ -1,38 +1,5 @@
 {
-  "subscribers": [
-    {
-      "email": "qa-verify-20261221@readthesignal.net",
-      "subscribedAt": "2026-12-21T06:44:59.056Z",
-      "source": "qa-verify",
-      "tier": "free",
-      "status": "active",
-      "unsubToken": "1d867613141a6f9f"
-    },
-    {
-      "email": "qa-article-20261221@readthesignal.net",
-      "subscribedAt": "2026-12-21T06:46:49.697Z",
-      "source": "article",
-      "tier": "free",
-      "status": "active",
-      "unsubToken": "2a76049005a1a979"
-    },
-    {
-      "email": "qa-race-b-20261221@readthesignal.net",
-      "subscribedAt": "2026-12-21T06:48:37.350Z",
-      "source": "qa-race",
-      "tier": "free",
-      "status": "active",
-      "unsubToken": "a5e1639f0dcfa990"
-    },
-    {
-      "email": "qa-race-a-20261221@readthesignal.net",
-      "subscribedAt": "2026-12-21T06:48:38.648Z",
-      "source": "qa-race",
-      "tier": "free",
-      "status": "active",
-      "unsubToken": "45d7e972da1a1438"
-    }
-  ],
-  "updatedAt": "2026-12-21T06:48:38.648Z",
-  "count": 4
+  "subscribers": [],
+  "updatedAt": null,
+  "count": 0
 }

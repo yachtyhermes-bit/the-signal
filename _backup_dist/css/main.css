@@ -7838,3 +7838,241 @@ body.pulse-modal-open {
     margin-right: auto;
   }
 }
+
+
+/* ════════════════════════════════════════════════════════════
+   PRICE TIMESTAMP STRIP — "Prices as of ..." (see scripts/market-time.js)
+   ════════════════════════════════════════════════════════════ */
+.ticker-asof-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 24px;
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.4px;
+  color: var(--text-muted, #5e7092);
+  background: transparent;
+}
+.ticker-asof-bar::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green, #22c55e);
+  opacity: 0.75;
+}
+.trending-asof {
+  display: block;
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.3px;
+  color: var(--text-muted, #5e7092);
+  margin-top: 2px;
+}
+
+/* ════════════════════════════════════════════════════════════
+   HERO NEWSLETTER SIGNUP (above the fold)
+   ════════════════════════════════════════════════════════════ */
+.hero-signup {
+  margin: 4px auto 0;
+  max-width: 460px;
+  width: 100%;
+}
+.hero-newsletter-form {
+  display: flex;
+  gap: 8px;
+  max-width: 460px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+.hero-newsletter-form .newsletter-input {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: 12px 14px;
+  background: rgba(10, 12, 22, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  color: #f2f4ff;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+.hero-newsletter-form .newsletter-input:focus {
+  border-color: var(--accent, #3b82f6);
+}
+.hero-newsletter-form .newsletter-btn {
+  flex: 0 0 auto;
+  padding: 12px 20px;
+  background: var(--accent, #3b82f6);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.hero-newsletter-form .newsletter-btn:hover { opacity: 0.92; }
+.hero-newsletter-form .newsletter-btn:disabled { opacity: 0.6; cursor: default; }
+.hero-signup .newsletter-status {
+  margin: 8px auto 0;
+  text-align: center;
+  font-size: 12px;
+  min-height: 16px;
+  color: #aab4d4;
+}
+.hero-signup .newsletter-status.success { color: #22c55e; }
+.hero-signup .newsletter-status.error { color: #f87171; }
+@media (max-width: 640px) {
+  .hero-newsletter-form { flex-direction: column; }
+  .hero-newsletter-form .newsletter-btn { width: 100%; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   NEWSLETTER TIER NOTE + GENERIC SIGNUP WRAPPER
+   ════════════════════════════════════════════════════════════ */
+.newsletter-tier-note {
+  margin: 14px auto 0;
+  font-size: 12px;
+  color: var(--text-muted, #5e7092);
+  max-width: 460px;
+}
+.newsletter-tier-note a {
+  color: var(--accent, #3b82f6);
+  text-decoration: none;
+}
+.newsletter-tier-note a:hover { text-decoration: underline; }
+.newsletter-signup { max-width: 460px; margin: 0 auto; }
+.newsletter-signup .newsletter-status { min-height: 16px; }
+.newsletter-form .newsletter-btn:disabled { opacity: 0.6; cursor: default; }
+
+/* ════════════════════════════════════════════════════════════
+   MID-ARTICLE NEWSLETTER BLOCK
+   ════════════════════════════════════════════════════════════ */
+.article-newsletter {
+  margin: 34px auto;
+  padding: 24px 22px;
+  max-width: 900px;
+  border: 1px solid var(--border, #2c426f);
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(139, 92, 246, 0.06));
+  text-align: center;
+}
+.article-newsletter-kicker {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--accent, #3b82f6);
+  margin-bottom: 8px;
+}
+.article-newsletter-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary, #e8e8f0);
+  margin: 0 0 6px;
+  line-height: 1.25;
+}
+.article-newsletter-desc {
+  font-size: 14px;
+  color: var(--text-secondary, #999);
+  margin: 0 auto 16px;
+  max-width: 480px;
+  line-height: 1.55;
+}
+.article-newsletter .newsletter-form { margin: 0 auto; }
+.article-newsletter .newsletter-status { min-height: 16px; }
+.article-newsletter-note {
+  margin: 12px auto 0;
+  font-size: 12px;
+  color: var(--text-muted, #5e7092);
+  max-width: 460px;
+}
+.article-newsletter-note a { color: var(--accent, #3b82f6); text-decoration: none; }
+@media (max-width: 640px) {
+  .article-newsletter { padding: 20px 14px; margin: 26px 0; }
+  .article-newsletter .newsletter-form { flex-direction: column; }
+  .article-newsletter .newsletter-btn { width: 100%; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   STANDALONE SCORECARD PAGE (/scorecard/)
+   ════════════════════════════════════════════════════════════ */
+.scorecard-page {
+  min-height: 60vh;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+.scorecard-page-header {
+  max-width: 1280px;
+  margin: 0 auto 8px;
+  padding: 32px 24px 0;
+  text-align: center;
+}
+.scorecard-page-eyebrow {
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent, #3b82f6);
+  margin-bottom: 10px;
+}
+.scorecard-page-title {
+  font-family: 'Anton', 'Impact', sans-serif;
+  font-size: clamp(32px, 5vw, 54px);
+  line-height: 1.05;
+  color: var(--text-primary, #e8e8f0);
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.scorecard-page-title span { color: var(--accent, #3b82f6); }
+.scorecard-page-intro {
+  max-width: 760px;
+  margin: 0 auto 6px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-secondary, #999);
+}
+.scorecard-page-meta {
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+  font-size: 11px;
+  color: var(--text-muted, #5e7092);
+  margin-top: 10px;
+}
+.scorecard-page .scorecard-section { padding-top: 8px; }
+.scorecard-page-notes {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+}
+.scorecard-page-notes h2 {
+  font-family: 'Anton', 'Impact', sans-serif;
+  font-size: 22px;
+  text-transform: uppercase;
+  color: var(--text-primary, #e8e8f0);
+  margin: 0 0 10px;
+  letter-spacing: 0.5px;
+}
+.scorecard-page-notes p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--text-secondary, #999);
+  margin: 0 0 12px;
+}
+.scorecard-page-notes a { color: var(--accent, #3b82f6); text-decoration: none; }
+.scorecard-page-notes a:hover { text-decoration: underline; }
+.scorecard-view-all {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: var(--accent, #3b82f6);
+  text-decoration: none;
+}
+.scorecard-view-all:hover { text-decoration: underline; }

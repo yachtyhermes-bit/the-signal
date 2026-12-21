@@ -146,6 +146,15 @@ function fetchQuote(ticker) {
             }
           }
 
+          // Quote timestamp = when the exchange last priced the stock (regularMarketTime),
+          // NOT when this script ran. On a closed market (weekend / pre-open) the fetch
+          // clock says "now" while the price is still Friday's close — displaying the fetch
+          // time would tell readers a stale price is live. marketTime is what every widget
+          // shows as "Prices as of ...".
+          const marketTime = meta.regularMarketTime
+            ? new Date(meta.regularMarketTime * 1000).toISOString()
+            : null;
+
           resolve({
             ticker,
             name: info.name || ticker,
@@ -156,6 +165,8 @@ function fetchQuote(ticker) {
             change,
             changePercent,
             volume,
+            marketTime,
+            exchangeTimezone: meta.exchangeTimezoneName || 'America/New_York',
             ohlcCandles,  // Fresh OHLC data to update financials.json
             lastUpdated: new Date().toISOString()
           });

@@ -9,6 +9,8 @@
     "change": 3.4499969482421875,
     "changePercent": 2.504171329935723,
     "volume": 377201600,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -51,7 +53,7 @@
         "volume": 377201600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:38.900Z"
+    "lastUpdated": "2026-12-21T06:37:11.900Z"
   },
   "AMD": {
     "ticker": "AMD",
@@ -63,6 +65,8 @@
     "change": 5.6600341796875,
     "changePercent": 1.1159813599559163,
     "volume": 35012400,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -105,7 +109,7 @@
         "volume": 35012400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:38.906Z"
+    "lastUpdated": "2026-12-21T06:37:11.895Z"
   },
   "AVGO": {
     "ticker": "AVGO",
@@ -117,6 +121,8 @@
     "change": 2,
     "changePercent": 0.5140727574227021,
     "volume": 100285300,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -159,7 +165,7 @@
         "volume": 100285300
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:38.910Z"
+    "lastUpdated": "2026-12-21T06:37:11.910Z"
   },
   "MRVL": {
     "ticker": "MRVL",
@@ -171,6 +177,8 @@
     "change": -1.4900054931640625,
     "changePercent": -0.8432879464463059,
     "volume": 35652800,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -213,7 +221,7 @@
         "volume": 35652800
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:38.912Z"
+    "lastUpdated": "2026-12-21T06:37:11.912Z"
   },
   "TSM": {
     "ticker": "TSM",
@@ -225,6 +233,8 @@
     "change": -2.010009765625,
     "changePercent": -0.5629175580126269,
     "volume": 13138500,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -267,7 +277,7 @@
         "volume": 13138500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:38.907Z"
+    "lastUpdated": "2026-12-21T06:37:11.916Z"
   },
   "ASML": {
     "ticker": "ASML",
@@ -279,6 +289,8 @@
     "change": 38.2301025390625,
     "changePercent": 2.7381538372762986,
     "volume": 2603100,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -321,7 +333,7 @@
         "volume": 2603100
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:39.989Z"
+    "lastUpdated": "2026-12-21T06:37:12.965Z"
   },
   "MU": {
     "ticker": "MU",
@@ -333,6 +345,8 @@
     "change": -53.44000244140625,
     "changePercent": -6.215326943527946,
     "volume": 69951600,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -375,7 +389,7 @@
         "volume": 69951600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:39.991Z"
+    "lastUpdated": "2026-12-21T06:37:12.975Z"
   },
   "CBRS": {
     "ticker": "CBRS",
@@ -387,6 +401,8 @@
     "change": 1.0200042724609375,
     "changePercent": 0.7208510759441255,
     "volume": 12935200,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -429,7 +445,7 @@
         "volume": 12935200
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:40.012Z"
+    "lastUpdated": "2026-12-21T06:37:12.968Z"
   },
   "INTC": {
     "ticker": "INTC",
@@ -441,6 +457,8 @@
     "change": 0.20999908447265625,
     "changePercent": 0.3584213755346452,
     "volume": 153115100,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -483,7 +501,7 @@
         "volume": 153115100
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:39.993Z"
+    "lastUpdated": "2026-12-21T06:37:12.974Z"
   },
   "IREN": {
     "ticker": "IREN",
@@ -495,6 +513,8 @@
     "change": 0.9900007247924805,
     "changePercent": 7.505691859648346,
     "volume": 83307800,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -537,7 +557,7 @@
         "volume": 83307800
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:39.978Z"
+    "lastUpdated": "2026-12-21T06:37:12.961Z"
   },
   "LRCX": {
     "ticker": "LRCX",
@@ -549,6 +569,8 @@
     "change": -2.470001220703125,
     "changePercent": -1.2371656880609698,
     "volume": 25983000,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -591,7 +613,7 @@
         "volume": 25983000
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:41.075Z"
+    "lastUpdated": "2026-12-21T06:37:14.020Z"
   },
   "AMAT": {
     "ticker": "AMAT",
@@ -603,6 +625,8 @@
     "change": 1.69000244140625,
     "changePercent": 0.5175008125373912,
     "volume": 15739900,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -645,7 +669,7 @@
         "volume": 15739900
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:41.087Z"
+    "lastUpdated": "2026-12-21T06:37:14.026Z"
   },
   "QCOM": {
     "ticker": "QCOM",
@@ -657,6 +681,8 @@
     "change": 0.8400115966796875,
     "changePercent": 0.4999771585883299,
     "volume": 23816000,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -699,7 +725,7 @@
         "volume": 23816000
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:41.086Z"
+    "lastUpdated": "2026-12-21T06:37:14.036Z"
   },
   "SMCI": {
     "ticker": "SMCI",
@@ -711,6 +737,8 @@
     "change": 0.6199989318847656,
     "changePercent": 2.4371026685111365,
     "volume": 44265400,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -753,7 +781,7 @@
         "volume": 44265400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:41.079Z"
+    "lastUpdated": "2026-12-21T06:37:14.014Z"
   },
   "CRWD": {
     "ticker": "CRWD",
@@ -765,6 +793,8 @@
     "change": 14.039993286132812,
     "changePercent": 5.823306897845859,
     "volume": 25437400,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -807,7 +837,7 @@
         "volume": 25437400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:42.122Z"
+    "lastUpdated": "2026-12-21T06:37:15.073Z"
   },
   "PANW": {
     "ticker": "PANW",
@@ -819,6 +849,8 @@
     "change": 21.46002197265625,
     "changePercent": 4.60525385145348,
     "volume": 15429400,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -861,7 +893,7 @@
         "volume": 15429400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:42.132Z"
+    "lastUpdated": "2026-12-21T06:37:15.070Z"
   },
   "FTNT": {
     "ticker": "FTNT",
@@ -873,6 +905,8 @@
     "change": 10.340011596679688,
     "changePercent": 5.761094184767209,
     "volume": 19067500,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -915,7 +949,7 @@
         "volume": 19067500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:42.140Z"
+    "lastUpdated": "2026-12-21T06:37:15.071Z"
   },
   "ZS": {
     "ticker": "ZS",
@@ -927,6 +961,8 @@
     "change": 15.540008544921875,
     "changePercent": 5.778888227768646,
     "volume": 3764500,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -969,7 +1005,7 @@
         "volume": 3764500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:43.192Z"
+    "lastUpdated": "2026-12-21T06:37:16.130Z"
   },
   "S": {
     "ticker": "S",
@@ -981,6 +1017,8 @@
     "change": 1.9499969482421875,
     "changePercent": 6.082335822563993,
     "volume": 19931600,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1023,7 +1061,7 @@
         "volume": 19931600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:43.181Z"
+    "lastUpdated": "2026-12-21T06:37:16.126Z"
   },
   "CHKP": {
     "ticker": "CHKP",
@@ -1035,6 +1073,8 @@
     "change": 9.32000732421875,
     "changePercent": 5.5831832104135275,
     "volume": 2446400,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1077,7 +1117,7 @@
         "volume": 2446400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:43.184Z"
+    "lastUpdated": "2026-12-21T06:37:16.129Z"
   },
   "TENB": {
     "ticker": "TENB",
@@ -1089,6 +1129,8 @@
     "change": 4.150001525878906,
     "changePercent": 7.825762061867299,
     "volume": 9098900,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1131,7 +1173,7 @@
         "volume": 9098900
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:43.181Z"
+    "lastUpdated": "2026-12-21T06:37:16.128Z"
   },
   "PLTR": {
     "ticker": "PLTR",
@@ -1143,6 +1185,8 @@
     "change": 9.459991455078125,
     "changePercent": 4.856258371086694,
     "volume": 42158600,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1185,7 +1229,7 @@
         "volume": 42158600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:44.233Z"
+    "lastUpdated": "2026-12-21T06:37:17.163Z"
   },
   "DDOG": {
     "ticker": "DDOG",
@@ -1197,6 +1241,8 @@
     "change": 1.8899993896484375,
     "changePercent": 0.9392234904221012,
     "volume": 7733600,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1239,7 +1285,7 @@
         "volume": 7733600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:44.233Z"
+    "lastUpdated": "2026-12-21T06:37:17.165Z"
   },
   "SNOW": {
     "ticker": "SNOW",
@@ -1251,6 +1297,8 @@
     "change": 9.83001708984375,
     "changePercent": 3.4485239469588307,
     "volume": 6067700,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1293,7 +1341,7 @@
         "volume": 6067700
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:44.229Z"
+    "lastUpdated": "2026-12-21T06:37:17.178Z"
   },
   "NOW": {
     "ticker": "NOW",
@@ -1305,6 +1353,8 @@
     "change": 0.34999847412109375,
     "changePercent": 0.442252308340141,
     "volume": 33671900,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1347,7 +1397,7 @@
         "volume": 33671900
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:44.236Z"
+    "lastUpdated": "2026-12-21T06:37:17.176Z"
   },
   "NET": {
     "ticker": "NET",
@@ -1359,6 +1409,8 @@
     "change": 8.779998779296875,
     "changePercent": 2.398579175547653,
     "volume": 7465600,
+    "marketTime": "2026-12-18T21:04:34.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1401,7 +1453,7 @@
         "volume": 7465600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:45.277Z"
+    "lastUpdated": "2026-12-21T06:37:18.211Z"
   },
   "AI": {
     "ticker": "AI",
@@ -1413,6 +1465,8 @@
     "change": -0.039999961853027344,
     "changePercent": -0.8247414977229304,
     "volume": 8321500,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1455,7 +1509,7 @@
         "volume": 8321500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:45.280Z"
+    "lastUpdated": "2026-12-21T06:37:18.215Z"
   },
   "LMT": {
     "ticker": "LMT",
@@ -1467,6 +1521,8 @@
     "change": 18.50994873046875,
     "changePercent": 3.1768553942966253,
     "volume": 2365100,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1509,7 +1565,7 @@
         "volume": 2365100
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:45.320Z"
+    "lastUpdated": "2026-12-21T06:37:18.259Z"
   },
   "RTX": {
     "ticker": "RTX",
@@ -1521,6 +1577,8 @@
     "change": 5.1100006103515625,
     "changePercent": 2.5993187372406825,
     "volume": 8763600,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1563,7 +1621,7 @@
         "volume": 8763600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:45.324Z"
+    "lastUpdated": "2026-12-21T06:37:18.257Z"
   },
   "NOC": {
     "ticker": "NOC",
@@ -1575,6 +1633,8 @@
     "change": 13.9599609375,
     "changePercent": 2.5534488808398335,
     "volume": 1490000,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1617,7 +1677,7 @@
         "volume": 1490000
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:45.304Z"
+    "lastUpdated": "2026-12-21T06:37:18.240Z"
   },
   "GD": {
     "ticker": "GD",
@@ -1629,6 +1689,8 @@
     "change": 8.1400146484375,
     "changePercent": 2.265646480765508,
     "volume": 2748200,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1671,7 +1733,7 @@
         "volume": 2748200
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:46.423Z"
+    "lastUpdated": "2026-12-21T06:37:19.332Z"
   },
   "LHX": {
     "ticker": "LHX",
@@ -1683,6 +1745,8 @@
     "change": 6.040008544921875,
     "changePercent": 2.3413608234836647,
     "volume": 1710900,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1725,7 +1789,7 @@
         "volume": 1710900
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:46.423Z"
+    "lastUpdated": "2026-12-21T06:37:19.327Z"
   },
   "RKLB": {
     "ticker": "RKLB",
@@ -1737,6 +1801,8 @@
     "change": 3.1800003051757812,
     "changePercent": 5.603524766829571,
     "volume": 25057800,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1779,7 +1845,7 @@
         "volume": 25057800
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:46.422Z"
+    "lastUpdated": "2026-12-21T06:37:19.314Z"
   },
   "RDW": {
     "ticker": "RDW",
@@ -1791,6 +1857,8 @@
     "change": 0.5499997138977051,
     "changePercent": 9.001631781984125,
     "volume": 19427400,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1833,7 +1901,7 @@
         "volume": 19427400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:46.422Z"
+    "lastUpdated": "2026-12-21T06:37:19.302Z"
   },
   "KTOS": {
     "ticker": "KTOS",
@@ -1845,6 +1913,8 @@
     "change": 0.9000015258789062,
     "changePercent": 2.761587976879587,
     "volume": 6832000,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1887,7 +1957,7 @@
         "volume": 6832000
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:46.421Z"
+    "lastUpdated": "2026-12-21T06:37:19.297Z"
   },
   "AVAV": {
     "ticker": "AVAV",
@@ -1899,6 +1969,8 @@
     "change": 3.410003662109375,
     "changePercent": 2.546299065661218,
     "volume": 2521500,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1941,7 +2013,7 @@
         "volume": 2521500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:47.464Z"
+    "lastUpdated": "2026-12-21T06:37:20.369Z"
   },
   "LUNR": {
     "ticker": "LUNR",
@@ -1953,6 +2025,8 @@
     "change": 1.4499998092651367,
     "changePercent": 15.474918110723321,
     "volume": 13446300,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -1995,7 +2069,7 @@
         "volume": 13446300
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:47.466Z"
+    "lastUpdated": "2026-12-21T06:37:20.379Z"
   },
   "ASTS": {
     "ticker": "ASTS",
@@ -2007,6 +2081,8 @@
     "change": 2.160001754760742,
     "changePercent": 8.320500119172557,
     "volume": 18589800,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2049,7 +2125,7 @@
         "volume": 18589800
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:47.465Z"
+    "lastUpdated": "2026-12-21T06:37:20.368Z"
   },
   "PL": {
     "ticker": "PL",
@@ -2061,6 +2137,8 @@
     "change": 0.9399995803833008,
     "changePercent": 7.648491320593724,
     "volume": 19686600,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2103,7 +2181,7 @@
         "volume": 19686600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:47.464Z"
+    "lastUpdated": "2026-12-21T06:37:20.369Z"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -2115,6 +2193,8 @@
     "change": 9.029998779296875,
     "changePercent": 2.7469347116203613,
     "volume": 146100300,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2157,7 +2237,7 @@
         "volume": 146100300
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:47.490Z"
+    "lastUpdated": "2026-12-21T06:37:20.397Z"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -2169,6 +2249,8 @@
     "change": 12.949981689453125,
     "changePercent": 2.94853855408108,
     "volume": 62650500,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2211,7 +2293,7 @@
         "volume": 62650500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:48.542Z"
+    "lastUpdated": "2026-12-21T06:37:21.455Z"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -2223,6 +2305,8 @@
     "change": 2.569976806640625,
     "changePercent": 0.9181111329519508,
     "volume": 59295200,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2265,7 +2349,7 @@
         "volume": 59295200
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:48.532Z"
+    "lastUpdated": "2026-12-21T06:37:21.447Z"
   },
   "AMZN": {
     "ticker": "AMZN",
@@ -2277,6 +2361,8 @@
     "change": 4.95001220703125,
     "changePercent": 1.9080339000037878,
     "volume": 89609600,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2319,7 +2405,7 @@
         "volume": 89609600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:48.531Z"
+    "lastUpdated": "2026-12-21T06:37:21.443Z"
   },
   "META": {
     "ticker": "META",
@@ -2331,6 +2417,8 @@
     "change": 8.6600341796875,
     "changePercent": 1.2304680775633876,
     "volume": 19660800,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2373,7 +2461,7 @@
         "volume": 19660800
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:48.537Z"
+    "lastUpdated": "2026-12-21T06:37:21.446Z"
   },
   "TSLA": {
     "ticker": "TSLA",
@@ -2385,6 +2473,8 @@
     "change": 17.29998779296875,
     "changePercent": 4.600693521561992,
     "volume": 57212900,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2427,7 +2517,7 @@
         "volume": 57212900
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:48.532Z"
+    "lastUpdated": "2026-12-21T06:37:21.442Z"
   },
   "NFLX": {
     "ticker": "NFLX",
@@ -2439,6 +2529,8 @@
     "change": 1.0499992370605469,
     "changePercent": 1.736109862777492,
     "volume": 89037000,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2481,7 +2573,7 @@
         "volume": 89037000
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:49.586Z"
+    "lastUpdated": "2026-12-21T06:37:22.511Z"
   },
   "AXON": {
     "ticker": "AXON",
@@ -2493,6 +2585,8 @@
     "change": 26.20001220703125,
     "changePercent": 6.319194696870441,
     "volume": 3297300,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2535,7 +2629,7 @@
         "volume": 3297300
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:49.588Z"
+    "lastUpdated": "2026-12-21T06:37:22.496Z"
   },
   "CRWV": {
     "ticker": "CRWV",
@@ -2547,6 +2641,8 @@
     "change": 3.8999977111816406,
     "changePercent": 7.556670538770362,
     "volume": 95580600,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2589,7 +2685,7 @@
         "volume": 95580600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:49.587Z"
+    "lastUpdated": "2026-12-21T06:37:22.489Z"
   },
   "SOFI": {
     "ticker": "SOFI",
@@ -2601,6 +2697,8 @@
     "change": 0.5200004577636719,
     "changePercent": 4.123715082643331,
     "volume": 63608600,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2643,7 +2741,7 @@
         "volume": 63608600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:49.586Z"
+    "lastUpdated": "2026-12-21T06:37:22.494Z"
   },
   "SPACEX": {
     "ticker": "SPACEX",
@@ -2667,6 +2765,8 @@
     "change": 1.4799957275390625,
     "changePercent": 0.7775945533026223,
     "volume": 7226400,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2709,7 +2809,7 @@
         "volume": 7226400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:42.138Z"
+    "lastUpdated": "2026-12-21T06:37:15.090Z"
   },
   "SPCX": {
     "ticker": "SPCX",
@@ -2721,6 +2821,8 @@
     "change": 1.589996337890625,
     "changePercent": 1.043236204767518,
     "volume": 383562500,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2763,7 +2865,7 @@
         "volume": 383562500
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:50.648Z"
+    "lastUpdated": "2026-12-21T06:37:23.550Z"
   },
   "ANET": {
     "ticker": "ANET",
@@ -2775,6 +2877,8 @@
     "change": 6.529998779296875,
     "changePercent": 2.9726402484306202,
     "volume": 15321700,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2817,7 +2921,7 @@
         "volume": 15321700
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:50.643Z"
+    "lastUpdated": "2026-12-21T06:37:23.552Z"
   },
   "RBRK": {
     "ticker": "RBRK",
@@ -2829,6 +2933,8 @@
     "change": 11.569999694824219,
     "changePercent": 9.667446244419715,
     "volume": 7278600,
+    "marketTime": "2026-12-18T21:00:02.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2871,7 +2977,7 @@
         "volume": 7278600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:44.228Z"
+    "lastUpdated": "2026-12-21T06:37:17.165Z"
   },
   "CEG": {
     "ticker": "CEG",
@@ -2883,6 +2989,8 @@
     "change": 5.6400146484375,
     "changePercent": 2.1042475372622897,
     "volume": 9492400,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2925,7 +3033,7 @@
         "volume": 9492400
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:50.630Z"
+    "lastUpdated": "2026-12-21T06:37:23.557Z"
   },
   "VST": {
     "ticker": "VST",
@@ -2937,6 +3045,8 @@
     "change": 4.3600006103515625,
     "changePercent": 3.217712627565729,
     "volume": 7250600,
+    "marketTime": "2026-12-18T21:00:03.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -2979,7 +3089,7 @@
         "volume": 7250600
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:50.633Z"
+    "lastUpdated": "2026-12-21T06:37:23.562Z"
   },
   "RGTI": {
     "ticker": "RGTI",
@@ -2991,6 +3101,8 @@
     "change": 1.9600000381469727,
     "changePercent": 17.422222561306423,
     "volume": 36510700,
+    "marketTime": "2026-12-18T21:00:00.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -3033,7 +3145,7 @@
         "volume": 36510700
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:42.139Z"
+    "lastUpdated": "2026-12-21T06:37:15.085Z"
   },
   "SMTC": {
     "ticker": "SMTC",
@@ -3045,6 +3157,8 @@
     "change": 1.5999984741210938,
     "changePercent": 1.2942876869215505,
     "volume": 4230300,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -3087,7 +3201,7 @@
         "volume": 4230300
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:41.077Z"
+    "lastUpdated": "2026-12-21T06:37:14.009Z"
   },
   "CYBR": {
     "ticker": "CYBR",
@@ -3099,8 +3213,10 @@
     "change": null,
     "changePercent": null,
     "volume": null,
+    "marketTime": null,
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [],
-    "lastUpdated": "2026-12-20T01:08:43.182Z"
+    "lastUpdated": "2026-12-21T06:37:16.128Z"
   },
   "PYPL": {
     "ticker": "PYPL",
@@ -3112,6 +3228,8 @@
     "change": 1.1299972534179688,
     "changePercent": 2.083328205106926,
     "volume": 21454700,
+    "marketTime": "2026-12-18T21:00:01.000Z",
+    "exchangeTimezone": "America/New_York",
     "ohlcCandles": [
       {
         "time": "2026-12-14",
@@ -3154,6 +3272,6 @@
         "volume": 21454700
       }
     ],
-    "lastUpdated": "2026-12-20T01:08:49.587Z"
+    "lastUpdated": "2026-12-21T06:37:22.494Z"
   }
 }

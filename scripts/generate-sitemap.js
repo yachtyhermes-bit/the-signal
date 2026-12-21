@@ -84,6 +84,7 @@ add(`${SITE}/pricing`, '0.7', 'monthly');
 add(`${SITE}/hive`, '0.5', 'weekly');
 add(`${SITE}/hive/boardroom`, '0.4', 'weekly');
 add(`${SITE}/signal-vs-the-street`, '0.5', 'weekly');
+add(`${SITE}/scorecard`, '0.7', 'weekly');
   // Policy pages added 2026-09-22 with the legal build-out.
   add(`${SITE}/privacy`, '0.4', 'yearly');
   add(`${SITE}/terms`, '0.4', 'yearly');
@@ -97,10 +98,28 @@ add(`${SITE}/watchlist`, '0.6', 'weekly');
 add(`${SITE}/buffett`, '0.4', 'monthly');
 add(`${SITE}/pelosi`, '0.4', 'monthly');
 
+// Guard (2026-12-21): a sitemap must never list a URL that 404s. Only emit locs
+// whose built page actually exists in dist/ (pages are dist/<path>/index.html;
+// a few legacy routes also use <path>.html). Pages under construction (e.g.
+// /scorecard/ before its build lands) are skipped with a warning instead of
+// being advertised to Google.
+function distExists(loc) {
+  const rel = loc.replace(SITE, '').replace(/^\/+/, '');
+  if (!rel) return fs.existsSync(path.join(DST, 'index.html'));
+  return fs.existsSync(path.join(DST, rel, 'index.html')) ||
+    fs.existsSync(path.join(DST, rel + '.html'));
+}
+const missing = urls.filter(u => !distExists(u.loc));
+if (missing.length) {
+  console.log(`  ⚠️  Sitemap: skipped ${missing.length} URL(s) with no built page: ` +
+    missing.map(u => u.loc.replace(SITE, '')).join(', '));
+}
+const live = urls.filter(u => distExists(u.loc));
+
 // Generate XML
 let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
 xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
-for (const u of urls) {
+for (const u of live) {
   xml += '  <url>\n';
   xml += `    <loc>${u.loc}</loc>\n`;
   if (u.lastmod) xml += `    <lastmod>${u.lastmod}</lastmod>\n`;
@@ -111,4 +130,4 @@ for (const u of urls) {
 xml += '</urlset>\n';
 
 fs.writeFileSync(path.join(DST, 'sitemap.xml'), xml);
-console.log(`  ✅ Sitemap: ${urls.length} URLs (slash canonicals, real lastmods)`);
+console.log(`  ✅ Sitemap: ${live.length} URLs (slash canonicals, real lastmods${missing.length ? `, ${missing.length} skipped` : ''})`);

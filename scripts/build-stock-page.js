@@ -6,6 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const { getSharedNav, getSharedNavJS } = require('./shared-nav');
+const marketTime = require('./market-time.js');
 
 const DIST = path.join(__dirname, '..', 'dist');
 const R2_IMG_BASE = 'https://pub-4b6ad449790f433c8b0fde9b167147c9.r2.dev';
@@ -72,6 +73,7 @@ function buildStockPage(symbol) {
 
   // Price from live data
   const pricesRaw = fs.existsSync(pricesPath) ? JSON.parse(fs.readFileSync(pricesPath, 'utf8')) : {};
+  const priceAsOfLabel = marketTime.priceAsOf(pricesRaw).label;
   const price = pricesRaw[symbol];
   const priceNow = price?.price ?? null;
   const changePct = price?.changePercent ?? null;
@@ -245,6 +247,7 @@ function buildStockPage(symbol) {
             ${changePct >= 0 ? '▲' : '▼'} ${Math.abs(changePct).toFixed(2)}%
           </div>` : ''}
           ${isPrivate ? '<div class="stock-change-display" style="color:var(--signal-gold)" data-change="${symbol}">Not Publicly Traded</div>' : ''}
+          ${!isPrivate ? `<div class="stock-price-asof" data-price-asof style="font-size:11px;opacity:.6;margin-top:6px;letter-spacing:.2px">Prices as of ${esc(priceAsOfLabel || 'last close')}</div>` : ''}
         </div>
       </div>
       <div class="stock-hero-stats">
@@ -775,7 +778,7 @@ function toggleTheme() {
   </script>
   <script>
   // Live price updater for stock header
-  (function(){var I=300000;function f(n){if(n==null||isNaN(n))return'---';return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}function u(p){document.querySelectorAll('[data-price]').forEach(function(e){var s=e.getAttribute('data-price');var d=p[s];if(d&&d.price!=null)e.textContent='$'+f(d.price)});document.querySelectorAll('[data-change]').forEach(function(e){var s=e.getAttribute('data-change');var d=p[s];if(d&&d.changePercent!=null){var c=(d.changePercent>=0?'+':'')+d.changePercent.toFixed(2)+'%';e.textContent=(d.changePercent>=0?'▲ ':'▼ ')+Math.abs(d.changePercent).toFixed(2)+'%';var cl=e.className.replace(/positive|negative/g,'').trim();e.className=cl+' '+(d.changePercent>=0?'positive':'negative')}})}function r(){fetch(location.origin+'/api/prices/').then(function(r){return r.json()}).then(function(d){u((d.prices||d))}).catch(function(e){console.warn('price update:',e.message)})}r();setInterval(r,I)})();
+  (function(){var I=300000;function f(n){if(n==null||isNaN(n))return'---';return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}function u(p){document.querySelectorAll('[data-price]').forEach(function(e){var s=e.getAttribute('data-price');var d=p[s];if(d&&d.price!=null)e.textContent='$'+f(d.price)});document.querySelectorAll('[data-change]').forEach(function(e){var s=e.getAttribute('data-change');var d=p[s];if(d&&d.changePercent!=null){var c=(d.changePercent>=0?'+':'')+d.changePercent.toFixed(2)+'%';e.textContent=(d.changePercent>=0?'▲ ':'▼ ')+Math.abs(d.changePercent).toFixed(2)+'%';var cl=e.className.replace(/positive|negative/g,'').trim();e.className=cl+' '+(d.changePercent>=0?'positive':'negative')}})}function r(){fetch(location.origin+'/api/prices/').then(function(r){return r.json()}).then(function(d){u((d.prices||d));if(d.lastUpdated){var _a=document.querySelectorAll('[data-price-asof]');if(_a.length){var _t=new Date(d.lastUpdated);if(!isNaN(_t)){var _s=_t.toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'});for(var _i=0;_i<_a.length;_i++)_a[_i].textContent='Prices as of '+_s+' ET'}}}}).catch(function(e){console.warn('price update:',e.message)})}r();setInterval(r,I)})();
   </script>
 </body>
 </html>`;
