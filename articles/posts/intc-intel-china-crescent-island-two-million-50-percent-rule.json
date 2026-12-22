@@ -1,0 +1,92 @@
+{
+ "slug": "intc-intel-china-crescent-island-two-million-50-percent-rule",
+ "title": "Nvidia Got Locked Out of China. Intel Got a $20 Billion Promise It Can't Ship Yet.",
+ "subtitle": "",
+ "summary": "ByteDance, Alibaba and Tencent have reportedly committed to more than 2 million Intel Crescent Island chips worth $16 billion to $22 billion after Nvidia suspended China shipments — but there are no firm orders yet, mass production starts only in Q2 2027, and export rules may cap China sales.",
+ "format": "explainer",
+ "ticker": "INTC",
+ "tickers": [
+  "INTC"
+ ],
+ "sector": "ai",
+ "sentiment": "neutral",
+ "date": "2026-12-22T16:16:04Z",
+ "featured": false,
+ "premium": false,
+ "bodyHtml": "<p>Intel just won the kind of headline it has chased for a decade — and the market sold it anyway.</p><p>On Tuesday, Reuters reported that ByteDance, Alibaba and Tencent are among the Chinese customers that have committed to buy more than 2 million of Intel's Crescent Island AI chips, a haul one source valued at more than $20 billion. Intel shares were still down about 3.4% in premarket trading, according to StockAnalysis, while Nvidia fell about 4.5%. The demand is real. The chips, factory output and export license to deliver them are not there yet.</p><p>Start with why the opening exists. Nvidia suspended shipments to China of several export-compliant AI chips, including the RTX Pro 5500, amid mounting scrutiny of its adherence to US export controls, Reuters reported last week. Two months ago that lower-powered Nvidia card was in hot demand: ByteDance, Alibaba and Tencent had ordered more than 3 million of them, at a collective sticker price above $35 billion, according to Reuters' October reporting. Intel salespeople are now pitching Crescent Island in private meetings as the alternative, two sources told Reuters, at $8,000 to $11,000 apiece — below the roughly $11,400 Nvidia price Reuters previously reported. At those prices, 2 million Intel chips are worth $16 billion to $22 billion. Intel's entire 2025 revenue was $52.9 billion, so one product line in one country is being talked about at roughly a third of annual sales, in a China AI chip market Nvidia CEO Jensen Huang estimates at about $50 billion a year. Intel has made little headway in AI chips while its server-CPU share fell from over 90% in 2019 to about 60% in 2025, per UBS figures cited by Reuters.</p><p>The product logic is not crazy either. Crescent Island, now marketed as the Intel GPU D-Series, is an inference chip, not a training monster: 1.3 petaflops of FP8 compute, 160GB of LPDDR5X memory on Intel's own card and up to 480GB on partner designs, 1.5 TB/s of memory bandwidth, in a 350W air-cooled card, per Intel's October disclosures reported by ServeTheHome and NAND Research. It skips scarce HBM and bets on huge, cheaper memory for serving large models — exactly what Chinese clouds need if they cannot buy Nvidia's best. China already accounts for more than 20% of Intel's revenue, with Alibaba and Tencent existing customers, and CEO Lip-Bu Tan said last month one unnamed customer had committed to nearly $2.2 billion in orders. This is a buyer-rich market looking for a supplier Washington will tolerate.</p><p>Now the three walls between the promise and the revenue. Wall one: there are no firm orders. Reuters' source was explicit that no firm orders have been placed yet, even as two other people said major Chinese cloud providers have already placed orders of unspecified size. Intel declined to discuss unnamed customers, saying only that it is committed to serving customers worldwide while strictly adhering to applicable laws. ByteDance, Alibaba, Tencent and Nvidia did not respond to Reuters. A commitment at a private meeting is not backlog, and it is certainly not cash.</p><p>Wall two: supply. Intel has told customers it can supply more than 500,000 Crescent Island chips a year and is targeting 1 million, two sources told Reuters, with mass production expected to begin in the second quarter of 2027. Two million chips for China alone would absorb at least two full years of output at the target rate — before a single American customer is served. And American customers matter for more than commercial reasons, which is wall three.</p><p>Wall three is Washington, and it got higher on Monday. The House passed the Export Controls Modernization Act 331 to 0, after the Senate approved it by unanimous consent early Sunday, sending the package to President Trump, Nextgov reported. It would restrict advanced chip exports to countries of concern including China, require location-tracking technology in exported AI chips, and push allies to match US controls on chipmaking equipment. The White House has not said whether Trump will sign it, and chip stocks fell Tuesday morning, with the iShares Semiconductor index and Nvidia down more than 5% premarket, according to Investopedia. The same crackdown that hobbled Nvidia could derail Intel's own ambitions, Reuters noted — and an analysis by The Benchmarque on Tuesday put numbers on how. By its reading of the current rules, the D270's 1.3 petaflops of 8-bit math scores about 10,400 on Commerce's total-processing-performance scale, more than twice the 4,800 threshold that triggers controls, so it needs a license for China. A case-by-case track opened in January covers chips under 21,000 points and 6,500 GB/s of bandwidth, which the D270 fits — but that track requires that performance shipped to China be no more than 50% of what the exporter has shipped to US customers for the same product. On that arithmetic, 2 million cards for China would require 4 million delivered in America first, and at 1 million cards a year of total output, China could receive roughly 333,000 a year — at least six years to fill the reported commitments. The Benchmarque further argues the new bill would write that 50% quota into statute and add a memory-bandwidth test the D270, at 1,500 GB/s, would also trip. Treat that as one outlet's reading of a bill that is not yet law, not as a Commerce ruling. But the direction is unmistakable: Intel cannot simply route around Nvidia's problem, because the problem is the license, not the logo.</p><p>The bull case is that even a fraction of this is transformative. If Intel ships a few hundred thousand Crescent Island chips a year into China at $8,000 to $11,000, that is billions in high-value revenue from a product category where Intel has been an also-ran, validating the D-Series for US buyers too — which, under the 50% rule, is precisely what unlocks more China shipments. The bear case is that the $20 billion figure is a ceiling dressed as a headline: non-firm commitments, a factory ramp that starts in mid-2027, memory supply for 160GB-plus cards, political scrutiny of Tan's China ties — Trump called for his resignation in August 2025 before the US government took a 9.9% stake in Intel — and a Congress that just voted 331 to 0 to tighten the very rules Intel needs loosened. The US government is also both a major Intel shareholder and the referee on its China licenses.</p><p>What to watch is specific. First, whether Trump signs the Export Controls Modernization Act, and how Commerce writes the licensing rules under it. Second, whether Intel confirms any named Crescent Island customer, a firm order, or a China license application — three words that would turn this from a report into revenue: firm, licensed, shipped. Third, US customer traction for the D-Series, because under the current framework American shipments set the ceiling on Chinese ones. Fourth, the Q2 2027 production ramp against the 500,000-to-1-million annual supply talk.</p><p>Nvidia's China problem handed Intel the biggest AI opening of its comeback. Washington's export rules decide how much of it Intel is allowed to collect — and on the math as written, the answer is: slowly, and only after America gets served first.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+ "bottomLine": "ByteDance, Alibaba and Tencent have reportedly committed to more than 2 million Intel Crescent Island chips worth $16 billion to $22 billion after Nvidia suspended China shipments, but with no firm orders, mass production only starting in Q2 2027 at 500,000 to 1 million chips a year, and export rules that may cap China shipments at half of US deliveries, Intel's $20 billion opening is real demand it cannot collect quickly.",
+ "keyTerms": [
+  {
+   "term": "Crescent Island",
+   "definition": "Intel's AI inference GPU, now marketed as the GPU D-Series (first card: D270); 1.3 petaflops FP8, 160GB of LPDDR5X on Intel's card, up to 480GB on partner designs, 350W air-cooled."
+  },
+  {
+   "term": "Inference",
+   "definition": "Running a trained AI model to answer users, as opposed to training it; Crescent Island is built for inference, where large memory capacity matters."
+  },
+  {
+   "term": "Purchase commitment",
+   "definition": "A customer's stated intent to buy; Reuters' source said no firm orders have been placed yet, so the $16 billion to $22 billion is not booked revenue or backlog."
+  },
+  {
+   "term": "Total processing performance (TPP)",
+   "definition": "Commerce's compute score for export controls; The Benchmarque calculates the D270 at about 10,400, above the 4,800 control threshold, so a China license would be required."
+  },
+  {
+   "term": "50% rule",
+   "definition": "A condition of the January case-by-case licensing track, per The Benchmarque's reading: performance shipped to China can be no more than 50% of what the exporter has shipped to US customers for the same product."
+  },
+  {
+   "term": "Export Controls Modernization Act",
+   "definition": "The package the Senate passed by unanimous consent and the House 331 to 0 on December 21, now awaiting President Trump's decision; it would restrict advanced chip exports to China, require chip location tracking, and align allied equipment controls."
+  },
+  {
+   "term": "RTX Pro 5500",
+   "definition": "Nvidia's export-compliant China chip, priced around $11,400, whose shipments Nvidia suspended amid export-control scrutiny, creating Intel's opening."
+  }
+ ],
+ "links": [
+  {
+   "label": "Reuters, December 22, 2026 — ByteDance, Alibaba and Tencent among customers committed to more than 2 million Crescent Island chips potentially worth over $20 billion, no firm orders yet; $8,000–$11,000 pricing versus Nvidia's roughly $11,400; supply of more than 500,000 a year targeting 1 million, mass production Q2 2027; Nvidia suspended RTX Pro 5500 shipments; the three firms had ordered over 3 million RTX Pro 5500 cards worth over $35 billion; China AI chip market about $50 billion a year per Jensen Huang; China over 20% of Intel revenue; server-CPU share about 60% in 2025 versus over 90% in 2019 per UBS; Tan's nearly $2.2 billion unnamed customer commitment; US government 9.9% Intel stake; Intel and customers' comment status",
+   "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+  },
+  {
+   "label": "Nextgov/FCW, December 21, 2026 — House passed the Export Controls Modernization Act 331 to 0 after Senate unanimous consent, sending it to President Trump; AI OVERWATCH, Chip Security (location tracking) and MATCH Act components",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/"
+  },
+  {
+   "label": "Investopedia, December 22, 2026 — chip stocks fell Tuesday premarket after Congress passed the bill, iShares Semiconductor index and Nvidia down more than 5%, Congress to gain oversight of advanced chip export licenses",
+   "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-22-2026-12402346"
+  },
+  {
+   "label": "The Benchmarque, December 22, 2026 — analysis reading the D270 at about 10,400 TPP versus the 4,800 threshold, fitting the January case-by-case track (under 21,000 TPP, 6,500 GB/s) with the 50% of US shipments condition, implying 4 million US cards before 2 million for China and roughly 333,000 China cards a year at 1 million total output; bill would codify the quota and add a 1,400 GB/s memory test",
+   "url": "https://thebenchmarque.com/articles/2026-12-22-intel-crescent-island-china-2-million-50-percent-export-rule-audit"
+  },
+  {
+   "label": "ServeTheHome, October 2026 — Crescent Island / Intel GPU D270 specifications: 1.3 PFLOPS FP8, 160GB LPDDR5X (Intel) to 480GB (ODM), 1.5 TB/s bandwidth, 350W air-cooled PCIe card, customer sampling",
+   "url": "https://www.servethehome.com/intels-crescent-island-ai-server-gpu-gets-a-name-and-specs-meet-the-intel-gpu-d-series/"
+  },
+  {
+   "label": "StockAnalysis, December 22, 2026 — Intel shares down 3.4% premarket and Nvidia down 4.5% on the Reuters report; $16 billion to $22 billion commitment value",
+   "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/"
+  },
+  {
+   "label": "Intel, January 2026 — full-year 2025 revenue $52.9 billion",
+   "url": "https://www.intc.com/news-events/press-releases/detail/1759/intel-reports-fourth-quarter-and-full-year-2025-financial"
+  }
+ ],
+ "tags": [
+  "intc",
+  "intc-intel-china-crescent-island-two-million-50-percent-rule"
+ ],
+ "meta": {
+  "author": "Charles Osi",
+  "estimatedReadTime": "5 min"
+ },
+ "image": {
+  "src": "/img/articles/intc-intel-china-crescent-island-two-million-50-percent-rule.jpg",
+  "fit": "cover",
+  "caption": "Photo: The Signal / AI-generated.",
+  "alt": "Editorial image for 'Nvidia Got Locked Out of China. Intel Got a $20 Billion Promise It Can't Ship Yet.'."
+ }
+}
