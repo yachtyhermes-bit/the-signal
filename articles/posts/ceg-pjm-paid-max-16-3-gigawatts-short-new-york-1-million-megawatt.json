@@ -1,0 +1,92 @@
+{
+ "slug": "ceg-pjm-paid-max-16-3-gigawatts-short-new-york-1-million-megawatt",
+ "title": "America's Biggest Grid Paid the Max and Still Came Up 16.3 Gigawatts Short. New York Just Put a $1 Million Price on a Megawatt.",
+ "subtitle": "",
+ "summary": "PJM's December 22 auction cleared at the $337.83-per-megawatt-day cap yet fell 16,313 megawatts short — more than double the prior two misses — and two days later New York put a $1 million-per-megawatt toll on hyperscale data centers.",
+ "format": "explainer",
+ "ticker": "CEG",
+ "tickers": [
+  "CEG"
+ ],
+ "sector": "ai-power",
+ "sentiment": "neutral",
+ "date": "2026-12-25T16:16:08Z",
+ "featured": false,
+ "premium": false,
+ "bodyHtml": "<p>America's biggest power grid just offered the highest price it is allowed to pay. It still could not buy enough electricity.</p><p>PJM Interconnection, which serves 67 million people across 13 states and Washington, D.C., announced on December 22 that its capacity auction for June 2029 through May 2030 cleared at the federally approved cap of $337.83 per megawatt-day — and still fell 16,313 megawatts short of its reliability requirement. That is 16.3 gigawatts, more than double either of the previous two shortfalls and the third straight miss, leaving an 8.0% reserve margin against a 20.4% target. Two days later, New York Governor Kathy Hochul announced the nation's toughest data-center law, including at least $1 million per megawatt into a community investment fund for hyperscale sites. Read those two headlines together and the AI trade changes shape: the bottleneck is no longer just chips. It is permission to plug in.</p><p>Start with why PJM missed. Forecast peak load for 2029/2030 rose to 171,916 megawatts, about 6,000 megawatts higher than the prior auction, driven primarily — PJM's words — by data-center development. At the same time, supply offered into the auction fell 6,061 megawatts, to 133,534 megawatts, and only 1,344 megawatts of new generation and plant uprates cleared. Demand went up a city's worth. New supply barely showed. PJM President and CEO David Mills said new demand from data centers and electrification is arriving \"twice as fast as the infrastructure can be built to serve it.\"</p><p>The darker twist is where the missing supply went. PJM Chief Operating Officer Stu Bresler said existing plants are being contracted directly to new large customers, \"presumably due to the more lucrative terms of those contracts,\" putting \"additional pressure on reliability and prices.\" Hyperscalers are not only adding load; they are pulling existing plants out of the shared pool. On December 21, Vistra disclosed a 20-year deal to supply Amazon 1,872 megawatts — the entire existing output of its Beaver Valley nuclear plant in Pennsylvania — from January 2027, ramping to full by January 2029. It secures Amazon and adds no new generation to PJM; the proposed 960 megawatts of new small reactors at the site is still a feasibility study.</p><p>That is exactly what PJM's independent watchdog is furious about. Joseph Bowring, president of Monitoring Analytics, told Bloomberg the shortfall is a \"predictable self-inflicted wound\" from connecting large data-center loads without capacity to serve them reliably, and said PJM \"should stop that practice immediately.\" His prescription: every new data center brings its own new generation, or buys through a separate auction that does not dump risk on other customers. Bowring cannot order that, but PJM is developing non-firm service under which large loads without their own capacity disconnect in a shortage before homes lose power, plus a March backstop procurement if FERC approves. FERC rejected an earlier curtailment plan in October, so none of this is settled yet.</p><p>New York just showed what settled looks like. Hochul's announcement says data centers of 20 megawatts or more must get at least 70% of their energy from renewables by 2040 and lose state sales-tax breaks. At 36 megawatts and up, developers must hold at least two public hearings in each host community, sign a legally binding community-benefits agreement before state environmental permits, and contribute at least $1 million per megawatt of power usage to a community investment fund. A 100-megawatt campus would owe at least $100 million before buying a server, a gigawatt site at least $1 billion, if the charge applies once on full capacity — timing is unspecified. Sponsors say the hyperscale moratorium runs through end-2027. Caution: reporting says the 36-megawatt and $1 million terms sit in a chapter amendment expected in January, so they are an announced agreement, not yet final statutory text.</p><p>For listed generators, the auction is a price signal wearing a cap. The $16.2 billion auction would have totaled about $32.4 billion without the cap, with prices near $594.48 per megawatt-day across most of the region, according to PJM's own simulation as reported by StockAnalysis. Constellation Energy cleared 18,625 megawatts — roughly $2.3 billion of annual capacity revenue at the capped price, starting June 2029. Vistra cleared 12,529 megawatts, about $1.5 billion. Talen cleared 7,827 megawatts, about $965 million, excluding roughly 2.9 gigawatts already committed under separate agreements. This was the last auction under the current price collar — the real investor question is whether scarcity gets paid when the cap comes off, or regulators build a new ceiling. PJM says the cap is already below bilateral prices and far below new-build cost. That gap is why Amazon signs for a whole nuclear plant while the shared auction comes up short.</p><p>Now the bear case, because it is real. This is a projection for 2029, not a blackout notice. PJM says it expects to meet demand under normal conditions in 2029/2030, and final reserves will not be known until just before the delivery year. Part of the shortfall is accounting: lower accreditation shrinks counted supply, and the cap discouraged offers that might return at higher prices. Load forecasts can overstate reality if one project shops multiple sites. The backstop, faster interconnection and bring-your-own-power rules could close much of the gap before 2029, and developers can route around New York to Texas. Auction revenue also starts only in June 2029, and backlash over household bills — PJM sought emergency Energy Department orders nine times this year and warns of possible controlled outages as early as summer 2027 — could produce new price controls instead of scarcity profits.</p><p>What to watch is specific. First, FERC: does it approve PJM's March backstop procurement, and the revised non-firm service that puts data centers first in line for cuts? Second, Albany in January: does the chapter amendment lock in 36 megawatts and $1 million per megawatt as written? Third, the bilateral tape: every whole-plant deal like Amazon–Beaver Valley is good for the seller, good for the buyer, and bad for the shared pool — count how many more sign before summer. Fourth, whether other PJM states copy New York's per-megawatt toll. Fifth, Constellation, Vistra and Talen disclosures on how much capacity they keep in the auction versus sell directly to hyperscalers at uncapped prices.</p><p>The AI buildout spent three years arguing about chips. This week, America's largest grid paid the maximum, came up 16.3 gigawatts short, and its watchdog said stop plugging in data centers you cannot power — while New York put a $1 million toll on every megawatt. The scarce asset is no longer compute. It is a grid connection somebody else has not already bought.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+ "bottomLine": "PJM's December 22 auction cleared at the $337.83-per-megawatt-day cap yet fell 16,313 megawatts short of its reliability requirement — more than double the prior two misses — as data-center load forecasts rose about 6,000 megawatts and existing plants signed direct hyperscaler deals like Amazon's 20-year, 1,872-megawatt Beaver Valley contract, while New York announced at least $1 million per megawatt for hyperscale sites, making grid access, not chips, the AI buildout's binding constraint, though PJM still expects to meet normal demand and the toughest New York terms await a January amendment.",
+ "keyTerms": [
+  {
+   "term": "Capacity auction",
+   "definition": "A forward market where generators are paid to be available in a future year; PJM's 2029/2030 auction cleared at the $337.83-per-megawatt-day cap and still missed by 16,313 megawatts."
+  },
+  {
+   "term": "Reliability requirement",
+   "definition": "The capacity PJM says it needs to keep shortage risk near one day in ten years; the secured reserve margin was 8.0% against a 20.4% target."
+  },
+  {
+   "term": "Bilateral contract",
+   "definition": "A direct deal between a plant and a big customer outside the auction; PJM says these pull existing supply out of the shared pool, as with Amazon's 1,872-megawatt Beaver Valley deal."
+  },
+  {
+   "term": "Non-firm service",
+   "definition": "Grid service that can be cut first in a shortage; PJM proposes it for new large loads that do not bring their own new capacity."
+  },
+  {
+   "term": "Backstop procurement",
+   "definition": "A supplemental auction to buy extra capacity; PJM wants one starting in March, subject to FERC approval."
+  },
+  {
+   "term": "Accreditation",
+   "definition": "How much of a plant's output the grid counts on at peak risk; lower accreditation shrank PJM's counted supply even where plants still exist."
+  },
+  {
+   "term": "Hyperscale",
+   "definition": "Very large data centers; New York's announced agreement sets the line at 36 megawatts, with at least $1 million per megawatt to a community fund."
+  }
+ ],
+ "links": [
+  {
+   "label": "PJM Interconnection, December 22, 2026 — 2029/2030 auction secured 131,466 MW, fell 16,313 MW short of the reliability requirement, more than double the prior two shortfalls; prices at the $337.83/MW-day cap; peak forecast 171,916 MW, about 6,000 MW higher, driven primarily by data centers; offered supply down 6,061 MW; only 1,344 MW of new generation and uprates cleared; reserve margin 8.0% versus 20.4% target; existing plants contracting directly to large customers; March backstop and non-firm service proposed; nine emergency Energy Department orders this year; controlled outages possible as early as summer 2027; expects to meet demand under normal conditions",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+  },
+  {
+   "label": "Governor Kathy Hochul, New York State, December 24, 2026 — signed data-center protections; 20 MW-plus sites need 70% renewable energy by 2040 and lose state sales-tax breaks; 36 MW-plus sites need two public hearings per host community, a binding benefits agreement, and at least $1 million per megawatt to a community investment fund; moratorium extended six months after the environmental review, sponsors say through end of 2027",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+  },
+  {
+   "label": "StockAnalysis, December 23, 2026 — shortfall about 10% of the reliability standard; without the cap PJM estimates $594.48/MW-day in most of the region and a $32.4 billion total versus $16.2 billion capped; Constellation cleared 18,625 MW (about $2.3 billion), Vistra 12,529 MW (about $1.5 billion), Talen 7,827 MW (about $965 million); last auction under the current cap",
+   "url": "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
+  },
+  {
+   "label": "FinWire via Bloomberg reporting, December 23, 2026 — Monitoring Analytics president Joseph Bowring calls the shortfall a predictable self-inflicted wound, urges PJM to stop connecting large data centers it cannot serve reliably, and wants new data centers to bring their own generation or buy through a separate auction that shields other customers",
+   "url": "https://finwire.io/news/stock-markets-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports"
+  },
+  {
+   "label": "Vistra Form 8-K, December 21, 2026 — 20-year agreement to supply Amazon 1,872 MW of carbon-free energy, capacity and attributes from the Beaver Valley nuclear plant, beginning January 1, 2027 and ramping to the full amount by January 1, 2029",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm"
+  },
+  {
+   "label": "TechTimes, December 24, 2026 — FERC rejected PJM's earlier data-center curtailment plan in October over state authority and discrimination concerns; revised filing tentatively targeted for end of January; controlled-outage warning names parts of Maryland, Washington, D.C. and Northern Virginia as early as summer 2027",
+   "url": "https://www.techtimes.com/articles/332972/20261224/data-center-power-cuts-spare-homes-unapproved-pjm-grid-auction-falls-16-gw-short.htm"
+  },
+  {
+   "label": "QuantumRun, December 25, 2026 — the signed bill is the June version (Chapter 595); the 36 MW threshold and $1 million-per-megawatt terms are in an agreed chapter amendment lawmakers are expected to take up in January, so those terms are a commitment, not yet final law; a 100 MW site would owe at least $100 million at that rate",
+   "url": "https://www.quantumrun.com/new-york-governor-signs-law-restricting-development-of-large-data-centers/"
+  }
+ ],
+ "tags": [
+  "ceg",
+  "ceg-pjm-paid-max-16-3-gigawatts-short-new-york-1-million-megawatt"
+ ],
+ "meta": {
+  "author": "Charles Osi",
+  "estimatedReadTime": "5 min"
+ },
+ "image": {
+  "src": "/img/articles/ceg-pjm-paid-max-16-3-gigawatts-short-new-york-1-million-megawatt.jpg",
+  "fit": "cover",
+  "caption": "Photo: The Signal / AI-generated.",
+  "alt": "Editorial image for 'America's Biggest Grid Paid the Max and Still Came Up 16.3 Gigawatts Short. New York Just Put a $1 Million Price on a Megawatt.'."
+ }
+}
