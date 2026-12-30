@@ -1,0 +1,84 @@
+{
+  "slug": "nvda-google-tpu-output-match-nvidia-meta-crux-2027",
+  "title": "Google Is About to Make as Many AI Chips as Nvidia. Meta Already Took Most of the First Batch.",
+  "subtitle": "",
+  "summary": "Reuters reported December 29 that Google expects its AI chip production volumes to roughly match Nvidia's in 2027 and that Meta has agreed to lease most of Crux AI's 2027 Google TPU capacity — about 375 megawatts of Crux's 500-megawatt target on Bloomberg's earlier reporting — cracking Nvidia's allo",
+  "format": "explainer",
+  "ticker": "NVDA",
+  "tickers": [
+    "NVDA"
+  ],
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-30T16:16:10Z",
+  "featured": false,
+  "premium": false,
+  "bodyHtml": "<p>For three years, the AI trade had one toll booth. If you wanted to train a frontier model, you queued for Nvidia, paid Nvidia's price, and were careful not to upset Nvidia — because, as Reuters reported December 29, buyers feared that dealing with a rival could jeopardize their access to the chips they could not live without. That fear is the moat. And this week, Reuters reported, it cracked in public: Google expects its AI chip production volumes at contract manufacturers such as TSMC to roughly match Nvidia's next year, according to two people familiar with its plans, and Meta — one of Nvidia's biggest customers — has agreed to lease most of the 2027 capacity for Google's tensor processing units held by Crux AI, the Google- and Blackstone-backed joint venture, according to another person familiar with the plans. Google and Crux declined to comment; Nvidia and Meta did not respond. One industry executive who regularly speaks with chip distributors called the competitive ramifications \"an earthquake.\"</p><p>Read that again, because the numbers behind it are not small. Bloomberg reported on December 2 that Meta was close to leasing roughly 375 megawatts of Google TPU capacity from Crux AI on a discussed five-year term worth tens of billions of dollars, plus a separate capacity deal directly with Google Cloud also worth tens of billions. Crux, launched publicly in September 2026 with a $5 billion initial equity commitment from Blackstone, aims to bring about 500 megawatts of TPU capacity online in 2027. Meta's reported 375 megawatts would absorb about three-quarters of that first year before a single smaller customer gets a slot. Evercore ISI has estimated Google's TPU sales to outside buyers could reach $75 billion sometime in 2027, per TheStreet's account of the estimate. That is not a science project. That is a second supplier at Nvidia scale, with an anchor tenant.</p><p>Why does volume parity matter more than a benchmark? Because Nvidia's power was never only performance. It was allocation. When one vendor controls the scarce input, customers do not negotiate; they audition. Reuters' interviews with a dozen industry executives and political strategists found that just a year ago buyers were reluctant to even discuss alternatives openly, and that Nvidia had a reputation for rewarding loyalty. Now alternatives from AMD and Google are, in one distributor-facing executive's words, increasingly on the table, new AI-assisted software is making it easier to depend less on Nvidia's CUDA platform, and some Nvidia distributors are seeing more order cancellations — a mix, that executive said, of leadership upheaval, congressional scrutiny over chips diverted to China, and tightening financing. Microsoft's commercial chief Judson Althoff said it plainly in November: Nvidia is a \"good partner,\" but \"we don't want to be beholden to any one provider.\"</p><p>The software wall is lowering at the same time. CUDA's two decades of libraries and developer habit are why switching used to mean rewriting kernels for months. Google and Meta's TorchTPU, released as open source in October, lets existing PyTorch workloads run natively on TPUs — the framework most AI teams already write in. That does not erase CUDA's lead, and specialized workloads still need heavy optimization. But it changes the procurement conversation from \"we can't move\" to \"what's your price?\" Once a buyer can credibly threaten to move a training run, the toll booth has to compete on tolls.</p><p>Now the counterpoint, and it is formidable. Matching Nvidia's unit volume is not matching Nvidia's revenue, margin, or system. A large share of Google's TPU output still serves Google itself, TPUs are not sold at Nvidia's rack-scale prices, and neither Google nor Meta has confirmed the lease terms Reuters and Bloomberg reported. Nvidia, for its part, says demand still exceeds supply and expects revenue to grow about 75% in its coming fiscal year, likely above $700 billion, with a $130 billion guide for the current quarter. Its partnerships with Intel, Marvell and Coherent are unlikely to unravel, three people told Reuters. SemiAnalysis' Doug O'Laughlin warned that expecting a gentler Nvidia is like asking Jensen Huang \"to change his name to AMD.\" And the stock has already paid for a lot of fear: Nvidia slipped about 1.2% on December 29 and is down roughly 25% for 2026, about 41% below its record close. The earthquake, in other words, is partly in the price — while the $700 billion revenue expectation is not yet in the bank.</p><p>There is also a darker variable investors cannot model cleanly: the man. Reuters' December 29 report sits inside a month of turmoil — Huang's abrupt resignation and reinstatement as CEO 11 days later, congressional hearings in which senators openly questioned his credibility, and probes that six people interviewed said could last a year or longer. Huang told a late-December podcast he is \"100% back\" and innovation is accelerating. Maybe. But a moat built partly on one founder's allocation power is more fragile when that founder is fighting Washington and his customers are signing leases with his rival in the same month.</p><p>So the argument is not whether Google becomes Nvidia in 2027. It will not. The argument is whether Nvidia still gets to act like the only supplier while Google manufactures at the same volume, Meta rents three-quarters of Crux's first-year TPU capacity, and every hyperscaler now has a second quote to wave in a negotiation. Watch three things: whether Meta or Google confirms the Crux lease and its size; whether Nvidia's February results hold the 75% growth line and the $130 billion quarter without distributor cancellations spreading; and whether TPU capacity shows up in other buyers' capex plans, because one anchor tenant is a deal, but three is a market.</p><p>The toll booth is still standing, and it still collects more than anyone else. But for the first time, there is a second road being paved at the same scale — and Meta just bought most of the first year's lanes.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+  "bottomLine": "Reuters reported December 29 that Google expects its AI chip production volumes to roughly match Nvidia's in 2027 and that Meta has agreed to lease most of Crux AI's 2027 Google TPU capacity — about 375 megawatts of Crux's 500-megawatt target on Bloomberg's earlier reporting — cracking Nvidia's allocation moat even as Nvidia still guides to roughly 75% revenue growth above $700 billion and its stock sits about 25% lower for 2026.",
+  "keyTerms": [
+    {
+      "term": "TPU (tensor processing unit)",
+      "definition": "Google's homegrown AI accelerator chip, now sold and leased beyond Google's own data centers."
+    },
+    {
+      "term": "Crux AI",
+      "definition": "Google- and Blackstone-backed venture renting TPU capacity to third parties; it targets about 500 megawatts online in 2027."
+    },
+    {
+      "term": "CUDA",
+      "definition": "Nvidia's proprietary software platform; its libraries and developer habit make switching to rival chips costly."
+    },
+    {
+      "term": "Allocation moat",
+      "definition": "Pricing power from controlling a scarce supply customers fear losing access to."
+    },
+    {
+      "term": "TorchTPU",
+      "definition": "Open-source software from Google and Meta letting PyTorch workloads run natively on TPUs."
+    },
+    {
+      "term": "Megawatt (MW)",
+      "definition": "A measure of power capacity; Meta's reported 375 MW Crux lease is about 75% of Crux's 2027 target."
+    },
+    {
+      "term": "Contract manufacturer",
+      "definition": "A foundry such as TSMC that fabricates chips designed by others."
+    }
+  ],
+  "links": [
+    {
+      "label": "Reuters, December 29, 2026 — Google expects AI chip production volumes at contract manufacturers such as TSMC to roughly match Nvidia's next year (two people familiar); Meta agreed to lease most of Crux AI's 2027 TPU capacity (another person familiar); buyers a year ago feared jeopardizing Nvidia access; AMD and Google alternatives increasingly on the table; AI-assisted software easing CUDA dependence; some distributors seeing more cancellations; Nvidia demand exceeds supply, expects about 75% revenue growth likely above $700 billion; Intel, Marvell and Coherent arrangements unlikely to unravel; Microsoft's Judson Althoff, \"we don't want to be beholden to any one provider\"; Huang reinstated 11 days after resigning, probes could last a year or longer, \"100% back\" podcast quote; SemiAnalysis' Doug O'Laughlin quote",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+    },
+    {
+      "label": "Silicon Report on Bloomberg, December 2026 — Meta close to leasing about 375 MW of Google TPUs from Crux AI, about 75% of Crux's 500 MW 2027 target, five-year term worth tens of billions, plus a separate Google Cloud deal; Blackstone $5 billion initial equity commitment; Google to supply TPUs, software and services",
+      "url": "https://www.siliconreport.com/meta-nears-deal-to-lease-about-375mw-of-google-tpus-bloomberg-reports"
+    },
+    {
+      "label": "TheStreet, December 2026 — Crux AI backed by Blackstone and Alphabet, first 500 MW planned for 2027; Evercore ISI estimate that Google TPU sales to other purchasers might reach $75 billion sometime in 2027",
+      "url": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider"
+    },
+    {
+      "label": "CoinPaper, December 2026 — TorchTPU open-source platform from Google and Meta letting PyTorch workloads run natively on TPUs, released October 20; CUDA software advantage and switching barriers",
+      "url": "https://coinpaper.com/41566/nvidia-s-customers-turn-to-google-and-amd-chips-is-cuda-losing-its-moat"
+    },
+    {
+      "label": "Chip Dispatch, December 30, 2026 — Nvidia closed December 29 at $140.11, down 1.23% on the day and 24.9% for the year; growth forecast raised to 75%, likely more than $700 billion revenue; current-quarter guide $130 billion plus or minus 3%",
+      "url": "https://chipdispatch.com/articles/distributor-cancellations-hit-nvidia-while-it-carries-390b-in-orders"
+    }
+  ],
+  "tags": [
+    "nvda",
+    "nvda-google-tpu-output-match-nvidia-meta-crux-2027"
+  ],
+  "meta": {
+    "author": "Charles Osi",
+    "estimatedReadTime": "4 min"
+  },
+  "image": {
+    "src": "/img/articles/nvda-google-tpu-output-match-nvidia-meta-crux-2027.jpg",
+    "fit": "cover",
+    "caption": "Photo: The Signal / AI-generated.",
+    "alt": "Editorial image for 'Google Is About to Make as Many AI Chips as Nvidia. Meta Already Took Most of the First Batch.'."
+  }
+}
