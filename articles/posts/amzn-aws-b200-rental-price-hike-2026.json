@@ -1,0 +1,161 @@
+{
+  "slug": "amzn-aws-b200-rental-price-hike-2026",
+  "title": "Amazon's Cloud Has Raised AI Chip Rent Four Times in Twelve Months",
+  "subtitle": "A fourth price increase in twelve months tests whether computing power is actually getting cheaper",
+  "summary": "Amazon Web Services is lifting reservation prices for Nvidia B200 instances by another ten percent in January, taking the list rate roughly two-thirds above its December 2025 level. The quiet price increases offer concrete evidence of cloud pricing power just as Wall Street questions whether hundreds of billions in data center spending can ever generate a return.",
+  "ticker": "AMZN",
+  "tickerName": "Amazon",
+  "company": "Amazon.com, Inc.",
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2026-12-31T15:08:44Z",
+  "price": 271.84,
+  "featured": false,
+  "premium": false,
+  "image": {
+    "src": "/img/articles/amzn-aws-b200-rental-price-hike-2026.jpg",
+    "fit": "cover",
+    "caption": "An engineer inspects an open rack of GPU servers in a data-center aisle. AWS re-prices its reserved accelerator capacity every month. Image: The Signal / AI-generated.",
+    "alt": "Documentary photograph of a technician kneeling beside an open black server rack in a long data-center aisle, flashlight in hand, finned heat sinks and coolant hoses visible inside the chassis."
+  },
+  "tags": [
+    "AMZN",
+    "Amazon",
+    "AWS",
+    "Nvidia",
+    "B200",
+    "GPU rental pricing",
+    "EC2 Capacity Blocks",
+    "AI capex",
+    "free cash flow",
+    "CoreWeave",
+    "Trainium",
+    "cloud pricing"
+  ],
+  "links": [
+    {
+      "label": "AWS, EC2 Capacity Blocks for ML pricing page, read Dec. 31 \u2014 the Jan. 7, 2027 notice raising P6-B200 to $15.629 per accelerator-hour in every region except Mumbai and Hyderabad; today's rate table (\u2192)",
+      "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "label": "Archived AWS pricing page, Dec. 24, 2025 \u2014 P6-B200 listed at $9.36 per accelerator-hour ($74.88 per 8-GPU instance); P5 H100 at $3.933 \u2192",
+      "url": "http://web.archive.org/web/20251224105824/https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "label": "Archived AWS pricing page, Jul. 4, 2026 \u2014 notice of $12.355 effective July 7, 2026, under the earlier 'dynamic ... updated periodically' wording \u2192",
+      "url": "http://web.archive.org/web/20260704092824/https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "label": "Archived AWS pricing page, Oct. 1, 2026 \u2014 notice of $14.208 effective October 7, 2026 (table still showing the prior rate) \u2192",
+      "url": "http://web.archive.org/web/20261001113914/https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "label": "Archived AWS pricing page, Dec. 24, 2026 \u2014 $14.208 in the live table with the January 7, 2027 notice already posted \u2192",
+      "url": "http://web.archive.org/web/20261224093632/https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "label": "Amazon Q3 2026 earnings release (Form 8-K exhibit 99.1), Oct. 29, 2026 \u2014 AWS net sales $45.98B, +39.3%; AWS operating income $17.77B; TTM free cash flow outflow of $42.4B; 2026 capex guidance \u2192",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm"
+    },
+    {
+      "label": "Amazon Q3 2026 Form 10-Q \u2014 Q3 cash capital expenditures of $75.9B, and 'We expect cash capital expenditures to meaningfully increase in 2027' \u2192",
+      "url": "https://www.stocktitan.net/sec-filings/AMZN/10-q-amazon-com-inc-quarterly-earnings-report-0886894d9c78.html"
+    },
+    {
+      "label": "CNBC, Amazon Q3 2026 earnings report, Oct. 29, 2026 \u2014 capital expenditures of $77.3B against a Street estimate near $58.7B \u2192",
+      "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html"
+    },
+    {
+      "label": "Amazon newsroom, Oct. 30, 2026 \u2014 Jassy on the Q3 call: '$578 billion' backlog, an AI accelerator 'about every 14 seconds', customers 'gobbling it up', 'heightened component costs (like memory)' \u2192",
+      "url": "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings"
+    },
+    {
+      "label": "AWS EC2 Capacity Blocks documentation \u2014 reservations are booked ahead and are non-cancellable \u2192",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html"
+    },
+    {
+      "label": "CoreWeave pricing page, read Dec. 31 \u2014 8-GPU HGX B200 at $115.04 per hour on demand ($14.38 per GPU-hour); spot at $40.08 an hour \u2192",
+      "url": "https://www.coreweave.com/pricing"
+    },
+    {
+      "label": "Lambda pricing page, read Dec. 31 \u2014 HGX B200 self-serve instances at $7.69 per GPU-hour; 1-Click Clusters at $9.86, $9.36 and $8.87 per GPU-hour \u2192",
+      "url": "https://www.lambda.ai/pricing"
+    },
+    {
+      "label": "TrendForce, Dec. 29, 2026 \u2014 first-quarter 2027 DRAM contract prices seen up 3-8% sequentially, NAND contract prices down 3-8% \u2192",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+    },
+    {
+      "label": "Reuters via StreetInsider, Dec. 31, 2026 \u2014 the S&P 500 on track for its weakest year since 2022 and a fourth straight monthly decline \u2192",
+      "url": "https://www.streetinsider.com/Reuters/Wall+St+headed+for+weakest+year+since+2022+as+AI+jitters%2C+rate+hikes+dent+appetite/27529225.html"
+    },
+    {
+      "label": "TokenPost, Dec. 30, 2026 \u2014 Amazon to raise the Nvidia B200 reservation rate 10% in most AWS regions \u2192",
+      "url": "https://www.tokenpost.com/news/technology/83749"
+    }
+  ],
+  "bodyHtml": "<p>While Wall Street spent the final weeks of 2026 panicking that tech giants are torching cash on artificial intelligence infrastructure, Amazon just quietly raised the rent. Effective January 7, Amazon Web Services is lifting the hourly reservation rate for its premier Nvidia B200 accelerators to $15.629 per chip. That is a 10% jump from its autumn rate, marking the fourth time in twelve months that the cloud giant has marked up the same silicon.</p><p>Strip away the enterprise acronyms, and Amazon's cloud business is essentially the world's most powerful utility landlord. AWS buys warehouses of servers, wires up gigawatts of power and liquid cooling, and rents out computing muscle by the hour to startups, Fortune 500 banks, and government agencies. If you stream a movie, book a flight, or ping an AI chatbot, you are almost certainly paying rent to Amazon's digital real estate. Today, AWS generates nearly a quarter of Amazon's revenue and nearly two-thirds of its operating income.</p><div class=\"stats-card\"><div class=\"stats-card-title\">The Numbers That Matter</div><table class=\"stats-table\"><tr><td class=\"stat-label\">Price <span class=\"stats-live-badge\">LIVE</span></td><td class=\"stat-value\" data-live-ticker=\"AMZN\" data-live-field=\"price\">$271.84</td></tr><tr><td class=\"stat-label\">Market Cap</td><td class=\"stat-value\">$2.94T</td></tr><tr><td class=\"stat-label\">Forward P/E</td><td class=\"stat-value\">24.9x</td></tr><tr><td class=\"stat-label\">Total Revenue (TTM)</td><td class=\"stat-value\">$797.5B</td></tr><tr><td class=\"stat-label\">52-Week Low</td><td class=\"stat-value\">$196.00</td></tr><tr><td class=\"stat-label\">52-Week High</td><td class=\"stat-value\">$287.20</td></tr><tr><td class=\"stat-label\">Analyst Consensus</td><td class=\"stat-value\">Strong Buy (61 analysts)</td></tr><tr><td class=\"stat-label\">Analyst Target Mean</td><td class=\"stat-value\">$327.20</td></tr></table><div class=\"stats-card-note\">Price refreshes live \u00b7 All other figures as of Dec 31, 2026</div></div><p>In tech, software gets cheaper and hardware follows a brutal deflation curve. Yet AWS's list prices show that scarcity still rules the datacenter floor. Under its EC2 Capacity Blocks program, developers must buy computing time upfront in locked, non-cancellable windows. A year ago, renting an accelerator hour on that B200 rack ran $9.36. With the January bump, an eight-chip server will cost about $125 an hour, or roughly $21,005 to run for a single week. Older H100 reservations climbed roughly 52% over the same stretch.</p><p>This pricing power sits at the very core of the AI buildout. Skeptics argue that cloud providers are merely middlemen caught in a hardware arms race, but Amazon is charging a premium that smaller rivals cannot touch. After January 7, Amazon's locked-in B200 reservation rate will sit about 9% above CoreWeave's flexible on-demand price and roughly double Lambda's self-serve tier. Enterprise customers are willing to pay that markup because Amazon controls the networking, the enterprise security, and the reliable power grid that boutique clouds struggle to guarantee.</p><p>For Amazon's equity, the rental escalator changes the math on an eye-watering spending spree. The company burned through $75.9 billion in cash capital expenditures in the third quarter alone. It guides full-year capex to approximately $220 billion, and trailing twelve-month free cash flow has swung to an outflow of $42.4 billion. To trigger an equity re-rate, that capital spending needs to crest while AWS revenue growth holds above the 40% threshold Chief Executive Andy Jassy has projected through 2028. Raising prices while volume surges proves depreciation charges will land against an expanding top line. The backlog hit $578 billion, and Jassy says Amazon installs an AI accelerator about every 14 seconds.</p><p>The short seller's rebuttal is that these hikes are an act of necessity rather than strength. Amazon is spending roughly 1.3 times its operating cash flow on property and equipment, and its regulatory filings explicitly warn that capital expenditures will meaningfully increase again in 2027. Charging double the merchant market for non-cancellable compute is practically an open invitation for clients to defect to specialized rivals. The other exit is custom silicon: Google's TPUs, or Amazon's own Trainium3, which rents for less than a third of the Blackwell rate. And the monthly price escalator runs both ways: the percentage steps are already cooling down from 20% in July to 10% in January, and memory component cost inflation is decelerating. The moment hardware supplies catch up to demand, the same automatic pricing formula that engineered this climb will force Amazon to slash its rack rates.</p><p>What we are watching now is the next AWS capacity pricing update, due in January. After that comes fourth-quarter results in early February, to see if cloud revenue acceleration can outrun the mounting depreciation bill.</p><p>Rent in the cloud moves faster than quarterly earnings calls, and for now, the landlord is still in complete control.</p><p class=\"disclosure\">Disclosure: The Signal holds no position in AMZN. Positions may change. This is not financial advice.</p>",
+  "meta": {
+    "author": "Charles Osi",
+    "estimatedReadTime": "4 min",
+    "keyMetrics": {
+      "Price": 271.84,
+      "Market Cap": "$2.94T",
+      "Forward P/E": "24.9x",
+      "Total Revenue (TTM)": "$797.5B",
+      "52-Week Low": 196.0,
+      "52-Week High": 287.2,
+      "Analyst Consensus": "Strong Buy (61 analysts)",
+      "Analyst Target Mean": 327.2
+    },
+    "editorialTags": [
+      "amzn",
+      "amazon",
+      "aws",
+      "nvidia",
+      "b200",
+      "gpu-pricing",
+      "capacity-blocks",
+      "ai-capex",
+      "free-cash-flow",
+      "coreweave",
+      "trainium",
+      "cloud-pricing"
+    ],
+    "seoKeywords": [
+      "Amazon stock",
+      "AMZN stock",
+      "AWS price increase",
+      "AWS B200 pricing",
+      "EC2 Capacity Blocks price",
+      "Nvidia B200 rental price",
+      "AWS capex 2027",
+      "Amazon free cash flow",
+      "GPU rental prices rising",
+      "AWS Trainium3 price"
+    ],
+    "relatedTickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "sourceLinks": [
+      "https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "http://web.archive.org/web/20251224105824/https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "http://web.archive.org/web/20260704092824/https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "http://web.archive.org/web/20261001113914/https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "http://web.archive.org/web/20261224093632/https://aws.amazon.com/ec2/capacityblocks/pricing/",
+      "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+      "https://www.stocktitan.net/sec-filings/AMZN/10-q-amazon-com-inc-quarterly-earnings-report-0886894d9c78.html",
+      "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
+      "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+      "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html",
+      "https://www.coreweave.com/pricing",
+      "https://www.lambda.ai/pricing",
+      "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "https://www.streetinsider.com/Reuters/Wall+St+headed+for+weakest+year+since+2022+as+AI+jitters%2C+rate+hikes+dent+appetite/27529225.html",
+      "https://www.tokenpost.com/news/technology/83749"
+    ]
+  }
+}
