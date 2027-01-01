@@ -1,0 +1,84 @@
+{
+  "slug": "spcx-grok-5-60-claude-opus-65-anthropic-audit-120-billion-compute",
+  "title": "Grok 5 Landed Five Points Behind Claude. Anthropic Now Audits How SpaceX Uses It.",
+  "subtitle": "",
+  "summary": "Grok 5's December 31 beta scored 60 on the Artificial Analysis Intelligence Index, up from 34 but behind Claude Opus 5.6 at 65 — a day after the Times reported SpaceX trained Grok on Claude outputs and Anthropic won audit rights.",
+  "format": "explainer",
+  "ticker": "SPCX",
+  "tickers": [
+    "SPCX"
+  ],
+  "sector": "ai",
+  "sentiment": "neutral",
+  "date": "2027-01-01T16:16:28Z",
+  "featured": false,
+  "premium": false,
+  "bodyHtml": "<p>SpaceX just shipped its best model ever, and the scoreboard still belongs to the rival it was accused of copying. On December 31, SpaceX Super Intelligence launched Grok 5 in beta, and Artificial Analysis scored it 60 on its Intelligence Index — a huge jump from Grok 4.7's 34, good enough to edge Google's Gemini 4 Neon at 59, but still behind OpenAI's GPT-6.3 Astra at 61 and Anthropic's Claude Opus 5.6 at 65. One day earlier, the New York Times reported that SpaceX engineers had spent more than a year using Anthropic's Claude to help train Grok, that Anthropic complained, and that the settlement left Anthropic with something no benchmark can measure: the right to audit how SpaceX uses its models. That is the real story of this week. The model race is no longer just about who scores highest. It is about who gets to inspect the other guy's training pipeline.</p><p>Start with what Grok 5 actually is, because the jump is real. A 26-point gain on the Artificial Analysis index in one generation is not marketing fluff, and SpaceX says Grok 5 beats every other frontier model on its own SpaceX and Tesla engineering benchmarks. It is also cheap where it counts: Digital Trends reported a CodeBench coding cost of $4.27 per task for Grok 5 against $15.62 for Opus 5.6, with API fees cut in half during the beta. Access is the catch — invite-only beta testers and $200-a-month Ultra subscribers for now — and SpaceX's own benchmarking still shows Opus 5.6 ahead on legal work and harder reasoning. So Grok 5 is simultaneously a comeback and a confession: SpaceX is finally in the top tier, and the top of that tier is still Claude.</p><p>Now the uncomfortable part. The Times report, published December 30 and built on interviews with more than a dozen current and former SpaceX employees plus internal documents, says engineers compared Grok's answers with Claude's and at times fed Claude's responses into Grok's training — distillation, the practice of training one model on a stronger model's outputs, which Anthropic's terms prohibit. One project reportedly aimed to collect one million step-by-step examples of Claude completing coding tasks, roughly half a trillion tokens, and stopped after about 100,000. When Anthropic's senior leaders learned the extent of it and complained to SpaceX leadership, access was disabled, projects involving hundreds of data-labeling workers were halted, Tesla engineers lost Claude and got it back within days, the SpaceX engineers who trained Grok were permanently cut off, and Anthropic gained audit rights over SpaceX's model use. Neither SpaceX, Tesla, nor Anthropic commented to the Times, and the account rests on anonymous sources — treat it as a well-sourced report, not a court finding.</p><p>Elon Musk's response is where investors should slow down. He did not deny that Anthropic examples touched Grok's training. He argued scale: Grok trains on roughly 130 trillion tokens, so \"some microscopic number of Anthropic coding examples is irrelevant.\" He said he was the one who briefly cut Anthropic off at SpaceX and Tesla over \"tainted data,\" restored access within days, and that Tesla signed a long-term usage agreement with Anthropic the previous week, calling the relationship \"very positive.\" No filing has put a price, length, or scope on that Tesla deal. And his framing merges two different questions: Anthropic's standard commercial terms let customers own what goes in and what comes out, but not use the outputs to train a competing model without permission. Ownership of your data was never the dispute. Permission to train on the teacher's answers is.</p><p>Here is why neither side can simply walk away: Anthropic is SpaceX's biggest customer. Anthropic's IPO filing shows it agreed to spend up to $120.5 billion on SpaceX compute through 2029 — about $3.1 billion a month once all capacity is delivered, which it expected in December. That $120.5 billion is a ceiling, not a minimum, and after initial non-cancelable periods ending in January and March 2027, either side can cancel on 90 days' notice. Read those two facts together and the power balance flips. SpaceX's largest disclosed revenue contract can be exited by the very company that now holds audit rights over how SpaceX uses Claude — starting this month. Citi, in a forecast reported by AInvest, expects Anthropic to leave the SpaceX capacity by the third quarter of 2027 and estimates Anthropic pays roughly $40 billion per gigawatt-year, nearly triple what a cloud partner would charge. That is an analyst forecast, not an announcement, but it names the risk precisely: SpaceX built five-year GPU financing against a customer contract with a 90-day exit.</p><p>The bear case writes itself, so steelman the other side. Distillation is, by the Times' own description, a widespread industry practice that most terms of service prohibit — SpaceX is accused of doing what much of the industry quietly does, and Musk testified in April that his AI company had \"partly\" used distillation on OpenAI's models, so none of this is a secret capability. Grok 5's jump to 60, at a fraction of Opus 5.6's cost per coding task, suggests SpaceX's own compute and engineering data are doing real work; a model trained on 130 trillion tokens does not reach the top tier on 100,000 borrowed coding examples alone. Anthropic, for its part, needs the capacity — its compute bill was about 58% of revenue in the third quarter by its own filing — and walking away from Colossus means finding gigawatts somewhere else in a market where power is the bottleneck. SpaceX shares fell about 3% after the Times report while Anthropic rose about 2%, which tells you the market read this as Anthropic leverage, not Anthropic damage. But leverage you never use is just a clause.</p><p>What to watch is concrete. First, the January and March 2027 cancellation windows: any notice, amendment, or quiet renewal of the compute deal will show up in filings before it shows up in press releases. Second, whether Anthropic ever says anything public about the audit — a statement, a lawsuit, or silence each mean something different. Third, Grok 5 outside the beta: broader access, real-world coding performance against Opus 5.6, and whether the $4.27-per-task cost advantage survives contact with paying customers. Fourth, February 9, when Musk and Anthropic CEO Dario Amodei are both due before a House AI hearing — distillation is exactly the kind of practice that turns a contract dispute into a policy fight.</p><p>The signal is bigger than one feud. Frontier labs now rent each other gigawatts, sell each other subscriptions, train on each other's outputs, and police each other with audit clauses — all at the same time. Grok 5 proved SpaceX can build a top-tier model. The audit clause proved Anthropic intends to make sure the next one is built without its help. Whoever wins that argument owns the moat, because in 2027 the scarcest asset in AI is not compute or talent. It is a rival's answers, and permission to use them.</p><p class=\"disclosure\">This article is for information only and is not investment advice.</p>",
+  "bottomLine": "Grok 5's December 31 beta scored 60 on the Artificial Analysis Intelligence Index, up from 34 but still behind Claude Opus 5.6 at 65 — one day after the Times reported SpaceX trained Grok on Claude outputs for over a year and Anthropic won audit rights, leaving Anthropic, SpaceX's up-to-$120.5 billion compute customer with a 90-day exit from January/March 2027, holding leverage over both the model race and the contract.",
+  "keyTerms": [
+    {
+      "term": "Distillation",
+      "definition": "Training a model on a stronger model's outputs; Anthropic's terms prohibit using Claude outputs to train a competing model without permission."
+    },
+    {
+      "term": "Artificial Analysis Intelligence Index",
+      "definition": "Independent composite benchmark; Grok 5 scored 60, Claude Opus 5.6 leads at 65, GPT-6.3 Astra 61, Gemini 4 Neon 59."
+    },
+    {
+      "term": "Audit right",
+      "definition": "Anthropic's reported contractual right to inspect how SpaceX uses its models, granted after the November complaint and cutoff."
+    },
+    {
+      "term": "Compute ceiling",
+      "definition": "The $120.5 billion is a maximum Anthropic can spend with SpaceX through 2029, about $3.1 billion a month at full delivery, not a guaranteed minimum."
+    },
+    {
+      "term": "90-day exit",
+      "definition": "After initial periods ending January and March 2027, either Anthropic or SpaceX can cancel the compute agreements on 90 days' notice."
+    },
+    {
+      "term": "Token",
+      "definition": "A unit of text a model trains on; Musk says Grok trains on roughly 130 trillion, making Anthropic examples \"microscopic\" by his account."
+    },
+    {
+      "term": "Tainted data",
+      "definition": "Musk's term for the data-rights dispute he says caused him to briefly cut Anthropic access at SpaceX and Tesla."
+    }
+  ],
+  "links": [
+    {
+      "label": "Digital Trends, January 1, 2027 — Grok 5 beta launched December 31, invite-only and $200-a-month Ultra access; Artificial Analysis score 60 versus Grok 4.7's 34, Claude Opus 5.6 at 65, GPT-6.3 Astra 61, Gemini 4 Neon 59; SpaceX engineering-benchmark claim; Opus 5.6 ahead on legal and harder reasoning; CodeBench $4.27 per task versus $15.62, 50% beta discount; Times distillation allegation and Musk's response",
+      "url": "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/"
+    },
+    {
+      "label": "Adrian Collier summary of the New York Times, December 30, 2026 — Times report by Grace Kay and Cory Weinberg from more than a dozen current/former SpaceX employees and internal documents; year-plus Claude use to train Grok, one-million-example coding project stopped at 100,000, Anthropic complaint, access disabled, hundreds of labeling workers halted, Tesla restored in days, Grok trainers permanently cut off, Anthropic audit right; no comment from SpaceX, Tesla, Anthropic; Musk April testimony on partly distilling OpenAI models",
+      "url": "https://adriancollier.com/articles/spacex-secretly-used-anthropic-s-models-to-train-grok-the-report-the-timeline-and-what-remains-unclear"
+    },
+    {
+      "label": "AInvest, December 30, 2026 — Musk's long-term Tesla-Anthropic agreement with no disclosed price, length, or scope; \"microscopic\" examples versus 130 trillion tokens; Anthropic terms separate data ownership from training permission; up to $120.5 billion through 2029 as a ceiling, about $3.1 billion a month, 90-day exit after January/March 2027; SpaceX down about 3%, Anthropic up about 2%; Citi forecast of Anthropic exit by Q3 2027 and roughly $40 billion per gigawatt-year; Anthropic compute about 58% of Q3 revenue",
+      "url": "https://www.ainvest.com/news/teslas-long-term-anthropic-deal-has-no-disclosed-price-anthropics-120-point-5-billion-spacex-deal-has-a-90-day-exit-2612/"
+    },
+    {
+      "label": "Chip Dispatch, December 30, 2026 — Musk's exact X wording on 130 trillion tokens, \"tainted data,\" restoring access within days, and Tesla's long-term Anthropic agreement; no Tesla filing with terms as of December 30 evening; February 9 House hearing with Musk and Amodei",
+      "url": "https://chipdispatch.com/articles/musk-says-tesla-signed-anthropic-deal-amid-grok-training-dispute"
+    },
+    {
+      "label": "Motley Fool, December 27, 2026 — Anthropic S-1 filed October 26: up to $120.5 billion through 2029, about $3.1 billion a month at full delivery expected very soon, no cancellation notice before January 2027",
+      "url": "https://www.fool.com/investing/2026/12/27/the-usd120-5-billion-deal-linking-spacex-and-anthropic-and-what-it-could-mean-for-both-stocks-by-year-end-2027/"
+    }
+  ],
+  "tags": [
+    "spcx",
+    "spcx-grok-5-60-claude-opus-65-anthropic-audit-120-billion-compute"
+  ],
+  "meta": {
+    "author": "Charles Osi",
+    "estimatedReadTime": "5 min"
+  },
+  "image": {
+    "src": "/img/articles/spcx-grok-5-60-claude-opus-65-anthropic-audit-120-billion-compute.jpg",
+    "fit": "cover",
+    "caption": "Photo: The Signal / AI-generated.",
+    "alt": "Editorial image for 'Grok 5 Landed Five Points Behind Claude. Anthropic Now Audits How SpaceX Uses It.'."
+  }
+}
